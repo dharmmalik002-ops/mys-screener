@@ -3761,7 +3761,7 @@
    "listing_date": "2026-11-26",
    "name": "Oneclick Logistics India Limited",
    "isin": "INE0OPS01011",
-   "series": "EQ",
+   "series": "BE",
    "exchange": "NSE",
    "checked_session": "2026-11-25",
    "prior_trading": true,
@@ -4100,16 +4100,6 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "531637",
-   "ipo": false,
-   "basis": "bse_ipo_list"
-  },
-  "PRAXIS-RE3": {
-   "listing_date": "2026-11-27",
-   "name": "Praxis Home Retail Limited-RE",
-   "isin": "INE546Y20048",
-   "series": "BE",
-   "exchange": "NSE",
-   "bse_code": "751163",
    "ipo": false,
    "basis": "bse_ipo_list"
   },
