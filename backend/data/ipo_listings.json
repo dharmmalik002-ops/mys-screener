@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,14 +10,8 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-11-27",
+ "bse_ipos_as_of": "2026-11-30",
  "bse_ipos": {
-  "544619": {
-   "name": "Sudeep Pharma Limited",
-   "symbol": "SUDEEPPHRM",
-   "listing_date": "2025-11-28",
-   "issue_price": 593.0
-  },
   "544632": {
    "name": "Meesho Limited",
    "symbol": "MEESHO",
@@ -3053,19 +3047,6 @@
    "basis": "bse_ipo_list",
    "issue_price": 384.0
   },
-  "KSR": {
-   "listing_date": "2025-11-27",
-   "name": "KSR Footwear Limited",
-   "isin": "INE1SPP01016",
-   "series": "BE",
-   "exchange": "NSE",
-   "bse_code": "544615",
-   "sector": "Consumer Durables",
-   "sub_sector": "Footwear",
-   "shares_crore": 1.837705,
-   "ipo": false,
-   "basis": "bse_ipo_list"
-  },
   "KUSUMGAR": {
    "listing_date": "2026-07-15",
    "name": "Kusumgar Limited",
@@ -3271,7 +3252,7 @@
    "basis": "bse_ipo_list"
   },
   "MAFATIND": {
-   "listing_date": "2026-04-20",
+   "listing_date": "2026-11-30",
    "name": "Mafatlal Industries Limited",
    "isin": "INE270B01035",
    "series": "EQ",
@@ -3454,7 +3435,7 @@
    "listing_date": "2026-08-17",
    "name": "Minal Industries Limited",
    "isin": "INE097E01028",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "522235",
    "ipo": false,
@@ -3580,7 +3561,7 @@
    "listing_date": "2026-08-17",
    "name": "MPDL Limited",
    "isin": "INE493H01014",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "532723",
    "ipo": false,
@@ -3638,7 +3619,7 @@
    "listing_date": "2026-08-17",
    "name": "Mysore Petro Chemicals Limited",
    "isin": "INE741A01011",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "506734",
    "ipo": false,
@@ -3648,7 +3629,7 @@
    "listing_date": "2026-04-20",
    "name": "National Standard (India) Limited",
    "isin": "INE166R01015",
-   "series": "EQ",
+   "series": "BE",
    "exchange": "NSE",
    "bse_code": "504882",
    "ipo": false,
@@ -4881,20 +4862,6 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
-  "SUDEEPPHRM": {
-   "listing_date": "2025-11-28",
-   "name": "Sudeep Pharma Limited",
-   "isin": "INE0QPI01025",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544619",
-   "sector": "Chemicals",
-   "sub_sector": "Specialty Chemicals",
-   "shares_crore": 11.294859,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 593.0
-  },
   "SUMEDHA": {
    "listing_date": "2026-08-17",
    "name": "Sumedha Fiscal Services Limited",
@@ -4953,7 +4920,7 @@
    "listing_date": "2026-08-17",
    "name": "Super Tannery Limited",
    "isin": "INE460D01038",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "523842",
    "ipo": false,
@@ -4983,7 +4950,7 @@
    "listing_date": "2026-08-13",
    "name": "Swaraj Suiting Limited",
    "isin": "INE0GMR01016",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "544861",
    "ipo": false,
@@ -5387,7 +5354,7 @@
    "listing_date": "2026-04-20",
    "name": "Veljan Denison Limited",
    "isin": "INE232E01013",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "505232",
    "ipo": false,
