@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-11-30",
+ "bse_ipos_as_of": "2026-12-01",
  "bse_ipos": {
   "544632": {
    "name": "Meesho Limited",
@@ -4755,6 +4755,19 @@
    "bse_code": "538943",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "SPECTSTM": {
+   "listing_date": "2026-12-01",
+   "name": "Spectrum Talent Management Limited",
+   "isin": "INE0OL001018",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-11-30",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "SPELS": {
    "listing_date": "2026-08-17",
