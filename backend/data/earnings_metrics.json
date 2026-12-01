@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-01T00:26:31.078149+00:00",
+  "generated_at": "2026-12-01T02:36:41.750269+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
@@ -16959,7 +16959,7 @@
       "close_in_range_pct": 0.5006,
       "next_day_gap_pct": 8.808,
       "day_rvol_50d": 1.046,
-      "return_5d_pct": 4.444,
+      "return_5d_pct": 12.192,
       "source": "bse-calendar",
       "best_pop_pct": 2.963,
       "best_pop_rvol": 6.32
