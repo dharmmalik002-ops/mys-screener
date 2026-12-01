@@ -1,6 +1,6 @@
 {
   "artifact_version": 4,
-  "generated_at": "2026-11-27T22:49:55.594809+00:00",
+  "generated_at": "2026-12-01T04:50:38.150767+00:00",
   "config": {
     "start": null,
     "end": null,
@@ -14,12 +14,12 @@
     "train_fraction": 0.6
   },
   "coverage": {
-    "sessions": 4709,
+    "sessions": 4710,
     "first_session": "2007-09-17",
-    "last_session": "2026-11-27",
-    "symbols_with_trades": 1430,
-    "trades_total": 149037,
-    "trades_resolved": 147474,
+    "last_session": "2026-11-30",
+    "symbols_with_trades": 1432,
+    "trades_total": 149097,
+    "trades_resolved": 147506,
     "validation_split": "2023-02-03"
   },
   "regime_distribution": [
@@ -40,7 +40,7 @@
     {
       "regime": "choppy",
       "label": "Choppy / Rangebound",
-      "sessions": 460,
+      "sessions": 461,
       "pct_of_history": 9.8,
       "note": "No trend. Price keeps crossing back and forth through the 50 DMA."
     },
@@ -886,25 +886,25 @@
     {
       "regime": "choppy",
       "start": "2026-11-05",
-      "end": "2026-11-27",
-      "sessions": 15,
-      "index_return_pct": 4.36,
+      "end": "2026-11-30",
+      "sessions": 16,
+      "index_return_pct": 6.58,
       "label": "Choppy / Rangebound"
     }
   ],
   "current_regime": {
-    "day": "2026-11-27",
+    "day": "2026-11-30",
     "regime": "choppy",
     "volatility_band": "stressed",
-    "regime_age": 15,
-    "index_close": 25607.2,
-    "pct_from_200dma": 6.68,
-    "pct_from_52w_high": -2.9,
-    "ma200_slope": -0.0448,
-    "breadth_above_200dma": 44.77,
-    "breadth_net_new_highs": 1.09,
-    "vix_percentile": 79.6,
-    "constituents": 1463,
+    "regime_age": 16,
+    "index_close": 26150.55,
+    "pct_from_200dma": 8.94,
+    "pct_from_52w_high": -0.84,
+    "ma200_slope": -0.0422,
+    "breadth_above_200dma": 46.38,
+    "breadth_net_new_highs": 2.37,
+    "vix_percentile": 77.6,
+    "constituents": 1477,
     "regime_label": "Choppy / Rangebound"
   },
   "strategy_totals": [
@@ -968,37 +968,18 @@
     {
       "strategy": "pullback_ema21",
       "regime": "ALL",
-      "trades": 22176,
+      "trades": 22180,
       "win_rate": 28.2,
-      "avg_r": 0.191,
+      "avg_r": 0.19,
       "median_r": -1.059,
-      "total_r": 4228.2,
+      "total_r": 4224.5,
       "profit_factor": 1.26,
       "avg_win_r": 3.3,
       "avg_loss_r": -1.03,
       "avg_hold": 30.6,
       "expectancy_pct": 1.25,
-      "r_ci_low": 0.16,
-      "r_ci_high": 0.221,
-      "p_value": 0.0,
-      "significant": true,
-      "reportable": true
-    },
-    {
-      "strategy": "pullback_sma50",
-      "regime": "ALL",
-      "trades": 22939,
-      "win_rate": 30.6,
-      "avg_r": 0.169,
-      "median_r": -1.051,
-      "total_r": 3867.1,
-      "profit_factor": 1.24,
-      "avg_win_r": 2.87,
-      "avg_loss_r": -1.02,
-      "avg_hold": 34.0,
-      "expectancy_pct": 1.2,
-      "r_ci_low": 0.141,
-      "r_ci_high": 0.198,
+      "r_ci_low": 0.161,
+      "r_ci_high": 0.22,
       "p_value": 0.0,
       "significant": true,
       "reportable": true
@@ -1006,37 +987,37 @@
     {
       "strategy": "gap_continuation",
       "regime": "ALL",
-      "trades": 3401,
+      "trades": 3402,
       "win_rate": 34.5,
       "avg_r": 0.169,
       "median_r": -1.036,
-      "total_r": 576.2,
+      "total_r": 575.2,
       "profit_factor": 1.26,
       "avg_win_r": 2.38,
       "avg_loss_r": -0.99,
       "avg_hold": 36.7,
       "expectancy_pct": 1.76,
-      "r_ci_low": 0.106,
-      "r_ci_high": 0.232,
+      "r_ci_low": 0.104,
+      "r_ci_high": 0.234,
       "p_value": 0.0,
       "significant": true,
       "reportable": true
     },
     {
-      "strategy": "nr7_release",
+      "strategy": "pullback_sma50",
       "regime": "ALL",
-      "trades": 23162,
-      "win_rate": 29.0,
-      "avg_r": 0.167,
-      "median_r": -1.054,
-      "total_r": 3857.6,
-      "profit_factor": 1.23,
-      "avg_win_r": 3.08,
+      "trades": 22947,
+      "win_rate": 30.6,
+      "avg_r": 0.168,
+      "median_r": -1.051,
+      "total_r": 3859.3,
+      "profit_factor": 1.24,
+      "avg_win_r": 2.87,
       "avg_loss_r": -1.02,
-      "avg_hold": 32.2,
+      "avg_hold": 33.9,
       "expectancy_pct": 1.19,
-      "r_ci_low": 0.139,
-      "r_ci_high": 0.193,
+      "r_ci_low": 0.141,
+      "r_ci_high": 0.196,
       "p_value": 0.0,
       "significant": true,
       "reportable": true
@@ -1061,13 +1042,32 @@
       "reportable": true
     },
     {
+      "strategy": "nr7_release",
+      "regime": "ALL",
+      "trades": 23166,
+      "win_rate": 29.0,
+      "avg_r": 0.166,
+      "median_r": -1.054,
+      "total_r": 3853.9,
+      "profit_factor": 1.23,
+      "avg_win_r": 3.08,
+      "avg_loss_r": -1.02,
+      "avg_hold": 32.2,
+      "expectancy_pct": 1.19,
+      "r_ci_low": 0.138,
+      "r_ci_high": 0.194,
+      "p_value": 0.0,
+      "significant": true,
+      "reportable": true
+    },
+    {
       "strategy": "week52_breakout",
       "regime": "ALL",
-      "trades": 10857,
+      "trades": 10858,
       "win_rate": 30.2,
       "avg_r": 0.164,
       "median_r": -1.05,
-      "total_r": 1784.9,
+      "total_r": 1783.8,
       "profit_factor": 1.23,
       "avg_win_r": 2.89,
       "avg_loss_r": -1.01,
@@ -1082,18 +1082,18 @@
     {
       "strategy": "momentum_burst",
       "regime": "ALL",
-      "trades": 17623,
+      "trades": 17627,
       "win_rate": 32.9,
       "avg_r": 0.159,
       "median_r": -1.044,
-      "total_r": 2799.5,
+      "total_r": 2799.8,
       "profit_factor": 1.23,
       "avg_win_r": 2.54,
       "avg_loss_r": -1.01,
       "avg_hold": 37.4,
-      "expectancy_pct": 1.44,
-      "r_ci_low": 0.13,
-      "r_ci_high": 0.188,
+      "expectancy_pct": 1.45,
+      "r_ci_low": 0.131,
+      "r_ci_high": 0.187,
       "p_value": 0.0,
       "significant": true,
       "reportable": true
@@ -1101,17 +1101,17 @@
     {
       "strategy": "pocket_pivot",
       "regime": "ALL",
-      "trades": 25149,
+      "trades": 25157,
       "win_rate": 28.3,
       "avg_r": 0.156,
       "median_r": -1.057,
-      "total_r": 3928.8,
+      "total_r": 3921.0,
       "profit_factor": 1.21,
       "avg_win_r": 3.15,
       "avg_loss_r": -1.03,
       "avg_hold": 31.4,
-      "expectancy_pct": 1.06,
-      "r_ci_low": 0.129,
+      "expectancy_pct": 1.05,
+      "r_ci_low": 0.13,
       "r_ci_high": 0.184,
       "p_value": 0.0,
       "significant": true,
@@ -1120,18 +1120,18 @@
     {
       "strategy": "minervini_breakout",
       "regime": "ALL",
-      "trades": 13501,
+      "trades": 13502,
       "win_rate": 27.3,
       "avg_r": 0.15,
       "median_r": -1.058,
-      "total_r": 2029.4,
+      "total_r": 2028.4,
       "profit_factor": 1.2,
       "avg_win_r": 3.28,
       "avg_loss_r": -1.03,
       "avg_hold": 28.9,
       "expectancy_pct": 0.98,
-      "r_ci_low": 0.111,
-      "r_ci_high": 0.19,
+      "r_ci_low": 0.112,
+      "r_ci_high": 0.192,
       "p_value": 0.0,
       "significant": true,
       "reportable": true
@@ -1139,18 +1139,18 @@
     {
       "strategy": "oversold_bounce",
       "regime": "ALL",
-      "trades": 3513,
+      "trades": 3514,
       "win_rate": 32.0,
       "avg_r": 0.143,
       "median_r": -1.043,
-      "total_r": 501.9,
+      "total_r": 502.3,
       "profit_factor": 1.21,
-      "avg_win_r": 2.59,
+      "avg_win_r": 2.58,
       "avg_loss_r": -1.01,
       "avg_hold": 38.0,
       "expectancy_pct": 1.15,
-      "r_ci_low": 0.077,
-      "r_ci_high": 0.21,
+      "r_ci_low": 0.08,
+      "r_ci_high": 0.212,
       "p_value": 0.0,
       "significant": true,
       "reportable": true
@@ -1443,39 +1443,39 @@
       "reportable": true
     },
     {
-      "strategy": "pullback_ema21",
-      "regime": "choppy",
-      "trades": 1042,
-      "win_rate": 32.8,
-      "avg_r": 0.309,
-      "median_r": -1.042,
-      "total_r": 322.1,
-      "profit_factor": 1.45,
-      "avg_win_r": 3.03,
-      "avg_loss_r": -1.02,
-      "avg_hold": 33.6,
-      "expectancy_pct": 1.4,
-      "r_ci_low": 0.169,
-      "r_ci_high": 0.447,
-      "p_value": 0.0,
-      "significant": true,
-      "reportable": true
-    },
-    {
       "strategy": "minervini_breakout",
       "regime": "choppy",
-      "trades": 727,
-      "win_rate": 30.7,
-      "avg_r": 0.307,
+      "trades": 728,
+      "win_rate": 30.6,
+      "avg_r": 0.305,
       "median_r": -1.045,
-      "total_r": 223.0,
+      "total_r": 221.9,
       "profit_factor": 1.44,
       "avg_win_r": 3.28,
       "avg_loss_r": -1.01,
       "avg_hold": 31.4,
-      "expectancy_pct": 1.91,
-      "r_ci_low": 0.135,
-      "r_ci_high": 0.503,
+      "expectancy_pct": 1.9,
+      "r_ci_low": 0.136,
+      "r_ci_high": 0.499,
+      "p_value": 0.0005,
+      "significant": true,
+      "reportable": true
+    },
+    {
+      "strategy": "pullback_ema21",
+      "regime": "choppy",
+      "trades": 1045,
+      "win_rate": 32.7,
+      "avg_r": 0.305,
+      "median_r": -1.043,
+      "total_r": 318.8,
+      "profit_factor": 1.44,
+      "avg_win_r": 3.03,
+      "avg_loss_r": -1.02,
+      "avg_hold": 33.5,
+      "expectancy_pct": 1.38,
+      "r_ci_low": 0.167,
+      "r_ci_high": 0.446,
       "p_value": 0.0,
       "significant": true,
       "reportable": true
@@ -1540,19 +1540,19 @@
     {
       "strategy": "gap_continuation",
       "regime": "choppy",
-      "trades": 311,
-      "win_rate": 38.9,
-      "avg_r": 0.256,
+      "trades": 312,
+      "win_rate": 38.8,
+      "avg_r": 0.252,
       "median_r": -1.026,
-      "total_r": 79.7,
+      "total_r": 78.7,
       "profit_factor": 1.42,
       "avg_win_r": 2.21,
       "avg_loss_r": -0.99,
-      "avg_hold": 41.3,
-      "expectancy_pct": 2.21,
-      "r_ci_low": 0.048,
-      "r_ci_high": 0.477,
-      "p_value": 0.0195,
+      "avg_hold": 41.2,
+      "expectancy_pct": 2.15,
+      "r_ci_low": 0.05,
+      "r_ci_high": 0.478,
+      "p_value": 0.0175,
       "significant": true,
       "reportable": true
     },
@@ -1578,18 +1578,18 @@
     {
       "strategy": "momentum_burst",
       "regime": "choppy",
-      "trades": 1437,
-      "win_rate": 36.3,
-      "avg_r": 0.227,
+      "trades": 1438,
+      "win_rate": 36.2,
+      "avg_r": 0.226,
       "median_r": -1.036,
-      "total_r": 325.6,
+      "total_r": 324.5,
       "profit_factor": 1.36,
       "avg_win_r": 2.36,
       "avg_loss_r": -0.98,
       "avg_hold": 40.8,
       "expectancy_pct": 1.67,
-      "r_ci_low": 0.119,
-      "r_ci_high": 0.336,
+      "r_ci_low": 0.126,
+      "r_ci_high": 0.333,
       "p_value": 0.0,
       "significant": true,
       "reportable": true
@@ -1671,25 +1671,6 @@
       "reportable": true
     },
     {
-      "strategy": "week52_breakout",
-      "regime": "choppy",
-      "trades": 664,
-      "win_rate": 30.6,
-      "avg_r": 0.192,
-      "median_r": -1.041,
-      "total_r": 127.4,
-      "profit_factor": 1.28,
-      "avg_win_r": 2.91,
-      "avg_loss_r": -1.0,
-      "avg_hold": 31.2,
-      "expectancy_pct": 1.02,
-      "r_ci_low": 0.031,
-      "r_ci_high": 0.356,
-      "p_value": 0.0225,
-      "significant": true,
-      "reportable": true
-    },
-    {
       "strategy": "squeeze_release",
       "regime": "bull_strong",
       "trades": 819,
@@ -1705,6 +1686,25 @@
       "r_ci_low": 0.028,
       "r_ci_high": 0.353,
       "p_value": 0.025,
+      "significant": true,
+      "reportable": true
+    },
+    {
+      "strategy": "week52_breakout",
+      "regime": "choppy",
+      "trades": 665,
+      "win_rate": 30.5,
+      "avg_r": 0.19,
+      "median_r": -1.041,
+      "total_r": 126.3,
+      "profit_factor": 1.27,
+      "avg_win_r": 2.91,
+      "avg_loss_r": -1.0,
+      "avg_hold": 31.2,
+      "expectancy_pct": 1.0,
+      "r_ci_low": 0.033,
+      "r_ci_high": 0.367,
+      "p_value": 0.0205,
       "significant": true,
       "reportable": true
     },
@@ -1768,19 +1768,19 @@
     {
       "strategy": "nr7_release",
       "regime": "choppy",
-      "trades": 1634,
+      "trades": 1636,
       "win_rate": 31.8,
-      "avg_r": 0.187,
+      "avg_r": 0.186,
       "median_r": -1.046,
-      "total_r": 306.3,
+      "total_r": 304.1,
       "profit_factor": 1.27,
       "avg_win_r": 2.76,
       "avg_loss_r": -1.02,
       "avg_hold": 34.6,
-      "expectancy_pct": 1.33,
-      "r_ci_low": 0.082,
-      "r_ci_high": 0.298,
-      "p_value": 0.002,
+      "expectancy_pct": 1.32,
+      "r_ci_low": 0.073,
+      "r_ci_high": 0.3,
+      "p_value": 0.0015,
       "significant": true,
       "reportable": true
     },
@@ -1880,25 +1880,6 @@
       "reportable": true
     },
     {
-      "strategy": "pocket_pivot",
-      "regime": "choppy",
-      "trades": 1379,
-      "win_rate": 31.6,
-      "avg_r": 0.106,
-      "median_r": -1.047,
-      "total_r": 146.1,
-      "profit_factor": 1.15,
-      "avg_win_r": 2.51,
-      "avg_loss_r": -1.01,
-      "avg_hold": 33.5,
-      "expectancy_pct": 0.34,
-      "r_ci_low": 0.011,
-      "r_ci_high": 0.197,
-      "p_value": 0.03,
-      "significant": true,
-      "reportable": true
-    },
-    {
       "strategy": "nr7_release",
       "regime": "recovery",
       "trades": 1970,
@@ -1918,22 +1899,22 @@
       "reportable": true
     },
     {
-      "strategy": "pullback_sma50",
+      "strategy": "pocket_pivot",
       "regime": "choppy",
-      "trades": 1076,
-      "win_rate": 32.2,
-      "avg_r": 0.1,
-      "median_r": -1.039,
-      "total_r": 107.2,
-      "profit_factor": 1.14,
-      "avg_win_r": 2.47,
-      "avg_loss_r": -1.03,
-      "avg_hold": 35.2,
-      "expectancy_pct": -0.22,
-      "r_ci_low": -0.012,
-      "r_ci_high": 0.209,
-      "p_value": 0.071,
-      "significant": false,
+      "trades": 1385,
+      "win_rate": 31.5,
+      "avg_r": 0.101,
+      "median_r": -1.047,
+      "total_r": 139.7,
+      "profit_factor": 1.15,
+      "avg_win_r": 2.51,
+      "avg_loss_r": -1.01,
+      "avg_hold": 33.4,
+      "expectancy_pct": 0.31,
+      "r_ci_low": 0.003,
+      "r_ci_high": 0.204,
+      "p_value": 0.046,
+      "significant": true,
       "reportable": true
     },
     {
@@ -1952,6 +1933,25 @@
       "r_ci_low": -0.075,
       "r_ci_high": 0.266,
       "p_value": 0.1715,
+      "significant": false,
+      "reportable": true
+    },
+    {
+      "strategy": "pullback_sma50",
+      "regime": "choppy",
+      "trades": 1082,
+      "win_rate": 32.1,
+      "avg_r": 0.093,
+      "median_r": -1.04,
+      "total_r": 100.7,
+      "profit_factor": 1.13,
+      "avg_win_r": 2.47,
+      "avg_loss_r": -1.03,
+      "avg_hold": 35.0,
+      "expectancy_pct": -0.27,
+      "r_ci_low": -0.019,
+      "r_ci_high": 0.201,
+      "p_value": 0.0865,
       "significant": false,
       "reportable": true
     },
@@ -1977,19 +1977,19 @@
     {
       "strategy": "momentum_burst",
       "regime": "recovery",
-      "trades": 1659,
+      "trades": 1660,
       "win_rate": 35.4,
       "avg_r": 0.069,
       "median_r": -1.042,
-      "total_r": 115.2,
+      "total_r": 114.9,
       "profit_factor": 1.1,
       "avg_win_r": 2.11,
       "avg_loss_r": -1.05,
       "avg_hold": 39.6,
       "expectancy_pct": 0.76,
-      "r_ci_low": -0.003,
-      "r_ci_high": 0.153,
-      "p_value": 0.0615,
+      "r_ci_low": -0.007,
+      "r_ci_high": 0.15,
+      "p_value": 0.0665,
       "significant": false,
       "reportable": true
     },
@@ -2034,95 +2034,95 @@
     {
       "strategy": "nr7_release",
       "regime": "correction",
-      "trades": 3258,
+      "trades": 3260,
       "win_rate": 28.7,
       "avg_r": 0.043,
       "median_r": -1.05,
-      "total_r": 140.1,
+      "total_r": 138.6,
       "profit_factor": 1.06,
       "avg_win_r": 2.71,
       "avg_loss_r": -1.03,
       "avg_hold": 32.8,
       "expectancy_pct": 0.41,
-      "r_ci_low": -0.016,
-      "r_ci_high": 0.112,
-      "p_value": 0.124,
+      "r_ci_low": -0.022,
+      "r_ci_high": 0.105,
+      "p_value": 0.136,
       "significant": false,
       "reportable": true
     },
     {
       "strategy": "oversold_bounce",
       "regime": "correction",
-      "trades": 951,
+      "trades": 952,
       "win_rate": 32.2,
-      "avg_r": 0.042,
+      "avg_r": 0.043,
       "median_r": -1.041,
-      "total_r": 40.2,
+      "total_r": 40.5,
       "profit_factor": 1.06,
-      "avg_win_r": 2.27,
+      "avg_win_r": 2.26,
       "avg_loss_r": -1.01,
       "avg_hold": 37.3,
       "expectancy_pct": 0.51,
-      "r_ci_low": -0.067,
-      "r_ci_high": 0.154,
-      "p_value": 0.2655,
+      "r_ci_low": -0.063,
+      "r_ci_high": 0.149,
+      "p_value": 0.2575,
       "significant": false,
       "reportable": true
     },
     {
       "strategy": "pocket_pivot",
       "regime": "correction",
-      "trades": 3625,
+      "trades": 3627,
       "win_rate": 27.4,
       "avg_r": 0.002,
       "median_r": -1.052,
-      "total_r": 7.2,
+      "total_r": 5.8,
       "profit_factor": 1.0,
       "avg_win_r": 2.71,
       "avg_loss_r": -1.02,
-      "avg_hold": 31.5,
+      "avg_hold": 31.4,
       "expectancy_pct": -0.03,
-      "r_ci_low": -0.061,
-      "r_ci_high": 0.064,
-      "p_value": 0.492,
+      "r_ci_low": -0.06,
+      "r_ci_high": 0.063,
+      "p_value": 0.4845,
       "significant": false,
       "reportable": true
     },
     {
       "strategy": "pullback_sma50",
       "regime": "correction",
-      "trades": 4044,
+      "trades": 4046,
       "win_rate": 29.0,
-      "avg_r": -0.003,
+      "avg_r": -0.004,
       "median_r": -1.048,
-      "total_r": -13.8,
-      "profit_factor": 1.0,
+      "total_r": -15.1,
+      "profit_factor": 0.99,
       "avg_win_r": 2.51,
       "avg_loss_r": -1.03,
       "avg_hold": 33.3,
       "expectancy_pct": -0.09,
-      "r_ci_low": -0.06,
-      "r_ci_high": 0.055,
-      "p_value": 0.535,
+      "r_ci_low": -0.058,
+      "r_ci_high": 0.056,
+      "p_value": 0.543,
       "significant": false,
       "reportable": true
     },
     {
       "strategy": "momentum_burst",
       "regime": "correction",
-      "trades": 2012,
+      "trades": 2014,
       "win_rate": 30.1,
-      "avg_r": -0.023,
+      "avg_r": -0.022,
       "median_r": -1.041,
-      "total_r": -46.8,
+      "total_r": -45.0,
       "profit_factor": 0.97,
       "avg_win_r": 2.27,
       "avg_loss_r": -1.01,
-      "avg_hold": 36.8,
-      "expectancy_pct": -0.12,
-      "r_ci_low": -0.097,
+      "avg_hold": 36.9,
+      "expectancy_pct": -0.11,
+      "r_ci_low": -0.096,
       "r_ci_high": 0.05,
-      "p_value": 0.691,
+      "p_value": 0.6995,
       "significant": false,
       "reportable": true
     },
@@ -2148,19 +2148,19 @@
     {
       "strategy": "pullback_ema21",
       "regime": "correction",
-      "trades": 3492,
+      "trades": 3493,
       "win_rate": 24.6,
       "avg_r": -0.068,
       "median_r": -1.056,
-      "total_r": -237.2,
+      "total_r": -237.6,
       "profit_factor": 0.91,
       "avg_win_r": 2.87,
       "avg_loss_r": -1.03,
       "avg_hold": 28.5,
       "expectancy_pct": -0.59,
       "r_ci_low": -0.13,
-      "r_ci_high": -0.005,
-      "p_value": 0.9595,
+      "r_ci_high": -0.003,
+      "p_value": 0.954,
       "significant": false,
       "reportable": true
     },
@@ -3043,24 +3043,24 @@
       "out_sample": {
         "strategy": "gap_continuation",
         "regime": "choppy",
-        "trades": 125,
-        "win_rate": 39.2,
-        "avg_r": 0.122,
+        "trades": 126,
+        "win_rate": 38.9,
+        "avg_r": 0.113,
         "median_r": -1.038,
-        "total_r": 15.3,
-        "profit_factor": 1.2,
+        "total_r": 14.2,
+        "profit_factor": 1.18,
         "avg_win_r": 1.88,
         "avg_loss_r": -1.01,
-        "avg_hold": 46.0,
-        "expectancy_pct": 1.53,
-        "r_ci_low": -0.126,
-        "r_ci_high": 0.368,
-        "p_value": 0.216,
+        "avg_hold": 45.6,
+        "expectancy_pct": 1.4,
+        "r_ci_low": -0.132,
+        "r_ci_high": 0.362,
+        "p_value": 0.243,
         "significant": false,
         "reportable": true
       },
       "verdict": "confirmed",
-      "note": "Positive in both periods (+0.35R in-sample on 186 trades, +0.12R out-of-sample on 125)."
+      "note": "Positive in both periods (+0.35R in-sample on 186 trades, +0.11R out-of-sample on 126)."
     },
     {
       "strategy": "week52_breakout",
@@ -3087,24 +3087,24 @@
       "out_sample": {
         "strategy": "week52_breakout",
         "regime": "choppy",
-        "trades": 141,
-        "win_rate": 34.0,
-        "avg_r": 0.065,
+        "trades": 142,
+        "win_rate": 33.8,
+        "avg_r": 0.057,
         "median_r": -1.04,
-        "total_r": 9.2,
-        "profit_factor": 1.1,
+        "total_r": 8.1,
+        "profit_factor": 1.08,
         "avg_win_r": 2.18,
         "avg_loss_r": -1.03,
-        "avg_hold": 34.4,
-        "expectancy_pct": 0.59,
-        "r_ci_low": -0.197,
-        "r_ci_high": 0.348,
-        "p_value": 0.359,
+        "avg_hold": 34.2,
+        "expectancy_pct": 0.53,
+        "r_ci_low": -0.2,
+        "r_ci_high": 0.347,
+        "p_value": 0.375,
         "significant": false,
         "reportable": true
       },
       "verdict": "confirmed",
-      "note": "Positive in both periods (+0.23R in-sample on 523 trades, +0.07R out-of-sample on 141)."
+      "note": "Positive in both periods (+0.23R in-sample on 523 trades, +0.06R out-of-sample on 142)."
     },
     {
       "strategy": "minervini_breakout",
@@ -3131,24 +3131,24 @@
       "out_sample": {
         "strategy": "minervini_breakout",
         "regime": "choppy",
-        "trades": 140,
-        "win_rate": 32.9,
-        "avg_r": 0.038,
+        "trades": 141,
+        "win_rate": 32.6,
+        "avg_r": 0.03,
         "median_r": -1.045,
-        "total_r": 5.3,
-        "profit_factor": 1.05,
+        "total_r": 4.2,
+        "profit_factor": 1.04,
         "avg_win_r": 2.22,
         "avg_loss_r": -1.03,
-        "avg_hold": 32.0,
-        "expectancy_pct": -0.17,
-        "r_ci_low": -0.213,
-        "r_ci_high": 0.308,
-        "p_value": 0.418,
+        "avg_hold": 31.9,
+        "expectancy_pct": -0.22,
+        "r_ci_low": -0.219,
+        "r_ci_high": 0.292,
+        "p_value": 0.4285,
         "significant": false,
         "reportable": true
       },
       "verdict": "confirmed",
-      "note": "Positive in both periods (+0.37R in-sample on 587 trades, +0.04R out-of-sample on 140)."
+      "note": "Positive in both periods (+0.37R in-sample on 587 trades, +0.03R out-of-sample on 141)."
     },
     {
       "strategy": "high_tight_flag",
@@ -3395,19 +3395,19 @@
       "out_sample": {
         "strategy": "nr7_release",
         "regime": "correction",
-        "trades": 1669,
-        "win_rate": 25.5,
-        "avg_r": 0.049,
+        "trades": 1671,
+        "win_rate": 25.4,
+        "avg_r": 0.048,
         "median_r": -1.053,
-        "total_r": 81.8,
+        "total_r": 80.2,
         "profit_factor": 1.06,
         "avg_win_r": 3.21,
         "avg_loss_r": -1.03,
         "avg_hold": 29.3,
-        "expectancy_pct": 0.67,
+        "expectancy_pct": 0.66,
         "r_ci_low": -0.047,
         "r_ci_high": 0.145,
-        "p_value": 0.221,
+        "p_value": 0.2165,
         "significant": false,
         "reportable": true
       },
@@ -3460,50 +3460,6 @@
     },
     {
       "strategy": "pullback_ema21",
-      "regime": "choppy",
-      "in_sample": {
-        "strategy": "pullback_ema21",
-        "regime": "choppy",
-        "trades": 779,
-        "win_rate": 34.7,
-        "avg_r": 0.44,
-        "median_r": -1.034,
-        "total_r": 343.1,
-        "profit_factor": 1.66,
-        "avg_win_r": 3.18,
-        "avg_loss_r": -1.01,
-        "avg_hold": 34.9,
-        "expectancy_pct": 2.12,
-        "r_ci_low": 0.275,
-        "r_ci_high": 0.615,
-        "p_value": 0.0,
-        "significant": true,
-        "reportable": true
-      },
-      "out_sample": {
-        "strategy": "pullback_ema21",
-        "regime": "choppy",
-        "trades": 263,
-        "win_rate": 27.4,
-        "avg_r": -0.08,
-        "median_r": -1.058,
-        "total_r": -21.0,
-        "profit_factor": 0.89,
-        "avg_win_r": 2.46,
-        "avg_loss_r": -1.04,
-        "avg_hold": 29.5,
-        "expectancy_pct": -0.72,
-        "r_ci_low": -0.266,
-        "r_ci_high": 0.127,
-        "p_value": 0.75,
-        "significant": false,
-        "reportable": true
-      },
-      "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.44R) and did not hold up (-0.08R on 263 held-out trades)."
-    },
-    {
-      "strategy": "pullback_ema21",
       "regime": "recovery",
       "in_sample": {
         "strategy": "pullback_ema21",
@@ -3547,6 +3503,50 @@
       "note": "Worked in the earlier period (+0.57R) and did not hold up (-0.08R on 522 held-out trades)."
     },
     {
+      "strategy": "pullback_ema21",
+      "regime": "choppy",
+      "in_sample": {
+        "strategy": "pullback_ema21",
+        "regime": "choppy",
+        "trades": 779,
+        "win_rate": 34.7,
+        "avg_r": 0.44,
+        "median_r": -1.034,
+        "total_r": 343.1,
+        "profit_factor": 1.66,
+        "avg_win_r": 3.18,
+        "avg_loss_r": -1.01,
+        "avg_hold": 34.9,
+        "expectancy_pct": 2.12,
+        "r_ci_low": 0.275,
+        "r_ci_high": 0.615,
+        "p_value": 0.0,
+        "significant": true,
+        "reportable": true
+      },
+      "out_sample": {
+        "strategy": "pullback_ema21",
+        "regime": "choppy",
+        "trades": 266,
+        "win_rate": 27.1,
+        "avg_r": -0.091,
+        "median_r": -1.059,
+        "total_r": -24.3,
+        "profit_factor": 0.88,
+        "avg_win_r": 2.46,
+        "avg_loss_r": -1.04,
+        "avg_hold": 29.2,
+        "expectancy_pct": -0.8,
+        "r_ci_low": -0.272,
+        "r_ci_high": 0.11,
+        "p_value": 0.787,
+        "significant": false,
+        "reportable": true
+      },
+      "verdict": "decayed",
+      "note": "Worked in the earlier period (+0.44R) and did not hold up (-0.09R on 266 held-out trades)."
+    },
+    {
       "strategy": "pocket_pivot",
       "regime": "choppy",
       "in_sample": {
@@ -3571,24 +3571,24 @@
       "out_sample": {
         "strategy": "pocket_pivot",
         "regime": "choppy",
-        "trades": 396,
-        "win_rate": 30.8,
-        "avg_r": -0.086,
-        "median_r": -1.052,
-        "total_r": -33.9,
-        "profit_factor": 0.88,
+        "trades": 402,
+        "win_rate": 30.3,
+        "avg_r": -0.1,
+        "median_r": -1.053,
+        "total_r": -40.3,
+        "profit_factor": 0.86,
         "avg_win_r": 2.0,
         "avg_loss_r": -1.01,
-        "avg_hold": 32.8,
-        "expectancy_pct": -0.83,
-        "r_ci_low": -0.229,
-        "r_ci_high": 0.058,
-        "p_value": 0.839,
+        "avg_hold": 32.5,
+        "expectancy_pct": -0.94,
+        "r_ci_low": -0.251,
+        "r_ci_high": 0.047,
+        "p_value": 0.8635,
         "significant": false,
         "reportable": true
       },
       "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.18R) and did not hold up (-0.09R on 396 held-out trades)."
+      "note": "Worked in the earlier period (+0.18R) and did not hold up (-0.10R on 402 held-out trades)."
     },
     {
       "strategy": "pocket_pivot",
@@ -3615,68 +3615,24 @@
       "out_sample": {
         "strategy": "pocket_pivot",
         "regime": "correction",
-        "trades": 1676,
+        "trades": 1678,
         "win_rate": 22.5,
-        "avg_r": -0.112,
+        "avg_r": -0.113,
         "median_r": -1.056,
-        "total_r": -188.3,
+        "total_r": -189.7,
         "profit_factor": 0.86,
         "avg_win_r": 3.09,
         "avg_loss_r": -1.04,
         "avg_hold": 25.9,
-        "expectancy_pct": -0.73,
+        "expectancy_pct": -0.74,
         "r_ci_low": -0.203,
-        "r_ci_high": -0.019,
-        "p_value": 0.9765,
+        "r_ci_high": -0.025,
+        "p_value": 0.9795,
         "significant": false,
         "reportable": true
       },
       "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.10R) and did not hold up (-0.11R on 1676 held-out trades)."
-    },
-    {
-      "strategy": "pullback_sma50",
-      "regime": "choppy",
-      "in_sample": {
-        "strategy": "pullback_sma50",
-        "regime": "choppy",
-        "trades": 734,
-        "win_rate": 33.9,
-        "avg_r": 0.199,
-        "median_r": -1.031,
-        "total_r": 145.8,
-        "profit_factor": 1.3,
-        "avg_win_r": 2.55,
-        "avg_loss_r": -1.01,
-        "avg_hold": 36.3,
-        "expectancy_pct": 0.31,
-        "r_ci_low": 0.056,
-        "r_ci_high": 0.34,
-        "p_value": 0.009,
-        "significant": true,
-        "reportable": true
-      },
-      "out_sample": {
-        "strategy": "pullback_sma50",
-        "regime": "choppy",
-        "trades": 342,
-        "win_rate": 28.7,
-        "avg_r": -0.113,
-        "median_r": -1.06,
-        "total_r": -38.6,
-        "profit_factor": 0.85,
-        "avg_win_r": 2.27,
-        "avg_loss_r": -1.07,
-        "avg_hold": 32.7,
-        "expectancy_pct": -1.37,
-        "r_ci_low": -0.288,
-        "r_ci_high": 0.056,
-        "p_value": 0.8725,
-        "significant": false,
-        "reportable": true
-      },
-      "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.20R) and did not hold up (-0.11R on 342 held-out trades)."
+      "note": "Worked in the earlier period (+0.10R) and did not hold up (-0.11R on 1678 held-out trades)."
     },
     {
       "strategy": "momentum_burst",
@@ -3703,24 +3659,24 @@
       "out_sample": {
         "strategy": "momentum_burst",
         "regime": "choppy",
-        "trades": 402,
-        "win_rate": 32.1,
-        "avg_r": -0.125,
+        "trades": 403,
+        "win_rate": 32.0,
+        "avg_r": -0.127,
         "median_r": -1.043,
-        "total_r": -50.1,
-        "profit_factor": 0.82,
+        "total_r": -51.2,
+        "profit_factor": 0.81,
         "avg_win_r": 1.74,
         "avg_loss_r": -1.01,
-        "avg_hold": 42.9,
-        "expectancy_pct": -1.46,
-        "r_ci_low": -0.264,
-        "r_ci_high": 0.02,
-        "p_value": 0.919,
+        "avg_hold": 42.8,
+        "expectancy_pct": -1.48,
+        "r_ci_low": -0.263,
+        "r_ci_high": 0.022,
+        "p_value": 0.927,
         "significant": false,
         "reportable": true
       },
       "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.36R) and did not hold up (-0.12R on 402 held-out trades)."
+      "note": "Worked in the earlier period (+0.36R) and did not hold up (-0.13R on 403 held-out trades)."
     },
     {
       "strategy": "pocket_pivot",
@@ -3765,6 +3721,50 @@
       },
       "verdict": "decayed",
       "note": "Worked in the earlier period (+0.42R) and did not hold up (-0.13R on 788 held-out trades)."
+    },
+    {
+      "strategy": "pullback_sma50",
+      "regime": "choppy",
+      "in_sample": {
+        "strategy": "pullback_sma50",
+        "regime": "choppy",
+        "trades": 734,
+        "win_rate": 33.9,
+        "avg_r": 0.199,
+        "median_r": -1.031,
+        "total_r": 145.8,
+        "profit_factor": 1.3,
+        "avg_win_r": 2.55,
+        "avg_loss_r": -1.01,
+        "avg_hold": 36.3,
+        "expectancy_pct": 0.31,
+        "r_ci_low": 0.056,
+        "r_ci_high": 0.34,
+        "p_value": 0.009,
+        "significant": true,
+        "reportable": true
+      },
+      "out_sample": {
+        "strategy": "pullback_sma50",
+        "regime": "choppy",
+        "trades": 348,
+        "win_rate": 28.2,
+        "avg_r": -0.129,
+        "median_r": -1.06,
+        "total_r": -45.0,
+        "profit_factor": 0.83,
+        "avg_win_r": 2.27,
+        "avg_loss_r": -1.07,
+        "avg_hold": 32.3,
+        "expectancy_pct": -1.49,
+        "r_ci_low": -0.3,
+        "r_ci_high": 0.041,
+        "p_value": 0.895,
+        "significant": false,
+        "reportable": true
+      },
+      "verdict": "decayed",
+      "note": "Worked in the earlier period (+0.20R) and did not hold up (-0.13R on 348 held-out trades)."
     },
     {
       "strategy": "nr7_release",
@@ -3879,24 +3879,24 @@
       "out_sample": {
         "strategy": "momentum_burst",
         "regime": "recovery",
-        "trades": 747,
+        "trades": 748,
         "win_rate": 32.5,
         "avg_r": -0.208,
         "median_r": -1.044,
-        "total_r": -155.6,
+        "total_r": -155.9,
         "profit_factor": 0.72,
         "avg_win_r": 1.62,
         "avg_loss_r": -1.09,
-        "avg_hold": 37.3,
+        "avg_hold": 37.2,
         "expectancy_pct": -1.7,
-        "r_ci_low": -0.299,
-        "r_ci_high": -0.113,
-        "p_value": 0.9995,
+        "r_ci_low": -0.305,
+        "r_ci_high": -0.119,
+        "p_value": 1.0,
         "significant": false,
         "reportable": true
       },
       "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.30R) and did not hold up (-0.21R on 747 held-out trades)."
+      "note": "Worked in the earlier period (+0.30R) and did not hold up (-0.21R on 748 held-out trades)."
     },
     {
       "strategy": "gap_continuation",
@@ -4011,68 +4011,24 @@
       "out_sample": {
         "strategy": "pullback_sma50",
         "regime": "correction",
-        "trades": 1715,
+        "trades": 1717,
         "win_rate": 20.0,
         "avg_r": -0.234,
         "median_r": -1.055,
-        "total_r": -400.9,
+        "total_r": -402.1,
         "profit_factor": 0.72,
         "avg_win_r": 3.04,
         "avg_loss_r": -1.05,
         "avg_hold": 25.1,
         "expectancy_pct": -1.81,
-        "r_ci_low": -0.319,
+        "r_ci_low": -0.322,
         "r_ci_high": -0.148,
         "p_value": 1.0,
         "significant": false,
         "reportable": true
       },
       "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.17R) and did not hold up (-0.23R on 1715 held-out trades)."
-    },
-    {
-      "strategy": "nr7_release",
-      "regime": "choppy",
-      "in_sample": {
-        "strategy": "nr7_release",
-        "regime": "choppy",
-        "trades": 1157,
-        "win_rate": 34.3,
-        "avg_r": 0.379,
-        "median_r": -1.042,
-        "total_r": 438.0,
-        "profit_factor": 1.57,
-        "avg_win_r": 3.03,
-        "avg_loss_r": -1.01,
-        "avg_hold": 35.1,
-        "expectancy_pct": 2.75,
-        "r_ci_low": 0.233,
-        "r_ci_high": 0.519,
-        "p_value": 0.0,
-        "significant": true,
-        "reportable": true
-      },
-      "out_sample": {
-        "strategy": "nr7_release",
-        "regime": "choppy",
-        "trades": 477,
-        "win_rate": 25.8,
-        "avg_r": -0.276,
-        "median_r": -1.056,
-        "total_r": -131.7,
-        "profit_factor": 0.64,
-        "avg_win_r": 1.9,
-        "avg_loss_r": -1.03,
-        "avg_hold": 33.5,
-        "expectancy_pct": -2.11,
-        "r_ci_low": -0.397,
-        "r_ci_high": -0.144,
-        "p_value": 1.0,
-        "significant": false,
-        "reportable": true
-      },
-      "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.38R) and did not hold up (-0.28R on 477 held-out trades)."
+      "note": "Worked in the earlier period (+0.17R) and did not hold up (-0.23R on 1717 held-out trades)."
     },
     {
       "strategy": "pullback_ema21",
@@ -4099,24 +4055,68 @@
       "out_sample": {
         "strategy": "pullback_ema21",
         "regime": "correction",
-        "trades": 1566,
+        "trades": 1567,
         "win_rate": 17.4,
         "avg_r": -0.277,
         "median_r": -1.062,
-        "total_r": -433.8,
+        "total_r": -434.2,
         "profit_factor": 0.68,
         "avg_win_r": 3.39,
         "avg_loss_r": -1.05,
         "avg_hold": 21.9,
         "expectancy_pct": -2.02,
-        "r_ci_low": -0.364,
-        "r_ci_high": -0.181,
+        "r_ci_low": -0.368,
+        "r_ci_high": -0.187,
         "p_value": 1.0,
         "significant": false,
         "reportable": true
       },
       "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.10R) and did not hold up (-0.28R on 1566 held-out trades)."
+      "note": "Worked in the earlier period (+0.10R) and did not hold up (-0.28R on 1567 held-out trades)."
+    },
+    {
+      "strategy": "nr7_release",
+      "regime": "choppy",
+      "in_sample": {
+        "strategy": "nr7_release",
+        "regime": "choppy",
+        "trades": 1157,
+        "win_rate": 34.3,
+        "avg_r": 0.379,
+        "median_r": -1.042,
+        "total_r": 438.0,
+        "profit_factor": 1.57,
+        "avg_win_r": 3.03,
+        "avg_loss_r": -1.01,
+        "avg_hold": 35.1,
+        "expectancy_pct": 2.75,
+        "r_ci_low": 0.233,
+        "r_ci_high": 0.519,
+        "p_value": 0.0,
+        "significant": true,
+        "reportable": true
+      },
+      "out_sample": {
+        "strategy": "nr7_release",
+        "regime": "choppy",
+        "trades": 479,
+        "win_rate": 25.7,
+        "avg_r": -0.279,
+        "median_r": -1.056,
+        "total_r": -133.9,
+        "profit_factor": 0.64,
+        "avg_win_r": 1.9,
+        "avg_loss_r": -1.03,
+        "avg_hold": 33.4,
+        "expectancy_pct": -2.13,
+        "r_ci_low": -0.402,
+        "r_ci_high": -0.152,
+        "p_value": 1.0,
+        "significant": false,
+        "reportable": true
+      },
+      "verdict": "decayed",
+      "note": "Worked in the earlier period (+0.38R) and did not hold up (-0.28R on 479 held-out trades)."
     },
     {
       "strategy": "week52_breakout",
@@ -4231,24 +4231,24 @@
       "out_sample": {
         "strategy": "oversold_bounce",
         "regime": "correction",
-        "trades": 392,
-        "win_rate": 16.1,
-        "avg_r": -0.404,
+        "trades": 393,
+        "win_rate": 16.3,
+        "avg_r": -0.403,
         "median_r": -1.051,
-        "total_r": -158.5,
+        "total_r": -158.2,
         "profit_factor": 0.53,
-        "avg_win_r": 2.85,
+        "avg_win_r": 2.81,
         "avg_loss_r": -1.03,
-        "avg_hold": 24.1,
-        "expectancy_pct": -3.67,
-        "r_ci_low": -0.57,
-        "r_ci_high": -0.22,
+        "avg_hold": 24.2,
+        "expectancy_pct": -3.66,
+        "r_ci_low": -0.573,
+        "r_ci_high": -0.231,
         "p_value": 0.9995,
         "significant": false,
         "reportable": true
       },
       "verdict": "decayed",
-      "note": "Worked in the earlier period (+0.36R) and did not hold up (-0.40R on 392 held-out trades)."
+      "note": "Worked in the earlier period (+0.36R) and did not hold up (-0.40R on 393 held-out trades)."
     },
     {
       "strategy": "vcp_breakout",
@@ -4451,19 +4451,19 @@
       "out_sample": {
         "strategy": "momentum_burst",
         "regime": "correction",
-        "trades": 1279,
+        "trades": 1281,
         "win_rate": 31.2,
-        "avg_r": 0.07,
+        "avg_r": 0.071,
         "median_r": -1.04,
-        "total_r": 89.2,
+        "total_r": 90.9,
         "profit_factor": 1.1,
         "avg_win_r": 2.45,
         "avg_loss_r": -1.01,
-        "avg_hold": 36.7,
-        "expectancy_pct": 1.09,
-        "r_ci_low": -0.024,
-        "r_ci_high": 0.165,
-        "p_value": 0.1165,
+        "avg_hold": 36.8,
+        "expectancy_pct": 1.11,
+        "r_ci_low": -0.021,
+        "r_ci_high": 0.169,
+        "p_value": 0.107,
         "significant": false,
         "reportable": true
       },
@@ -4679,7 +4679,7 @@
         "profit_factor": 0.82,
         "avg_win_r": 3.18,
         "avg_loss_r": -1.01,
-        "avg_hold": 26.5,
+        "avg_hold": 26.6,
         "expectancy_pct": 0.37,
         "r_ci_low": -0.524,
         "r_ci_high": 0.262,
@@ -5968,11 +5968,11 @@
           "family": "momentum",
           "verdict": "confirmed",
           "in_sample_r": 0.346,
-          "out_sample_r": 0.122,
-          "out_sample_trades": 125,
-          "win_rate": 39.2,
+          "out_sample_r": 0.113,
+          "out_sample_trades": 126,
+          "win_rate": 38.9,
           "risk_per_trade_pct": 0.1,
-          "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.35R in-sample on 186 trades, +0.12R out-of-sample on 125)."
+          "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.35R in-sample on 186 trades, +0.11R out-of-sample on 126)."
         },
         {
           "strategy": "week52_breakout",
@@ -5980,11 +5980,11 @@
           "family": "breakout",
           "verdict": "confirmed",
           "in_sample_r": 0.226,
-          "out_sample_r": 0.065,
-          "out_sample_trades": 141,
-          "win_rate": 34.0,
+          "out_sample_r": 0.057,
+          "out_sample_trades": 142,
+          "win_rate": 33.8,
           "risk_per_trade_pct": 0.1,
-          "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.23R in-sample on 523 trades, +0.07R out-of-sample on 141)."
+          "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.23R in-sample on 523 trades, +0.06R out-of-sample on 142)."
         },
         {
           "strategy": "minervini_breakout",
@@ -5992,11 +5992,11 @@
           "family": "breakout",
           "verdict": "confirmed",
           "in_sample_r": 0.371,
-          "out_sample_r": 0.038,
-          "out_sample_trades": 140,
-          "win_rate": 32.9,
+          "out_sample_r": 0.03,
+          "out_sample_trades": 141,
+          "win_rate": 32.6,
           "risk_per_trade_pct": 0.1,
-          "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.37R in-sample on 587 trades, +0.04R out-of-sample on 140)."
+          "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.37R in-sample on 587 trades, +0.03R out-of-sample on 141)."
         }
       ],
       "max_concurrent": 60,
@@ -6027,9 +6027,9 @@
           "family": "volatility",
           "verdict": "confirmed_weak",
           "in_sample_r": 0.037,
-          "out_sample_r": 0.049,
-          "out_sample_trades": 1669,
-          "win_rate": 25.5,
+          "out_sample_r": 0.048,
+          "out_sample_trades": 1671,
+          "win_rate": 25.4,
           "risk_per_trade_pct": 0.06,
           "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods but the in-sample edge did not survive multiple-testing correction (+0.04R then +0.05R)."
         }
@@ -6100,7 +6100,7 @@
         "end": "today",
         "symbols_existing": 1151,
         "coverage_pct": 72.4,
-        "trades": 70604,
+        "trades": 70636,
         "avg_r": 0.143,
         "win_rate": 28.1,
         "note": "Coverage is high here; survivorship distortion is smallest."
@@ -6113,18 +6113,18 @@
   "learning": {
     "available": true,
     "population": {
-      "trades": 147474,
+      "trades": 147506,
       "first_entry": "2007-09-17",
-      "last_entry": "2026-11-26"
+      "last_entry": "2026-11-27"
     },
     "review_summary": {
-      "trades": 147474,
+      "trades": 147506,
       "book_avg_r": 0.167,
       "verdicts": [
         {
           "verdict": "clean_loss",
           "label": "Clean loss \u2014 wrong fast, cheap",
-          "trades": 68675,
+          "trades": 68697,
           "pct_of_trades": 46.6,
           "avg_r": -1.077,
           "note": "Wrong quickly and cheaply. Nothing to fix; this is what the stop is for."
@@ -6132,9 +6132,9 @@
         {
           "verdict": "round_trip_loss",
           "label": "Was well in profit, lost it all",
-          "trades": 30532,
+          "trades": 30540,
           "pct_of_trades": 20.7,
-          "avg_r": -0.705,
+          "avg_r": -0.704,
           "note": "The worst shape in the book: a real profit handed back in full. Not a market problem \u2014 an exit problem."
         },
         {
@@ -6164,7 +6164,7 @@
         {
           "verdict": "lucky_win",
           "label": "Won after nearly stopping out",
-          "trades": 7953,
+          "trades": 7955,
           "pct_of_trades": 5.4,
           "avg_r": 2.975,
           "note": "Came within a fraction of the stop before working. Won, but the decision was closer to wrong than the result suggests."
@@ -6181,20 +6181,20 @@
       "tags": [
         {
           "tag": "weak_breadth_entry",
-          "trades": 20504,
-          "avg_r": 0.056,
+          "trades": 20610,
+          "avg_r": 0.057,
           "kind": "entry"
         },
         {
           "tag": "wide_atr_entry",
-          "trades": 27994,
-          "avg_r": 0.09,
+          "trades": 28001,
+          "avg_r": 0.089,
           "kind": "entry"
         },
         {
           "tag": "high_volatility_entry",
-          "trades": 20076,
-          "avg_r": 0.249,
+          "trades": 20102,
+          "avg_r": 0.247,
           "kind": "entry"
         },
         {
@@ -6205,19 +6205,19 @@
         },
         {
           "tag": "no_favourable_excursion",
-          "trades": 21852,
+          "trades": 21861,
           "avg_r": -1.097,
           "kind": "outcome"
         },
         {
           "tag": "stop_hit",
-          "trades": 87079,
+          "trades": 87103,
           "avg_r": -1.066,
           "kind": "outcome"
         },
         {
           "tag": "profit_handed_back",
-          "trades": 29771,
+          "trades": 29779,
           "avg_r": -0.845,
           "kind": "outcome"
         },
@@ -6229,31 +6229,31 @@
         },
         {
           "tag": "left_over_1.5R_on_table",
-          "trades": 89097,
-          "avg_r": 0.376,
+          "trades": 89111,
+          "avg_r": 0.375,
           "kind": "outcome"
         },
         {
           "tag": "gave_back_most_of_move",
-          "trades": 22859,
+          "trades": 22860,
           "avg_r": 1.058,
           "kind": "outcome"
         },
         {
           "tag": "survived_near_stop",
-          "trades": 11680,
+          "trades": 11683,
           "avg_r": 1.924,
           "kind": "outcome"
         },
         {
           "tag": "never_in_trouble",
-          "trades": 16519,
+          "trades": 16522,
           "avg_r": 2.935,
           "kind": "outcome"
         },
         {
           "tag": "closed_by_time_stop",
-          "trades": 16456,
+          "trades": 16457,
           "avg_r": 4.515,
           "kind": "outcome"
         }
@@ -6261,20 +6261,20 @@
       "entry_tags": [
         {
           "tag": "weak_breadth_entry",
-          "trades": 20504,
-          "avg_r": 0.056,
+          "trades": 20610,
+          "avg_r": 0.057,
           "kind": "entry"
         },
         {
           "tag": "wide_atr_entry",
-          "trades": 27994,
-          "avg_r": 0.09,
+          "trades": 28001,
+          "avg_r": 0.089,
           "kind": "entry"
         },
         {
           "tag": "high_volatility_entry",
-          "trades": 20076,
-          "avg_r": 0.249,
+          "trades": 20102,
+          "avg_r": 0.247,
           "kind": "entry"
         },
         {
@@ -6287,19 +6287,19 @@
       "outcome_tags": [
         {
           "tag": "no_favourable_excursion",
-          "trades": 21852,
+          "trades": 21861,
           "avg_r": -1.097,
           "kind": "outcome"
         },
         {
           "tag": "stop_hit",
-          "trades": 87079,
+          "trades": 87103,
           "avg_r": -1.066,
           "kind": "outcome"
         },
         {
           "tag": "profit_handed_back",
-          "trades": 29771,
+          "trades": 29779,
           "avg_r": -0.845,
           "kind": "outcome"
         },
@@ -6311,31 +6311,31 @@
         },
         {
           "tag": "left_over_1.5R_on_table",
-          "trades": 89097,
-          "avg_r": 0.376,
+          "trades": 89111,
+          "avg_r": 0.375,
           "kind": "outcome"
         },
         {
           "tag": "gave_back_most_of_move",
-          "trades": 22859,
+          "trades": 22860,
           "avg_r": 1.058,
           "kind": "outcome"
         },
         {
           "tag": "survived_near_stop",
-          "trades": 11680,
+          "trades": 11683,
           "avg_r": 1.924,
           "kind": "outcome"
         },
         {
           "tag": "never_in_trouble",
-          "trades": 16519,
+          "trades": 16522,
           "avg_r": 2.935,
           "kind": "outcome"
         },
         {
           "tag": "closed_by_time_stop",
-          "trades": 16456,
+          "trades": 16457,
           "avg_r": 4.515,
           "kind": "outcome"
         }
@@ -6351,7 +6351,7 @@
         }
       ],
       "lesson_basis": "Lessons are drawn only from conditions knowable before entry. Tags describing what the trade did afterwards are shown separately and deliberately excluded: averaging R over them restates the outcome and reads as a discovery.",
-      "structural_note": "31% of trades either handed back a real profit or kept less than half their best excursion (30532 round-trip losses, 15472 give-back wins). That is an exit problem, not a selection problem \u2014 the entries were right often enough."
+      "structural_note": "31% of trades either handed back a real profit or kept less than half their best excursion (30540 round-trip losses, 15472 give-back wins). That is an exit problem, not a selection problem \u2014 the entries were right often enough."
     },
     "review_by_regime": [
       {
@@ -6420,8 +6420,8 @@
         "tags": [
           {
             "tag": "weak_breadth_entry",
-            "trades": 2163,
-            "avg_r": -0.47,
+            "trades": 2210,
+            "avg_r": -0.468,
             "kind": "entry"
           },
           {
@@ -6500,8 +6500,8 @@
         "entry_tags": [
           {
             "tag": "weak_breadth_entry",
-            "trades": 2163,
-            "avg_r": -0.47,
+            "trades": 2210,
+            "avg_r": -0.468,
             "kind": "entry"
           },
           {
@@ -6582,11 +6582,11 @@
         "lessons": [
           {
             "tag": "weak_breadth_entry",
-            "trades": 2163,
-            "avg_r": -0.47,
-            "delta_vs_book": -0.693,
+            "trades": 2210,
+            "avg_r": -0.468,
+            "delta_vs_book": -0.691,
             "direction": "worse",
-            "text": "On 2163 trades, trades entered with breadth under 40% averaged -0.47R \u2014 0.69R below the book average."
+            "text": "On 2210 trades, trades entered with breadth under 40% averaged -0.47R \u2014 0.69R below the book average."
           },
           {
             "tag": "tight_atr_entry",
@@ -6603,13 +6603,13 @@
       {
         "regime": "correction",
         "label": "Correction",
-        "trades": 20555,
+        "trades": 20565,
         "book_avg_r": -0.018,
         "verdicts": [
           {
             "verdict": "clean_loss",
             "label": "Clean loss \u2014 wrong fast, cheap",
-            "trades": 10131,
+            "trades": 10133,
             "pct_of_trades": 49.3,
             "avg_r": -1.068,
             "note": "Wrong quickly and cheaply. Nothing to fix; this is what the stop is for."
@@ -6617,7 +6617,7 @@
           {
             "verdict": "round_trip_loss",
             "label": "Was well in profit, lost it all",
-            "trades": 4041,
+            "trades": 4047,
             "pct_of_trades": 19.7,
             "avg_r": -0.71,
             "note": "The worst shape in the book: a real profit handed back in full. Not a market problem \u2014 an exit problem."
@@ -6649,9 +6649,9 @@
           {
             "verdict": "lucky_win",
             "label": "Won after nearly stopping out",
-            "trades": 1071,
+            "trades": 1073,
             "pct_of_trades": 5.2,
-            "avg_r": 2.555,
+            "avg_r": 2.552,
             "note": "Came within a fraction of the stop before working. Won, but the decision was closer to wrong than the result suggests."
           },
           {
@@ -6666,14 +6666,14 @@
         "tags": [
           {
             "tag": "wide_atr_entry",
-            "trades": 5381,
+            "trades": 5387,
             "avg_r": -0.061,
             "kind": "entry"
           },
           {
             "tag": "high_volatility_entry",
-            "trades": 8138,
-            "avg_r": 0.139,
+            "trades": 8145,
+            "avg_r": 0.138,
             "kind": "entry"
           },
           {
@@ -6684,26 +6684,26 @@
           },
           {
             "tag": "weak_breadth_entry",
-            "trades": 6943,
-            "avg_r": 0.23,
+            "trades": 7002,
+            "avg_r": 0.236,
             "kind": "entry"
           },
           {
             "tag": "no_favourable_excursion",
-            "trades": 3186,
+            "trades": 3189,
             "avg_r": -1.094,
             "kind": "outcome"
           },
           {
             "tag": "stop_hit",
-            "trades": 12619,
+            "trades": 12622,
             "avg_r": -1.06,
             "kind": "outcome"
           },
           {
             "tag": "profit_handed_back",
-            "trades": 4014,
-            "avg_r": -0.86,
+            "trades": 4020,
+            "avg_r": -0.859,
             "kind": "outcome"
           },
           {
@@ -6714,46 +6714,46 @@
           },
           {
             "tag": "left_over_1.5R_on_table",
-            "trades": 11270,
+            "trades": 11274,
             "avg_r": 0.048,
             "kind": "outcome"
           },
           {
             "tag": "gave_back_most_of_move",
-            "trades": 2785,
+            "trades": 2786,
             "avg_r": 0.876,
             "kind": "outcome"
           },
           {
             "tag": "survived_near_stop",
-            "trades": 1546,
-            "avg_r": 1.676,
+            "trades": 1549,
+            "avg_r": 1.674,
             "kind": "outcome"
           },
           {
             "tag": "never_in_trouble",
-            "trades": 2157,
-            "avg_r": 2.653,
+            "trades": 2160,
+            "avg_r": 2.649,
             "kind": "outcome"
           },
           {
             "tag": "closed_by_time_stop",
-            "trades": 2582,
-            "avg_r": 3.569,
+            "trades": 2583,
+            "avg_r": 3.568,
             "kind": "outcome"
           }
         ],
         "entry_tags": [
           {
             "tag": "wide_atr_entry",
-            "trades": 5381,
+            "trades": 5387,
             "avg_r": -0.061,
             "kind": "entry"
           },
           {
             "tag": "high_volatility_entry",
-            "trades": 8138,
-            "avg_r": 0.139,
+            "trades": 8145,
+            "avg_r": 0.138,
             "kind": "entry"
           },
           {
@@ -6764,28 +6764,28 @@
           },
           {
             "tag": "weak_breadth_entry",
-            "trades": 6943,
-            "avg_r": 0.23,
+            "trades": 7002,
+            "avg_r": 0.236,
             "kind": "entry"
           }
         ],
         "outcome_tags": [
           {
             "tag": "no_favourable_excursion",
-            "trades": 3186,
+            "trades": 3189,
             "avg_r": -1.094,
             "kind": "outcome"
           },
           {
             "tag": "stop_hit",
-            "trades": 12619,
+            "trades": 12622,
             "avg_r": -1.06,
             "kind": "outcome"
           },
           {
             "tag": "profit_handed_back",
-            "trades": 4014,
-            "avg_r": -0.86,
+            "trades": 4020,
+            "avg_r": -0.859,
             "kind": "outcome"
           },
           {
@@ -6796,43 +6796,43 @@
           },
           {
             "tag": "left_over_1.5R_on_table",
-            "trades": 11270,
+            "trades": 11274,
             "avg_r": 0.048,
             "kind": "outcome"
           },
           {
             "tag": "gave_back_most_of_move",
-            "trades": 2785,
+            "trades": 2786,
             "avg_r": 0.876,
             "kind": "outcome"
           },
           {
             "tag": "survived_near_stop",
-            "trades": 1546,
-            "avg_r": 1.676,
+            "trades": 1549,
+            "avg_r": 1.674,
             "kind": "outcome"
           },
           {
             "tag": "never_in_trouble",
-            "trades": 2157,
-            "avg_r": 2.653,
+            "trades": 2160,
+            "avg_r": 2.649,
             "kind": "outcome"
           },
           {
             "tag": "closed_by_time_stop",
-            "trades": 2582,
-            "avg_r": 3.569,
+            "trades": 2583,
+            "avg_r": 3.568,
             "kind": "outcome"
           }
         ],
         "lessons": [
           {
             "tag": "high_volatility_entry",
-            "trades": 8138,
-            "avg_r": 0.139,
-            "delta_vs_book": 0.157,
+            "trades": 8145,
+            "avg_r": 0.138,
+            "delta_vs_book": 0.156,
             "direction": "better",
-            "text": "On 8138 trades, trades entered in the stressed volatility band averaged +0.14R \u2014 0.16R above the book average."
+            "text": "On 8145 trades, trades entered in the stressed volatility band averaged +0.14R \u2014 0.16R above the book average."
           },
           {
             "tag": "tight_atr_entry",
@@ -6844,20 +6844,20 @@
           },
           {
             "tag": "weak_breadth_entry",
-            "trades": 6943,
-            "avg_r": 0.23,
-            "delta_vs_book": 0.248,
+            "trades": 7002,
+            "avg_r": 0.236,
+            "delta_vs_book": 0.254,
             "direction": "better",
-            "text": "On 6943 trades, trades entered with breadth under 40% averaged +0.23R \u2014 0.25R above the book average."
+            "text": "On 7002 trades, trades entered with breadth under 40% averaged +0.24R \u2014 0.25R above the book average."
           }
         ],
         "lesson_basis": "Lessons are drawn only from conditions knowable before entry. Tags describing what the trade did afterwards are shown separately and deliberately excluded: averaging R over them restates the outcome and reads as a discovery.",
-        "structural_note": "29% of trades either handed back a real profit or kept less than half their best excursion (4041 round-trip losses, 1833 give-back wins). That is an exit problem, not a selection problem \u2014 the entries were right often enough."
+        "structural_note": "29% of trades either handed back a real profit or kept less than half their best excursion (4047 round-trip losses, 1833 give-back wins). That is an exit problem, not a selection problem \u2014 the entries were right often enough."
       },
       {
         "regime": "recovery",
         "label": "Recovery",
-        "trades": 9503,
+        "trades": 9504,
         "book_avg_r": 0.124,
         "verdicts": [
           {
@@ -6871,7 +6871,7 @@
           {
             "verdict": "round_trip_loss",
             "label": "Was well in profit, lost it all",
-            "trades": 1916,
+            "trades": 1917,
             "pct_of_trades": 20.2,
             "avg_r": -0.691,
             "note": "The worst shape in the book: a real profit handed back in full. Not a market problem \u2014 an exit problem."
@@ -6956,7 +6956,7 @@
           },
           {
             "tag": "profit_handed_back",
-            "trades": 1861,
+            "trades": 1862,
             "avg_r": -0.921,
             "kind": "outcome"
           },
@@ -6968,7 +6968,7 @@
           },
           {
             "tag": "left_over_1.5R_on_table",
-            "trades": 5664,
+            "trades": 5665,
             "avg_r": 0.195,
             "kind": "outcome"
           },
@@ -7038,7 +7038,7 @@
           },
           {
             "tag": "profit_handed_back",
-            "trades": 1861,
+            "trades": 1862,
             "avg_r": -0.921,
             "kind": "outcome"
           },
@@ -7050,7 +7050,7 @@
           },
           {
             "tag": "left_over_1.5R_on_table",
-            "trades": 5664,
+            "trades": 5665,
             "avg_r": 0.195,
             "kind": "outcome"
           },
@@ -7098,26 +7098,26 @@
           }
         ],
         "lesson_basis": "Lessons are drawn only from conditions knowable before entry. Tags describing what the trade did afterwards are shown separately and deliberately excluded: averaging R over them restates the outcome and reads as a discovery.",
-        "structural_note": "31% of trades either handed back a real profit or kept less than half their best excursion (1916 round-trip losses, 1009 give-back wins). That is an exit problem, not a selection problem \u2014 the entries were right often enough."
+        "structural_note": "31% of trades either handed back a real profit or kept less than half their best excursion (1917 round-trip losses, 1009 give-back wins). That is an exit problem, not a selection problem \u2014 the entries were right often enough."
       },
       {
         "regime": "choppy",
         "label": "Choppy / Rangebound",
-        "trades": 8849,
-        "book_avg_r": 0.185,
+        "trades": 8870,
+        "book_avg_r": 0.182,
         "verdicts": [
           {
             "verdict": "clean_loss",
             "label": "Clean loss \u2014 wrong fast, cheap",
-            "trades": 3812,
-            "pct_of_trades": 43.1,
+            "trades": 3832,
+            "pct_of_trades": 43.2,
             "avg_r": -1.067,
             "note": "Wrong quickly and cheaply. Nothing to fix; this is what the stop is for."
           },
           {
             "verdict": "round_trip_loss",
             "label": "Was well in profit, lost it all",
-            "trades": 1862,
+            "trades": 1863,
             "pct_of_trades": 21.0,
             "avg_r": -0.664,
             "note": "The worst shape in the book: a real profit handed back in full. Not a market problem \u2014 an exit problem."
@@ -7134,7 +7134,7 @@
             "verdict": "clean_win",
             "label": "Clean win",
             "trades": 971,
-            "pct_of_trades": 11.0,
+            "pct_of_trades": 10.9,
             "avg_r": 5.054,
             "note": "Never in serious trouble and kept most of the move. This is the shape the system is built to produce."
           },
@@ -7142,7 +7142,7 @@
             "verdict": "gap_loss",
             "label": "Gapped through the stop",
             "trades": 607,
-            "pct_of_trades": 6.9,
+            "pct_of_trades": 6.8,
             "avg_r": -1.141,
             "note": "Opened through the stop. Unavoidable and the reason position size, not the stop, is the real risk control."
           },
@@ -7166,7 +7166,7 @@
         "tags": [
           {
             "tag": "wide_atr_entry",
-            "trades": 2539,
+            "trades": 2540,
             "avg_r": -0.147,
             "kind": "entry"
           },
@@ -7178,8 +7178,8 @@
           },
           {
             "tag": "high_volatility_entry",
-            "trades": 1394,
-            "avg_r": 0.315,
+            "trades": 1413,
+            "avg_r": 0.297,
             "kind": "entry"
           },
           {
@@ -7190,20 +7190,20 @@
           },
           {
             "tag": "no_favourable_excursion",
-            "trades": 1307,
+            "trades": 1313,
             "avg_r": -1.094,
             "kind": "outcome"
           },
           {
             "tag": "stop_hit",
-            "trades": 4888,
+            "trades": 4909,
             "avg_r": -1.053,
             "kind": "outcome"
           },
           {
             "tag": "profit_handed_back",
-            "trades": 1755,
-            "avg_r": -0.813,
+            "trades": 1756,
+            "avg_r": -0.814,
             "kind": "outcome"
           },
           {
@@ -7214,8 +7214,8 @@
           },
           {
             "tag": "left_over_1.5R_on_table",
-            "trades": 5569,
-            "avg_r": 0.449,
+            "trades": 5578,
+            "avg_r": 0.446,
             "kind": "outcome"
           },
           {
@@ -7246,7 +7246,7 @@
         "entry_tags": [
           {
             "tag": "wide_atr_entry",
-            "trades": 2539,
+            "trades": 2540,
             "avg_r": -0.147,
             "kind": "entry"
           },
@@ -7258,8 +7258,8 @@
           },
           {
             "tag": "high_volatility_entry",
-            "trades": 1394,
-            "avg_r": 0.315,
+            "trades": 1413,
+            "avg_r": 0.297,
             "kind": "entry"
           },
           {
@@ -7272,20 +7272,20 @@
         "outcome_tags": [
           {
             "tag": "no_favourable_excursion",
-            "trades": 1307,
+            "trades": 1313,
             "avg_r": -1.094,
             "kind": "outcome"
           },
           {
             "tag": "stop_hit",
-            "trades": 4888,
+            "trades": 4909,
             "avg_r": -1.053,
             "kind": "outcome"
           },
           {
             "tag": "profit_handed_back",
-            "trades": 1755,
-            "avg_r": -0.813,
+            "trades": 1756,
+            "avg_r": -0.814,
             "kind": "outcome"
           },
           {
@@ -7296,8 +7296,8 @@
           },
           {
             "tag": "left_over_1.5R_on_table",
-            "trades": 5569,
-            "avg_r": 0.449,
+            "trades": 5578,
+            "avg_r": 0.446,
             "kind": "outcome"
           },
           {
@@ -7328,17 +7328,17 @@
         "lessons": [
           {
             "tag": "wide_atr_entry",
-            "trades": 2539,
+            "trades": 2540,
             "avg_r": -0.147,
-            "delta_vs_book": -0.332,
+            "delta_vs_book": -0.329,
             "direction": "worse",
-            "text": "On 2539 trades, trades in names with ATR above 5% of price averaged -0.15R \u2014 0.33R below the book average."
+            "text": "On 2540 trades, trades in names with ATR above 5% of price averaged -0.15R \u2014 0.33R below the book average."
           },
           {
             "tag": "weak_breadth_entry",
             "trades": 1162,
             "avg_r": -0.065,
-            "delta_vs_book": -0.25,
+            "delta_vs_book": -0.247,
             "direction": "worse",
             "text": "On 1162 trades, trades entered with breadth under 40% averaged -0.07R \u2014 0.25R below the book average."
           },
@@ -7346,13 +7346,13 @@
             "tag": "tight_atr_entry",
             "trades": 194,
             "avg_r": 0.718,
-            "delta_vs_book": 0.533,
+            "delta_vs_book": 0.536,
             "direction": "better",
-            "text": "On 194 trades, trades in names with ATR under 2% of price averaged +0.72R \u2014 0.53R above the book average."
+            "text": "On 194 trades, trades in names with ATR under 2% of price averaged +0.72R \u2014 0.54R above the book average."
           }
         ],
         "lesson_basis": "Lessons are drawn only from conditions knowable before entry. Tags describing what the trade did afterwards are shown separately and deliberately excluded: averaging R over them restates the outcome and reads as a discovery.",
-        "structural_note": "33% of trades either handed back a real profit or kept less than half their best excursion (1862 round-trip losses, 1056 give-back wins). That is an exit problem, not a selection problem \u2014 the entries were right often enough."
+        "structural_note": "33% of trades either handed back a real profit or kept less than half their best excursion (1863 round-trip losses, 1056 give-back wins). That is an exit problem, not a selection problem \u2014 the entries were right often enough."
       },
       {
         "regime": "bull_narrow",
@@ -7859,18 +7859,18 @@
       {
         "label": "playbook_held_out",
         "start": "2023-02-03",
-        "end": "2026-11-26",
+        "end": "2026-11-27",
         "years": 3.81,
         "starting_equity": 1000000.0,
-        "ending_equity": 1123572.21,
-        "cagr_pct": 3.1,
-        "max_drawdown_pct": -19.91,
-        "sharpe": 0.32,
-        "total_return_pct": 12.36,
-        "trades_taken": 1741,
+        "ending_equity": 1117970.18,
+        "cagr_pct": 2.97,
+        "max_drawdown_pct": -20.31,
+        "sharpe": 0.31,
+        "total_return_pct": 11.8,
+        "trades_taken": 1746,
         "signals_declined": 39340,
-        "win_rate": 28.5,
-        "avg_r": 0.123,
+        "win_rate": 28.4,
+        "avg_r": 0.12,
         "payoff": 2.93,
         "exposure_pct": 99.9,
         "equity_curve": [
@@ -10177,46 +10177,51 @@
           {
             "day": "2026-10-30",
             "equity": 1230564.27,
-            "open": 22
+            "open": 23
           },
           {
             "day": "2026-11-03",
             "equity": 1223392.42,
-            "open": 21
+            "open": 23
           },
           {
             "day": "2026-11-05",
             "equity": 1218533.65,
-            "open": 24
+            "open": 26
           },
           {
             "day": "2026-11-09",
             "equity": 1202932.58,
-            "open": 22
+            "open": 24
           },
           {
             "day": "2026-11-12",
             "equity": 1202932.58,
-            "open": 44
+            "open": 48
           },
           {
             "day": "2026-11-16",
             "equity": 1183560.01,
-            "open": 42
+            "open": 46
           },
           {
             "day": "2026-11-18",
             "equity": 1168035.61,
-            "open": 33
+            "open": 37
           },
           {
             "day": "2026-11-20",
             "equity": 1155230.91,
-            "open": 24
+            "open": 28
           },
           {
             "day": "2026-11-25",
             "equity": 1131073.7,
+            "open": 9
+          },
+          {
+            "day": "2026-11-27",
+            "equity": 1117970.18,
             "open": 5
           }
         ]
@@ -10224,18 +10229,18 @@
       {
         "label": "playbook_no_vol_adjust",
         "start": "2023-02-03",
-        "end": "2026-11-26",
+        "end": "2026-11-27",
         "years": 3.81,
         "starting_equity": 1000000.0,
-        "ending_equity": 1184003.19,
-        "cagr_pct": 4.53,
-        "max_drawdown_pct": -19.53,
-        "sharpe": 0.44,
-        "total_return_pct": 18.4,
-        "trades_taken": 1772,
+        "ending_equity": 1178099.84,
+        "cagr_pct": 4.39,
+        "max_drawdown_pct": -19.94,
+        "sharpe": 0.43,
+        "total_return_pct": 17.81,
+        "trades_taken": 1777,
         "signals_declined": 39309,
-        "win_rate": 27.8,
-        "avg_r": 0.143,
+        "win_rate": 27.7,
+        "avg_r": 0.14,
         "payoff": 3.1,
         "exposure_pct": 99.9,
         "equity_curve": [
@@ -12542,46 +12547,51 @@
           {
             "day": "2026-10-30",
             "equity": 1296756.78,
-            "open": 22
+            "open": 23
           },
           {
             "day": "2026-11-03",
             "equity": 1289198.95,
-            "open": 21
+            "open": 23
           },
           {
             "day": "2026-11-05",
             "equity": 1284073.81,
-            "open": 24
+            "open": 26
           },
           {
             "day": "2026-11-09",
             "equity": 1267633.59,
-            "open": 22
+            "open": 24
           },
           {
             "day": "2026-11-12",
             "equity": 1267633.59,
-            "open": 44
+            "open": 48
           },
           {
             "day": "2026-11-16",
             "equity": 1247217.53,
-            "open": 42
+            "open": 46
           },
           {
             "day": "2026-11-18",
             "equity": 1230858.13,
-            "open": 33
+            "open": 37
           },
           {
             "day": "2026-11-20",
             "equity": 1217364.69,
-            "open": 24
+            "open": 28
           },
           {
             "day": "2026-11-25",
             "equity": 1191908.15,
+            "open": 9
+          },
+          {
+            "day": "2026-11-27",
+            "equity": 1178099.84,
             "open": 5
           }
         ]
@@ -12589,18 +12599,18 @@
       {
         "label": "reactive_held_out",
         "start": "2023-02-03",
-        "end": "2026-11-26",
+        "end": "2026-11-27",
         "years": 3.81,
         "starting_equity": 1000000.0,
-        "ending_equity": 993333.02,
-        "cagr_pct": -0.18,
-        "max_drawdown_pct": -35.69,
-        "sharpe": 0.06,
-        "total_return_pct": -0.67,
-        "trades_taken": 1472,
-        "signals_declined": 42646,
-        "win_rate": 27.2,
-        "avg_r": 0.054,
+        "ending_equity": 984385.34,
+        "cagr_pct": -0.41,
+        "max_drawdown_pct": -36.27,
+        "sharpe": 0.05,
+        "total_return_pct": -1.56,
+        "trades_taken": 1480,
+        "signals_declined": 42657,
+        "win_rate": 27.1,
+        "avg_r": 0.047,
         "payoff": 2.86,
         "exposure_pct": 94.2,
         "equity_curve": [
@@ -14931,41 +14941,46 @@
           },
           {
             "day": "2026-11-16",
-            "equity": 1083542.85,
+            "equity": 1084786.61,
             "open": 58
           },
           {
             "day": "2026-11-18",
-            "equity": 1061701.99,
-            "open": 53
+            "equity": 1062941.63,
+            "open": 54
           },
           {
             "day": "2026-11-20",
-            "equity": 1052220.9,
-            "open": 53
+            "equity": 1053456.53,
+            "open": 56
           },
           {
             "day": "2026-11-25",
-            "equity": 1004045.46,
-            "open": 9
+            "equity": 1006394.0,
+            "open": 16
+          },
+          {
+            "day": "2026-11-27",
+            "equity": 984385.34,
+            "open": 10
           }
         ]
       },
       {
         "label": "no_gating",
         "start": "2007-09-17",
-        "end": "2026-11-26",
-        "years": 19.19,
+        "end": "2026-11-27",
+        "years": 19.2,
         "starting_equity": 1000000.0,
-        "ending_equity": 1093040.28,
-        "cagr_pct": 0.46,
+        "ending_equity": 1100446.75,
+        "cagr_pct": 0.5,
         "max_drawdown_pct": -44.28,
         "sharpe": 0.1,
-        "total_return_pct": 9.3,
-        "trades_taken": 8725,
-        "signals_declined": 138749,
-        "win_rate": 29.0,
-        "avg_r": 0.056,
+        "total_return_pct": 10.04,
+        "trades_taken": 8722,
+        "signals_declined": 138784,
+        "win_rate": 29.1,
+        "avg_r": 0.057,
         "payoff": 2.63,
         "exposure_pct": 100.0,
         "equity_curve": [
@@ -17031,12 +17046,12 @@
           },
           {
             "day": "2026-11-02",
-            "equity": 1248410.85,
+            "equity": 1249078.25,
             "open": 58
           },
           {
             "day": "2026-11-18",
-            "equity": 1180004.49,
+            "equity": 1190049.41,
             "open": 57
           }
         ]
@@ -17047,288 +17062,288 @@
         {
           "positions": 100,
           "total_risk_pct": 6.0,
-          "cagr_pct": 6.44,
+          "cagr_pct": 6.35,
           "max_drawdown_pct": -17.53,
-          "sharpe": 0.57,
-          "trades": 2774
+          "sharpe": 0.56,
+          "trades": 2779
         },
         {
           "positions": 40,
           "total_risk_pct": 7.0,
-          "cagr_pct": 6.22,
-          "max_drawdown_pct": -23.91,
+          "cagr_pct": 6.19,
+          "max_drawdown_pct": -23.97,
           "sharpe": 0.51,
-          "trades": 1208
+          "trades": 1209
         },
         {
           "positions": 60,
           "total_risk_pct": 9.0,
-          "cagr_pct": 6.2,
-          "max_drawdown_pct": -23.64,
+          "cagr_pct": 6.07,
+          "max_drawdown_pct": -23.96,
           "sharpe": 0.47,
-          "trades": 1634
+          "trades": 1638
         },
         {
           "positions": 100,
           "total_risk_pct": 7.0,
-          "cagr_pct": 6.03,
+          "cagr_pct": 5.94,
           "max_drawdown_pct": -19.99,
-          "sharpe": 0.51,
-          "trades": 2742
+          "sharpe": 0.5,
+          "trades": 2747
         },
         {
           "positions": 70,
           "total_risk_pct": 8.0,
-          "cagr_pct": 5.96,
-          "max_drawdown_pct": -21.1,
-          "sharpe": 0.48,
-          "trades": 1959
+          "cagr_pct": 5.8,
+          "max_drawdown_pct": -21.55,
+          "sharpe": 0.46,
+          "trades": 1964
         },
         {
           "positions": 100,
           "total_risk_pct": 8.0,
-          "cagr_pct": 5.81,
+          "cagr_pct": 5.7,
           "max_drawdown_pct": -20.71,
-          "sharpe": 0.47,
-          "trades": 2669
-        },
-        {
-          "positions": 80,
-          "total_risk_pct": 6.0,
-          "cagr_pct": 5.73,
-          "max_drawdown_pct": -18.08,
-          "sharpe": 0.52,
-          "trades": 2317
-        },
-        {
-          "positions": 70,
-          "total_risk_pct": 6.0,
-          "cagr_pct": 5.66,
-          "max_drawdown_pct": -18.04,
-          "sharpe": 0.54,
-          "trades": 2045
-        },
-        {
-          "positions": 80,
-          "total_risk_pct": 8.0,
-          "cagr_pct": 5.65,
-          "max_drawdown_pct": -20.52,
           "sharpe": 0.46,
-          "trades": 2206
+          "trades": 2674
+        },
+        {
+          "positions": 80,
+          "total_risk_pct": 6.0,
+          "cagr_pct": 5.62,
+          "max_drawdown_pct": -18.25,
+          "sharpe": 0.52,
+          "trades": 2322
         },
         {
           "positions": 100,
           "total_risk_pct": 5.0,
-          "cagr_pct": 5.64,
+          "cagr_pct": 5.56,
           "max_drawdown_pct": -15.41,
           "sharpe": 0.57,
-          "trades": 2788
+          "trades": 2793
+        },
+        {
+          "positions": 70,
+          "total_risk_pct": 6.0,
+          "cagr_pct": 5.54,
+          "max_drawdown_pct": -18.39,
+          "sharpe": 0.52,
+          "trades": 2050
         },
         {
           "positions": 80,
-          "total_risk_pct": 9.0,
-          "cagr_pct": 5.53,
-          "max_drawdown_pct": -22.6,
-          "sharpe": 0.44,
-          "trades": 2106
+          "total_risk_pct": 8.0,
+          "cagr_pct": 5.51,
+          "max_drawdown_pct": -20.92,
+          "sharpe": 0.45,
+          "trades": 2211
         },
         {
           "positions": 50,
           "total_risk_pct": 8.0,
-          "cagr_pct": 5.5,
-          "max_drawdown_pct": -23.15,
+          "cagr_pct": 5.49,
+          "max_drawdown_pct": -23.17,
           "sharpe": 0.44,
-          "trades": 1463
+          "trades": 1464
         },
         {
           "positions": 40,
           "total_risk_pct": 6.0,
-          "cagr_pct": 5.49,
-          "max_drawdown_pct": -22.09,
+          "cagr_pct": 5.47,
+          "max_drawdown_pct": -22.14,
           "sharpe": 0.5,
-          "trades": 1210
+          "trades": 1211
         },
         {
           "positions": 40,
           "total_risk_pct": 9.0,
-          "cagr_pct": 5.4,
-          "max_drawdown_pct": -25.72,
-          "sharpe": 0.42,
+          "cagr_pct": 5.47,
+          "max_drawdown_pct": -25.5,
+          "sharpe": 0.43,
           "trades": 1150
         },
         {
-          "positions": 100,
-          "total_risk_pct": 9.0,
-          "cagr_pct": 5.39,
-          "max_drawdown_pct": -21.0,
-          "sharpe": 0.44,
-          "trades": 2538
-        },
-        {
           "positions": 40,
           "total_risk_pct": 8.0,
-          "cagr_pct": 5.35,
-          "max_drawdown_pct": -26.95,
+          "cagr_pct": 5.4,
+          "max_drawdown_pct": -26.83,
           "sharpe": 0.42,
-          "trades": 1189
+          "trades": 1190
+        },
+        {
+          "positions": 80,
+          "total_risk_pct": 9.0,
+          "cagr_pct": 5.37,
+          "max_drawdown_pct": -22.6,
+          "sharpe": 0.43,
+          "trades": 2111
         },
         {
           "positions": 50,
           "total_risk_pct": 9.0,
-          "cagr_pct": 5.31,
-          "max_drawdown_pct": -24.58,
-          "sharpe": 0.41,
+          "cagr_pct": 5.35,
+          "max_drawdown_pct": -24.45,
+          "sharpe": 0.42,
           "trades": 1409
         },
         {
+          "positions": 100,
+          "total_risk_pct": 9.0,
+          "cagr_pct": 5.26,
+          "max_drawdown_pct": -21.0,
+          "sharpe": 0.43,
+          "trades": 2543
+        },
+        {
           "positions": 80,
           "total_risk_pct": 7.0,
-          "cagr_pct": 5.25,
-          "max_drawdown_pct": -20.47,
-          "sharpe": 0.45,
-          "trades": 2288
+          "cagr_pct": 5.13,
+          "max_drawdown_pct": -20.81,
+          "sharpe": 0.44,
+          "trades": 2293
+        },
+        {
+          "positions": 50,
+          "total_risk_pct": 7.0,
+          "cagr_pct": 4.88,
+          "max_drawdown_pct": -22.84,
+          "sharpe": 0.42,
+          "trades": 1485
+        },
+        {
+          "positions": 70,
+          "total_risk_pct": 7.0,
+          "cagr_pct": 4.86,
+          "max_drawdown_pct": -21.84,
+          "sharpe": 0.43,
+          "trades": 2027
         },
         {
           "positions": 70,
           "total_risk_pct": 9.0,
-          "cagr_pct": 5.04,
-          "max_drawdown_pct": -22.47,
-          "sharpe": 0.41,
-          "trades": 1875
+          "cagr_pct": 4.86,
+          "max_drawdown_pct": -22.53,
+          "sharpe": 0.4,
+          "trades": 1880
         },
         {
           "positions": 60,
           "total_risk_pct": 8.0,
-          "cagr_pct": 5.02,
-          "max_drawdown_pct": -23.33,
-          "sharpe": 0.41,
-          "trades": 1711
-        },
-        {
-          "positions": 70,
-          "total_risk_pct": 7.0,
-          "cagr_pct": 5.0,
-          "max_drawdown_pct": -21.45,
-          "sharpe": 0.44,
-          "trades": 2022
-        },
-        {
-          "positions": 50,
-          "total_risk_pct": 7.0,
-          "cagr_pct": 4.91,
-          "max_drawdown_pct": -22.78,
-          "sharpe": 0.42,
-          "trades": 1484
+          "cagr_pct": 4.83,
+          "max_drawdown_pct": -23.85,
+          "sharpe": 0.4,
+          "trades": 1716
         },
         {
           "positions": 70,
           "total_risk_pct": 5.0,
-          "cagr_pct": 4.9,
-          "max_drawdown_pct": -15.73,
-          "sharpe": 0.54,
-          "trades": 2057
+          "cagr_pct": 4.8,
+          "max_drawdown_pct": -16.02,
+          "sharpe": 0.52,
+          "trades": 2062
         },
         {
           "positions": 60,
           "total_risk_pct": 7.0,
-          "cagr_pct": 4.87,
-          "max_drawdown_pct": -22.56,
-          "sharpe": 0.42,
-          "trades": 1763
+          "cagr_pct": 4.7,
+          "max_drawdown_pct": -23.02,
+          "sharpe": 0.41,
+          "trades": 1768
         },
         {
           "positions": 60,
           "total_risk_pct": 6.0,
-          "cagr_pct": 4.53,
-          "max_drawdown_pct": -19.53,
-          "sharpe": 0.44,
-          "trades": 1772
+          "cagr_pct": 4.39,
+          "max_drawdown_pct": -19.94,
+          "sharpe": 0.43,
+          "trades": 1777
         },
         {
           "positions": 60,
           "total_risk_pct": 5.0,
-          "cagr_pct": 4.42,
-          "max_drawdown_pct": -16.25,
-          "sharpe": 0.48,
-          "trades": 1773
+          "cagr_pct": 4.31,
+          "max_drawdown_pct": -16.59,
+          "sharpe": 0.47,
+          "trades": 1778
         },
         {
           "positions": 80,
           "total_risk_pct": 5.0,
-          "cagr_pct": 4.33,
-          "max_drawdown_pct": -16.92,
-          "sharpe": 0.48,
-          "trades": 2329
+          "cagr_pct": 4.25,
+          "max_drawdown_pct": -17.17,
+          "sharpe": 0.47,
+          "trades": 2334
         },
         {
           "positions": 50,
           "total_risk_pct": 6.0,
-          "cagr_pct": 4.02,
-          "max_drawdown_pct": -20.39,
+          "cagr_pct": 4.0,
+          "max_drawdown_pct": -20.44,
           "sharpe": 0.4,
-          "trades": 1489
+          "trades": 1490
         },
         {
           "positions": 40,
           "total_risk_pct": 5.0,
-          "cagr_pct": 3.96,
-          "max_drawdown_pct": -19.81,
+          "cagr_pct": 3.94,
+          "max_drawdown_pct": -19.85,
           "sharpe": 0.44,
-          "trades": 1221
+          "trades": 1222
         },
         {
           "positions": 50,
           "total_risk_pct": 5.0,
-          "cagr_pct": 3.6,
-          "max_drawdown_pct": -17.37,
+          "cagr_pct": 3.59,
+          "max_drawdown_pct": -17.42,
           "sharpe": 0.42,
-          "trades": 1489
+          "trades": 1490
         }
       ],
-      "median_cagr": 5.37,
-      "p25_cagr": 4.9,
-      "p75_cagr": 5.66,
-      "min_cagr": 3.6,
-      "max_cagr": 6.44,
-      "median_drawdown": -20.86,
+      "median_cagr": 5.36,
+      "p25_cagr": 4.81,
+      "p75_cagr": 5.55,
+      "min_cagr": 3.59,
+      "max_cagr": 6.35,
+      "median_drawdown": -20.96,
       "share_beating_index": 0.0,
       "share_beating_fund_median": 0.0,
-      "selection_rank_correlation": 0.34,
+      "selection_rank_correlation": 0.38,
       "by_period": [
         {
           "period": "2023-02 to 2023-11",
-          "bot_median_cagr": 59.19,
-          "bot_p25_cagr": 54.59,
-          "bot_p75_cagr": 62.18,
-          "index_cagr": 22.73,
-          "excess_vs_index": 36.45
+          "bot_median_cagr": 58.68,
+          "bot_p25_cagr": 53.93,
+          "bot_p75_cagr": 61.49,
+          "index_cagr": 23.22,
+          "excess_vs_index": 35.46
         },
         {
           "period": "2023-11 to 2024-11",
-          "bot_median_cagr": 18.62,
-          "bot_p25_cagr": 16.24,
-          "bot_p75_cagr": 20.15,
-          "index_cagr": 27.92,
-          "excess_vs_index": -9.3
+          "bot_median_cagr": 18.56,
+          "bot_p25_cagr": 16.2,
+          "bot_p75_cagr": 20.08,
+          "index_cagr": 26.84,
+          "excess_vs_index": -8.28
         },
         {
           "period": "2024-11 to 2025-11",
-          "bot_median_cagr": -11.13,
-          "bot_p25_cagr": -12.79,
-          "bot_p75_cagr": -9.6,
-          "index_cagr": 5.54,
-          "excess_vs_index": -16.68
+          "bot_median_cagr": -10.8,
+          "bot_p25_cagr": -12.17,
+          "bot_p75_cagr": -9.93,
+          "index_cagr": 6.31,
+          "excess_vs_index": -17.11
         },
         {
           "period": "2025-11 to 2026-11",
-          "bot_median_cagr": -16.93,
-          "bot_p25_cagr": -20.03,
-          "bot_p75_cagr": -15.04,
-          "index_cagr": 0.01,
-          "excess_vs_index": -16.94
+          "bot_median_cagr": -17.35,
+          "bot_p25_cagr": -20.71,
+          "bot_p75_cagr": -15.45,
+          "index_cagr": 1.9,
+          "excess_vs_index": -19.25
         }
       ],
-      "note": "Returns are extremely lumpy: across 4 twelve-month periods the account ran from -17 to +36 points against the index. Any single window's CAGR is mostly a statement about which years it contains, so the period table below matters more than the headline. 30 defensible book structures (40-100 positions, 5-9% total risk) run over the held-out window. Median 5.37% a year, 4.9% to 5.7% across the middle half. Pre-split ranking carried a rank correlation of +0.34 with held-out return, which is too weak to select on."
+      "note": "Returns are extremely lumpy: across 4 twelve-month periods the account ran from -19 to +35 points against the index. Any single window's CAGR is mostly a statement about which years it contains, so the period table below matters more than the headline. 30 defensible book structures (40-100 positions, 5-9% total risk) run over the held-out window. Median 5.36% a year, 4.8% to 5.6% across the middle half. Pre-split ranking carried a rank correlation of +0.38 with held-out return, which is too weak to select on."
     },
     "regime_timing": {
       "available": true,
@@ -17339,22 +17354,22 @@
       ],
       "health": {
         "completed_switches": 10,
-        "exposure_pct": 50.7,
-        "expected_exposure_pct": 69.2,
+        "exposure_pct": 50.9,
+        "expected_exposure_pct": 69.1,
         "invested_avg_daily_pct": 0.0428,
-        "cash_avg_daily_pct": -0.0135,
-        "discrimination_pp": 0.0563,
+        "cash_avg_daily_pct": -0.0086,
+        "discrimination_pp": 0.0514,
         "status": "tracking",
-        "note": "Over 10 switches, invested days returned +0.043% against -0.014% out \u2014 a gap of +0.056pp. The rule is still discriminating, at 51% exposure against 69% in the study."
+        "note": "Over 10 switches, invested days returned +0.043% against -0.009% out \u2014 a gap of +0.051pp. The rule is still discriminating, at 51% exposure against 69% in the study."
       },
       "timed": {
         "label": "regime_timing",
         "start": "2023-02-03",
-        "end": "2026-11-27",
-        "cagr_pct": 14.25,
+        "end": "2026-11-30",
+        "cagr_pct": 14.23,
         "max_drawdown_pct": -13.56,
         "return_per_drawdown": 1.05,
-        "exposure_pct": 69.2,
+        "exposure_pct": 69.1,
         "switches": 14,
         "mean_hold_days": 136.0,
         "cash_rate_pct": 6.0,
@@ -19700,10 +19715,10 @@
       "buy_and_hold": {
         "label": "buy_and_hold",
         "start": "2023-02-03",
-        "end": "2026-11-27",
-        "cagr_pct": 13.13,
+        "end": "2026-11-30",
+        "cagr_pct": 13.64,
         "max_drawdown_pct": -18.84,
-        "return_per_drawdown": 0.7,
+        "return_per_drawdown": 0.72,
         "exposure_pct": 100.0,
         "switches": 0,
         "mean_hold_days": 0.0,
@@ -22056,7 +22071,7 @@
         {
           "cash_rate_pct": 3.0,
           "tax_pct": 0.0,
-          "cagr_pct": 15.34,
+          "cagr_pct": 15.3,
           "max_drawdown_pct": -10.38,
           "beats_buy_and_hold": true,
           "beats_fund_median": true
@@ -22064,15 +22079,15 @@
         {
           "cash_rate_pct": 3.0,
           "tax_pct": 20.0,
-          "cagr_pct": 13.28,
+          "cagr_pct": 13.25,
           "max_drawdown_pct": -14.4,
-          "beats_buy_and_hold": true,
+          "beats_buy_and_hold": false,
           "beats_fund_median": true
         },
         {
           "cash_rate_pct": 4.0,
           "tax_pct": 0.0,
-          "cagr_pct": 15.67,
+          "cagr_pct": 15.64,
           "max_drawdown_pct": -10.09,
           "beats_buy_and_hold": true,
           "beats_fund_median": true
@@ -22080,15 +22095,15 @@
         {
           "cash_rate_pct": 4.0,
           "tax_pct": 20.0,
-          "cagr_pct": 13.61,
+          "cagr_pct": 13.58,
           "max_drawdown_pct": -14.12,
-          "beats_buy_and_hold": true,
+          "beats_buy_and_hold": false,
           "beats_fund_median": true
         },
         {
           "cash_rate_pct": 5.0,
           "tax_pct": 0.0,
-          "cagr_pct": 16.0,
+          "cagr_pct": 15.97,
           "max_drawdown_pct": -9.8,
           "beats_buy_and_hold": true,
           "beats_fund_median": true
@@ -22096,7 +22111,7 @@
         {
           "cash_rate_pct": 5.0,
           "tax_pct": 20.0,
-          "cagr_pct": 13.93,
+          "cagr_pct": 13.9,
           "max_drawdown_pct": -13.84,
           "beats_buy_and_hold": true,
           "beats_fund_median": true
@@ -22104,7 +22119,7 @@
         {
           "cash_rate_pct": 6.0,
           "tax_pct": 0.0,
-          "cagr_pct": 16.33,
+          "cagr_pct": 16.3,
           "max_drawdown_pct": -9.51,
           "beats_buy_and_hold": true,
           "beats_fund_median": true
@@ -22112,7 +22127,7 @@
         {
           "cash_rate_pct": 6.0,
           "tax_pct": 20.0,
-          "cagr_pct": 14.25,
+          "cagr_pct": 14.23,
           "max_drawdown_pct": -13.56,
           "beats_buy_and_hold": true,
           "beats_fund_median": true
@@ -22120,7 +22135,7 @@
         {
           "cash_rate_pct": 7.0,
           "tax_pct": 0.0,
-          "cagr_pct": 16.66,
+          "cagr_pct": 16.63,
           "max_drawdown_pct": -9.22,
           "beats_buy_and_hold": true,
           "beats_fund_median": true
@@ -22128,7 +22143,7 @@
         {
           "cash_rate_pct": 7.0,
           "tax_pct": 20.0,
-          "cagr_pct": 14.57,
+          "cagr_pct": 14.55,
           "max_drawdown_pct": -13.29,
           "beats_buy_and_hold": true,
           "beats_fund_median": true
@@ -22142,38 +22157,115 @@
         {
           "run": "playbook_held_out",
           "window_years": 3,
-          "bot_cagr_pct": 3.1,
-          "bot_max_drawdown_pct": -19.91,
-          "bot_sharpe": 0.32,
-          "index_cagr_pct": 13.31,
+          "bot_cagr_pct": 2.97,
+          "bot_max_drawdown_pct": -20.31,
+          "bot_sharpe": 0.31,
+          "index_cagr_pct": 13.13,
           "funds_counted": 702,
           "fund_median_cagr": 10.27,
           "fund_p75_cagr": 13.36,
           "fund_p90_cagr": 16.13,
           "fund_best_cagr": 33.96,
-          "percentile": 1.1,
+          "percentile": 0.9,
           "beats_median": false,
           "beats_index": false,
           "fund_median_drawdown": -27.45,
           "drawdown_better_than_median": true,
-          "bot_return_per_drawdown": 0.156,
+          "bot_return_per_drawdown": 0.146,
           "fund_return_per_drawdown": 0.374,
           "risk_adjusted_better": false,
           "fund_median_sharpe": 0.31,
-          "sharpe_percentile": 51.7,
+          "sharpe_percentile": 50.7,
+          "drawdown_percentile": 68.7,
+          "funds_dominating": 220,
+          "funds_dominating_pct": 31.3,
+          "scorecard": [
+            {
+              "dimension": "Beats the free alternative (Nifty 500 buy-and-hold)",
+              "bot": "2.97%",
+              "reference": "13.13%",
+              "verdict": false
+            },
+            {
+              "dimension": "Return vs the median professional fund",
+              "bot": "2.97%",
+              "reference": "10.27%",
+              "verdict": false
+            },
+            {
+              "dimension": "Worst drawdown vs the median fund",
+              "bot": "-20.3%",
+              "reference": "-27.4%",
+              "verdict": true
+            },
+            {
+              "dimension": "Return per unit of drawdown",
+              "bot": "0.15",
+              "reference": "0.37",
+              "verdict": false
+            },
+            {
+              "dimension": "Sharpe ratio (how professionals are measured)",
+              "bot": "0.31",
+              "reference": "0.31",
+              "verdict": null
+            },
+            {
+              "dimension": "Funds beating it on return AND drawdown",
+              "bot": "31.3%",
+              "reference": "50% would be average",
+              "verdict": true
+            }
+          ],
+          "verdict": "The account's 3.0% CAGR is below 99% of 702 professionally managed funds, but loses to Nifty 500 buy-and-hold (13.1%), which needed no work at all, with a shallower worst drawdown (-20% against a fund median of -27%).",
+          "uncertainty": {
+            "trades": 1746,
+            "eligible_pool": 41086,
+            "point_estimate_cagr": 2.97,
+            "ci_low_cagr": 13.32,
+            "ci_high_cagr": 25.97,
+            "median_resample_cagr": 19.14,
+            "share_positive": 100.0,
+            "share_beating_index": 95.5,
+            "share_beating_fund_median": 99.3,
+            "note": "1,746 trades drawn from 41,086 eligible signals. Resampling that pool to the same count puts 90% of outcomes between 13.3% and 26.0% a year, with a median of 19.1% \u2014 against a realised 3.0%. The width is what 1,746 draws from a right-skewed distribution buys you, and any gap below the median is the cost of only being able to enter when capacity frees up, which happens fastest after a loss."
+          }
+        },
+        {
+          "run": "playbook_no_vol_adjust",
+          "window_years": 3,
+          "bot_cagr_pct": 4.39,
+          "bot_max_drawdown_pct": -19.94,
+          "bot_sharpe": 0.43,
+          "index_cagr_pct": 13.13,
+          "funds_counted": 702,
+          "fund_median_cagr": 10.27,
+          "fund_p75_cagr": 13.36,
+          "fund_p90_cagr": 16.13,
+          "fund_best_cagr": 33.96,
+          "percentile": 1.3,
+          "beats_median": false,
+          "beats_index": false,
+          "fund_median_drawdown": -27.45,
+          "drawdown_better_than_median": true,
+          "bot_return_per_drawdown": 0.22,
+          "fund_return_per_drawdown": 0.374,
+          "risk_adjusted_better": false,
+          "fund_median_sharpe": 0.31,
+          "sharpe_percentile": 68.7,
           "drawdown_percentile": 70.5,
           "funds_dominating": 207,
           "funds_dominating_pct": 29.5,
           "scorecard": [
             {
               "dimension": "Beats the free alternative (Nifty 500 buy-and-hold)",
-              "bot": "3.10%",
-              "reference": "13.31%",
+              "bot": "4.39%",
+              "reference": "13.13%",
               "verdict": false
             },
             {
               "dimension": "Return vs the median professional fund",
-              "bot": "3.10%",
+              "bot": "4.39%",
               "reference": "10.27%",
               "verdict": false
             },
@@ -22185,15 +22277,15 @@
             },
             {
               "dimension": "Return per unit of drawdown",
-              "bot": "0.16",
+              "bot": "0.22",
               "reference": "0.37",
               "verdict": false
             },
             {
               "dimension": "Sharpe ratio (how professionals are measured)",
-              "bot": "0.32",
+              "bot": "0.43",
               "reference": "0.31",
-              "verdict": null
+              "verdict": true
             },
             {
               "dimension": "Funds beating it on return AND drawdown",
@@ -22202,92 +22294,15 @@
               "verdict": true
             }
           ],
-          "verdict": "The account's 3.1% CAGR is below 99% of 702 professionally managed funds, but loses to Nifty 500 buy-and-hold (13.3%), which needed no work at all, with a shallower worst drawdown (-20% against a fund median of -27%).",
-          "uncertainty": {
-            "trades": 1741,
-            "eligible_pool": 41081,
-            "point_estimate_cagr": 3.1,
-            "ci_low_cagr": 13.04,
-            "ci_high_cagr": 25.45,
-            "median_resample_cagr": 19.05,
-            "share_positive": 100.0,
-            "share_beating_index": 94.1,
-            "share_beating_fund_median": 99.3,
-            "note": "1,741 trades drawn from 41,081 eligible signals. Resampling that pool to the same count puts 90% of outcomes between 13.0% and 25.5% a year, with a median of 19.1% \u2014 against a realised 3.1%. The width is what 1,741 draws from a right-skewed distribution buys you, and any gap below the median is the cost of only being able to enter when capacity frees up, which happens fastest after a loss."
-          }
-        },
-        {
-          "run": "playbook_no_vol_adjust",
-          "window_years": 3,
-          "bot_cagr_pct": 4.53,
-          "bot_max_drawdown_pct": -19.53,
-          "bot_sharpe": 0.44,
-          "index_cagr_pct": 13.31,
-          "funds_counted": 702,
-          "fund_median_cagr": 10.27,
-          "fund_p75_cagr": 13.36,
-          "fund_p90_cagr": 16.13,
-          "fund_best_cagr": 33.96,
-          "percentile": 1.3,
-          "beats_median": false,
-          "beats_index": false,
-          "fund_median_drawdown": -27.45,
-          "drawdown_better_than_median": true,
-          "bot_return_per_drawdown": 0.232,
-          "fund_return_per_drawdown": 0.374,
-          "risk_adjusted_better": false,
-          "fund_median_sharpe": 0.31,
-          "sharpe_percentile": 69.7,
-          "drawdown_percentile": 71.7,
-          "funds_dominating": 199,
-          "funds_dominating_pct": 28.3,
-          "scorecard": [
-            {
-              "dimension": "Beats the free alternative (Nifty 500 buy-and-hold)",
-              "bot": "4.53%",
-              "reference": "13.31%",
-              "verdict": false
-            },
-            {
-              "dimension": "Return vs the median professional fund",
-              "bot": "4.53%",
-              "reference": "10.27%",
-              "verdict": false
-            },
-            {
-              "dimension": "Worst drawdown vs the median fund",
-              "bot": "-19.5%",
-              "reference": "-27.4%",
-              "verdict": true
-            },
-            {
-              "dimension": "Return per unit of drawdown",
-              "bot": "0.23",
-              "reference": "0.37",
-              "verdict": false
-            },
-            {
-              "dimension": "Sharpe ratio (how professionals are measured)",
-              "bot": "0.44",
-              "reference": "0.31",
-              "verdict": true
-            },
-            {
-              "dimension": "Funds beating it on return AND drawdown",
-              "bot": "28.3%",
-              "reference": "50% would be average",
-              "verdict": true
-            }
-          ],
-          "verdict": "The account's 4.5% CAGR is below 99% of 702 professionally managed funds, but loses to Nifty 500 buy-and-hold (13.3%), which needed no work at all, with a shallower worst drawdown (-20% against a fund median of -27%)."
+          "verdict": "The account's 4.4% CAGR is below 99% of 702 professionally managed funds, but loses to Nifty 500 buy-and-hold (13.1%), which needed no work at all, with a shallower worst drawdown (-20% against a fund median of -27%)."
         },
         {
           "run": "reactive_held_out",
           "window_years": 3,
-          "bot_cagr_pct": -0.18,
-          "bot_max_drawdown_pct": -35.69,
-          "bot_sharpe": 0.06,
-          "index_cagr_pct": 13.31,
+          "bot_cagr_pct": -0.41,
+          "bot_max_drawdown_pct": -36.27,
+          "bot_sharpe": 0.05,
+          "index_cagr_pct": 13.13,
           "funds_counted": 702,
           "fund_median_cagr": 10.27,
           "fund_p75_cagr": 13.36,
@@ -22298,30 +22313,30 @@
           "beats_index": false,
           "fund_median_drawdown": -27.45,
           "drawdown_better_than_median": false,
-          "bot_return_per_drawdown": -0.005,
+          "bot_return_per_drawdown": -0.011,
           "fund_return_per_drawdown": 0.374,
           "risk_adjusted_better": false,
           "fund_median_sharpe": 0.31,
-          "sharpe_percentile": 16.1,
-          "drawdown_percentile": 30.6,
-          "funds_dominating": 485,
-          "funds_dominating_pct": 69.1,
+          "sharpe_percentile": 15.1,
+          "drawdown_percentile": 27.8,
+          "funds_dominating": 505,
+          "funds_dominating_pct": 71.9,
           "scorecard": [
             {
               "dimension": "Beats the free alternative (Nifty 500 buy-and-hold)",
-              "bot": "-0.18%",
-              "reference": "13.31%",
+              "bot": "-0.41%",
+              "reference": "13.13%",
               "verdict": false
             },
             {
               "dimension": "Return vs the median professional fund",
-              "bot": "-0.18%",
+              "bot": "-0.41%",
               "reference": "10.27%",
               "verdict": false
             },
             {
               "dimension": "Worst drawdown vs the median fund",
-              "bot": "-35.7%",
+              "bot": "-36.3%",
               "reference": "-27.4%",
               "verdict": false
             },
@@ -22333,26 +22348,26 @@
             },
             {
               "dimension": "Sharpe ratio (how professionals are measured)",
-              "bot": "0.06",
+              "bot": "0.05",
               "reference": "0.31",
               "verdict": false
             },
             {
               "dimension": "Funds beating it on return AND drawdown",
-              "bot": "69.1%",
+              "bot": "71.9%",
               "reference": "50% would be average",
               "verdict": false
             }
           ],
-          "verdict": "The account's -0.2% CAGR is below 100% of 702 professionally managed funds, but loses to Nifty 500 buy-and-hold (13.3%), which needed no work at all, but with a deeper worst drawdown (-36% against a fund median of -27%)."
+          "verdict": "The account's -0.4% CAGR is below 100% of 702 professionally managed funds, but loses to Nifty 500 buy-and-hold (13.1%), which needed no work at all, but with a deeper worst drawdown (-36% against a fund median of -27%)."
         },
         {
           "run": "no_gating",
           "window_years": 10,
-          "bot_cagr_pct": 0.46,
+          "bot_cagr_pct": 0.5,
           "bot_max_drawdown_pct": -44.28,
           "bot_sharpe": 0.1,
-          "index_cagr_pct": 10.11,
+          "index_cagr_pct": 10.08,
           "funds_counted": 331,
           "fund_median_cagr": 11.95,
           "fund_p75_cagr": 13.95,
@@ -22363,7 +22378,7 @@
           "beats_index": false,
           "fund_median_drawdown": -35.89,
           "drawdown_better_than_median": false,
-          "bot_return_per_drawdown": 0.01,
+          "bot_return_per_drawdown": 0.011,
           "fund_return_per_drawdown": 0.333,
           "risk_adjusted_better": false,
           "fund_median_sharpe": 0.28,
@@ -22374,13 +22389,13 @@
           "scorecard": [
             {
               "dimension": "Beats the free alternative (Nifty 500 buy-and-hold)",
-              "bot": "0.46%",
-              "reference": "10.11%",
+              "bot": "0.50%",
+              "reference": "10.08%",
               "verdict": false
             },
             {
               "dimension": "Return vs the median professional fund",
-              "bot": "0.46%",
+              "bot": "0.50%",
               "reference": "11.95%",
               "verdict": false
             },
@@ -22415,78 +22430,78 @@
       "headline": {
         "run": "playbook_held_out",
         "window_years": 3,
-        "bot_cagr_pct": 3.1,
-        "bot_max_drawdown_pct": -19.91,
-        "bot_sharpe": 0.32,
-        "index_cagr_pct": 13.31,
+        "bot_cagr_pct": 2.97,
+        "bot_max_drawdown_pct": -20.31,
+        "bot_sharpe": 0.31,
+        "index_cagr_pct": 13.13,
         "funds_counted": 702,
         "fund_median_cagr": 10.27,
         "fund_p75_cagr": 13.36,
         "fund_p90_cagr": 16.13,
         "fund_best_cagr": 33.96,
-        "percentile": 1.1,
+        "percentile": 0.9,
         "beats_median": false,
         "beats_index": false,
         "fund_median_drawdown": -27.45,
         "drawdown_better_than_median": true,
-        "bot_return_per_drawdown": 0.156,
+        "bot_return_per_drawdown": 0.146,
         "fund_return_per_drawdown": 0.374,
         "risk_adjusted_better": false,
         "fund_median_sharpe": 0.31,
-        "sharpe_percentile": 51.7,
-        "drawdown_percentile": 70.5,
-        "funds_dominating": 207,
-        "funds_dominating_pct": 29.5,
+        "sharpe_percentile": 50.7,
+        "drawdown_percentile": 68.7,
+        "funds_dominating": 220,
+        "funds_dominating_pct": 31.3,
         "scorecard": [
           {
             "dimension": "Beats the free alternative (Nifty 500 buy-and-hold)",
-            "bot": "3.10%",
-            "reference": "13.31%",
+            "bot": "2.97%",
+            "reference": "13.13%",
             "verdict": false
           },
           {
             "dimension": "Return vs the median professional fund",
-            "bot": "3.10%",
+            "bot": "2.97%",
             "reference": "10.27%",
             "verdict": false
           },
           {
             "dimension": "Worst drawdown vs the median fund",
-            "bot": "-19.9%",
+            "bot": "-20.3%",
             "reference": "-27.4%",
             "verdict": true
           },
           {
             "dimension": "Return per unit of drawdown",
-            "bot": "0.16",
+            "bot": "0.15",
             "reference": "0.37",
             "verdict": false
           },
           {
             "dimension": "Sharpe ratio (how professionals are measured)",
-            "bot": "0.32",
+            "bot": "0.31",
             "reference": "0.31",
             "verdict": null
           },
           {
             "dimension": "Funds beating it on return AND drawdown",
-            "bot": "29.5%",
+            "bot": "31.3%",
             "reference": "50% would be average",
             "verdict": true
           }
         ],
-        "verdict": "The account's 3.1% CAGR is below 99% of 702 professionally managed funds, but loses to Nifty 500 buy-and-hold (13.3%), which needed no work at all, with a shallower worst drawdown (-20% against a fund median of -27%).",
+        "verdict": "The account's 3.0% CAGR is below 99% of 702 professionally managed funds, but loses to Nifty 500 buy-and-hold (13.1%), which needed no work at all, with a shallower worst drawdown (-20% against a fund median of -27%).",
         "uncertainty": {
-          "trades": 1741,
-          "eligible_pool": 41081,
-          "point_estimate_cagr": 3.1,
-          "ci_low_cagr": 13.04,
-          "ci_high_cagr": 25.45,
-          "median_resample_cagr": 19.05,
+          "trades": 1746,
+          "eligible_pool": 41086,
+          "point_estimate_cagr": 2.97,
+          "ci_low_cagr": 13.32,
+          "ci_high_cagr": 25.97,
+          "median_resample_cagr": 19.14,
           "share_positive": 100.0,
-          "share_beating_index": 94.1,
+          "share_beating_index": 95.5,
           "share_beating_fund_median": 99.3,
-          "note": "1,741 trades drawn from 41,081 eligible signals. Resampling that pool to the same count puts 90% of outcomes between 13.0% and 25.5% a year, with a median of 19.1% \u2014 against a realised 3.1%. The width is what 1,741 draws from a right-skewed distribution buys you, and any gap below the median is the cost of only being able to enter when capacity frees up, which happens fastest after a loss."
+          "note": "1,746 trades drawn from 41,086 eligible signals. Resampling that pool to the same count puts 90% of outcomes between 13.3% and 26.0% a year, with a median of 19.1% \u2014 against a realised 3.0%. The width is what 1,746 draws from a right-skewed distribution buys you, and any gap below the median is the cost of only being able to enter when capacity frees up, which happens fastest after a loss."
         }
       },
       "answer": {
@@ -22502,7 +22517,7 @@
           "Return vs the median professional fund",
           "Return per unit of drawdown"
         ],
-        "summary": "Measured over 3 years it never saw, against 702 real funds: better on 2 of 6 measures, level on 1, worse on 3. Only 207 of them (29.5%) beat it on return and drawdown at the same time \u2014 the comparison with no axis left to pick. On Sharpe, which is how professional performance is actually judged, it sits at the 52th percentile. It earns less than the median fund in raw return, and does so taking roughly half the drawdown."
+        "summary": "Measured over 3 years it never saw, against 702 real funds: better on 2 of 6 measures, level on 1, worse on 3. Only 220 of them (31.3%) beat it on return and drawdown at the same time \u2014 the comparison with no axis left to pick. On Sharpe, which is how professional performance is actually judged, it sits at the 51th percentile. It earns less than the median fund in raw return, and does so taking roughly half the drawdown."
       },
       "caveats": [
         "Fund returns are realised money; the bot's are simulated. A simulation never hesitates, never oversleeps, and never sizes down after three losses in a row.",
@@ -22530,29 +22545,29 @@
           },
           {
             "label": "2-3%",
-            "trades": 27699,
+            "trades": 27704,
             "win_rate": 29.1,
             "avg_r": 0.215,
             "payoff": 3.15,
-            "oos_trades": 11386,
-            "oos_avg_r": 0.337
+            "oos_trades": 11391,
+            "oos_avg_r": 0.336
           },
           {
             "label": "3-4.5%",
-            "trades": 69742,
+            "trades": 69765,
             "win_rate": 28.8,
-            "avg_r": 0.17,
+            "avg_r": 0.169,
             "payoff": 3.04,
-            "oos_trades": 29202,
-            "oos_avg_r": 0.19
+            "oos_trades": 29225,
+            "oos_avg_r": 0.189
           },
           {
             "label": "4.5-6%",
-            "trades": 35502,
+            "trades": 35506,
             "win_rate": 29.9,
             "avg_r": 0.117,
             "payoff": 2.74,
-            "oos_trades": 13752,
+            "oos_trades": 13756,
             "oos_avg_r": 0.169
           },
           {
@@ -22560,7 +22575,7 @@
             "trades": 9427,
             "win_rate": 31.7,
             "avg_r": 0.058,
-            "payoff": 2.33,
+            "payoff": 2.34,
             "oos_trades": 2317,
             "oos_avg_r": 0.017
           }
@@ -22587,35 +22602,35 @@
           },
           {
             "label": "3-5%",
-            "trades": 14354,
+            "trades": 14359,
             "win_rate": 30.4,
-            "avg_r": 0.29,
+            "avg_r": 0.289,
             "payoff": 3.2,
-            "oos_trades": 6228,
-            "oos_avg_r": 0.519
+            "oos_trades": 6233,
+            "oos_avg_r": 0.517
           },
           {
             "label": "5-8%",
-            "trades": 61679,
+            "trades": 61695,
             "win_rate": 28.4,
-            "avg_r": 0.181,
+            "avg_r": 0.18,
             "payoff": 3.14,
-            "oos_trades": 25403,
-            "oos_avg_r": 0.213
+            "oos_trades": 25419,
+            "oos_avg_r": 0.212
           },
           {
             "label": "over 8%",
-            "trades": 69774,
+            "trades": 69785,
             "win_rate": 30.2,
             "avg_r": 0.123,
             "payoff": 2.72,
-            "oos_trades": 26689,
-            "oos_avg_r": 0.16
+            "oos_trades": 26700,
+            "oos_avg_r": 0.159
           }
         ],
         "monotone": true,
         "spread_r": 0.369,
-        "oos_spread_r": 0.446,
+        "oos_spread_r": 0.447,
         "verdict": "Monotone in-sample (spread 0.37R) and the direction holds out-of-sample (spread 0.45R). This is a real entry-time effect. Stop width is set as a multiple of ATR, so this is the same effect as the volatility study above, rescaled. Treat the two as one finding.",
         "duplicates": "atr_pct_at_entry"
       },
@@ -22635,35 +22650,35 @@
           },
           {
             "label": "8-15% off",
-            "trades": 23698,
+            "trades": 23709,
             "win_rate": 29.5,
             "avg_r": 0.051,
             "payoff": 2.56,
-            "oos_trades": 10664,
+            "oos_trades": 10675,
             "oos_avg_r": -0.131
           },
           {
             "label": "3-8% off",
-            "trades": 45131,
+            "trades": 45146,
             "win_rate": 29.2,
-            "avg_r": 0.18,
+            "avg_r": 0.179,
             "payoff": 3.03,
-            "oos_trades": 17792,
-            "oos_avg_r": 0.363
+            "oos_trades": 17807,
+            "oos_avg_r": 0.362
           },
           {
             "label": "within 3% of high",
-            "trades": 75376,
+            "trades": 75382,
             "win_rate": 29.3,
             "avg_r": 0.177,
             "payoff": 3.01,
-            "oos_trades": 30380,
-            "oos_avg_r": 0.272
+            "oos_trades": 30386,
+            "oos_avg_r": 0.271
           }
         ],
         "monotone": false,
         "spread_r": 0.561,
-        "oos_spread_r": 0.533,
+        "oos_spread_r": 0.532,
         "verdict": "No consistent gradient across buckets (spread 0.56R). Any single cutoff here would be a cherry-pick.",
         "duplicates": null
       },
@@ -22683,30 +22698,30 @@
           },
           {
             "label": "30-45%",
-            "trades": 17075,
+            "trades": 17183,
             "win_rate": 28.2,
             "avg_r": 0.032,
             "payoff": 2.66,
-            "oos_trades": 7255,
+            "oos_trades": 7363,
             "oos_avg_r": 0.083
           },
           {
             "label": "45-60%",
-            "trades": 32662,
-            "win_rate": 24.6,
-            "avg_r": -0.059,
+            "trades": 32769,
+            "win_rate": 24.5,
+            "avg_r": -0.062,
             "payoff": 2.83,
-            "oos_trades": 16050,
-            "oos_avg_r": -0.021
+            "oos_trades": 16157,
+            "oos_avg_r": -0.027
           },
           {
             "label": "60-75%",
-            "trades": 36464,
+            "trades": 36281,
             "win_rate": 30.0,
-            "avg_r": 0.17,
+            "avg_r": 0.173,
             "payoff": 2.89,
-            "oos_trades": 12209,
-            "oos_avg_r": 0.39
+            "oos_trades": 12026,
+            "oos_avg_r": 0.402
           },
           {
             "label": "over 75%",
@@ -22719,8 +22734,8 @@
           }
         ],
         "monotone": false,
-        "spread_r": 0.417,
-        "oos_spread_r": 0.411,
+        "spread_r": 0.42,
+        "oos_spread_r": 0.429,
         "verdict": "No consistent gradient across buckets (spread 0.42R). Any single cutoff here would be a cherry-pick.",
         "duplicates": null
       },
@@ -22731,47 +22746,47 @@
         "buckets": [
           {
             "label": "over 25% off high",
-            "trades": 9312,
+            "trades": 9314,
             "win_rate": 26.6,
             "avg_r": -0.057,
             "payoff": 2.55,
-            "oos_trades": 3719,
+            "oos_trades": 3721,
             "oos_avg_r": -0.163
           },
           {
             "label": "12-25% off",
-            "trades": 40852,
+            "trades": 40864,
             "win_rate": 27.3,
-            "avg_r": 0.084,
+            "avg_r": 0.083,
             "payoff": 2.96,
-            "oos_trades": 16995,
-            "oos_avg_r": 0.124
+            "oos_trades": 17007,
+            "oos_avg_r": 0.123
           },
           {
             "label": "5-12% off",
-            "trades": 47417,
+            "trades": 47425,
             "win_rate": 30.9,
             "avg_r": 0.244,
             "payoff": 3.01,
-            "oos_trades": 18517,
-            "oos_avg_r": 0.318
+            "oos_trades": 18525,
+            "oos_avg_r": 0.317
           },
           {
             "label": "1-5% off",
-            "trades": 36998,
+            "trades": 37002,
             "win_rate": 30.6,
             "avg_r": 0.195,
             "payoff": 2.9,
-            "oos_trades": 14174,
+            "oos_trades": 14178,
             "oos_avg_r": 0.274
           },
           {
             "label": "at the high",
-            "trades": 9966,
+            "trades": 9968,
             "win_rate": 30.3,
             "avg_r": 0.21,
             "payoff": 2.98,
-            "oos_trades": 4189,
+            "oos_trades": 4191,
             "oos_avg_r": 0.386
           }
         ],
@@ -22788,47 +22803,47 @@
         "buckets": [
           {
             "label": "below 200 DMA",
-            "trades": 2566,
+            "trades": 2567,
             "win_rate": 30.3,
             "avg_r": -0.016,
             "payoff": 2.25,
-            "oos_trades": 1131,
+            "oos_trades": 1132,
             "oos_avg_r": -0.002
           },
           {
             "label": "0-10% above",
-            "trades": 32874,
+            "trades": 32893,
             "win_rate": 28.9,
             "avg_r": 0.156,
             "payoff": 2.97,
-            "oos_trades": 14339,
-            "oos_avg_r": 0.215
+            "oos_trades": 14358,
+            "oos_avg_r": 0.213
           },
           {
             "label": "10-25% above",
-            "trades": 50035,
+            "trades": 50036,
             "win_rate": 29.7,
             "avg_r": 0.168,
             "payoff": 2.93,
-            "oos_trades": 20969,
+            "oos_trades": 20970,
             "oos_avg_r": 0.258
           },
           {
             "label": "25-50% above",
-            "trades": 41461,
+            "trades": 41469,
             "win_rate": 30.0,
             "avg_r": 0.18,
             "payoff": 2.93,
-            "oos_trades": 15990,
+            "oos_trades": 15998,
             "oos_avg_r": 0.249
           },
           {
             "label": "over 50% above",
-            "trades": 19892,
+            "trades": 19893,
             "win_rate": 29.0,
             "avg_r": 0.179,
             "payoff": 3.06,
-            "oos_trades": 6229,
+            "oos_trades": 6230,
             "oos_avg_r": 0.118
           }
         ],
@@ -22845,34 +22860,34 @@
         "buckets": [
           {
             "label": "calm",
-            "trades": 62073,
+            "trades": 62075,
             "win_rate": 29.9,
             "avg_r": 0.246,
             "payoff": 3.14,
-            "oos_trades": 25817,
+            "oos_trades": 25819,
             "oos_avg_r": 0.577
           },
           {
             "label": "normal",
-            "trades": 65325,
+            "trades": 65329,
             "win_rate": 28.0,
             "avg_r": 0.068,
             "payoff": 2.81,
-            "oos_trades": 23611,
+            "oos_trades": 23615,
             "oos_avg_r": -0.125
           },
           {
             "label": "stressed",
-            "trades": 20076,
+            "trades": 20102,
             "win_rate": 33.2,
-            "avg_r": 0.249,
+            "avg_r": 0.247,
             "payoff": 2.75,
-            "oos_trades": 9564,
-            "oos_avg_r": 0.139
+            "oos_trades": 9590,
+            "oos_avg_r": 0.137
           }
         ],
         "monotone": false,
-        "spread_r": 0.181,
+        "spread_r": 0.179,
         "oos_spread_r": 0.702,
         "verdict": "No consistent gradient across buckets (spread 0.18R). Any single cutoff here would be a cherry-pick.",
         "duplicates": null
@@ -22884,29 +22899,29 @@
         "buckets": [
           {
             "label": "falling",
-            "trades": 13784,
+            "trades": 13788,
             "win_rate": 27.9,
             "avg_r": 0.071,
             "payoff": 2.83,
-            "oos_trades": 5634,
+            "oos_trades": 5638,
             "oos_avg_r": -0.079
           },
           {
             "label": "0-25%",
-            "trades": 30157,
+            "trades": 30169,
             "win_rate": 30.1,
             "avg_r": 0.174,
             "payoff": 2.88,
-            "oos_trades": 13061,
-            "oos_avg_r": 0.175
+            "oos_trades": 13073,
+            "oos_avg_r": 0.174
           },
           {
             "label": "25-60%",
-            "trades": 40033,
+            "trades": 40042,
             "win_rate": 29.8,
             "avg_r": 0.184,
             "payoff": 2.96,
-            "oos_trades": 16662,
+            "oos_trades": 16671,
             "oos_avg_r": 0.346
           },
           {
@@ -22920,12 +22935,12 @@
           },
           {
             "label": "over 120%",
-            "trades": 28034,
+            "trades": 28037,
             "win_rate": 29.2,
             "avg_r": 0.16,
             "payoff": 2.97,
-            "oos_trades": 9423,
-            "oos_avg_r": 0.229
+            "oos_trades": 9426,
+            "oos_avg_r": 0.228
           }
         ],
         "monotone": false,
@@ -22941,53 +22956,53 @@
         "buckets": [
           {
             "label": "below average",
-            "trades": 39702,
+            "trades": 39707,
             "win_rate": 29.7,
-            "avg_r": 0.178,
+            "avg_r": 0.177,
             "payoff": 2.96,
-            "oos_trades": 16068,
+            "oos_trades": 16073,
             "oos_avg_r": 0.202
           },
           {
             "label": "1-1.5x",
-            "trades": 21533,
+            "trades": 21540,
             "win_rate": 29.8,
-            "avg_r": 0.209,
+            "avg_r": 0.208,
             "payoff": 3.04,
-            "oos_trades": 7984,
-            "oos_avg_r": 0.297
+            "oos_trades": 7991,
+            "oos_avg_r": 0.296
           },
           {
             "label": "1.5-2.5x",
-            "trades": 36029,
+            "trades": 36036,
             "win_rate": 30.0,
             "avg_r": 0.174,
             "payoff": 2.9,
-            "oos_trades": 13493,
-            "oos_avg_r": 0.231
+            "oos_trades": 13500,
+            "oos_avg_r": 0.23
           },
           {
             "label": "2.5-4x",
-            "trades": 23215,
-            "win_rate": 29.5,
+            "trades": 23221,
+            "win_rate": 29.4,
             "avg_r": 0.181,
             "payoff": 3.0,
-            "oos_trades": 8690,
-            "oos_avg_r": 0.29
+            "oos_trades": 8696,
+            "oos_avg_r": 0.289
           },
           {
             "label": "over 4x",
-            "trades": 26971,
+            "trades": 26978,
             "win_rate": 28.5,
             "avg_r": 0.098,
             "payoff": 2.85,
-            "oos_trades": 12753,
+            "oos_trades": 12760,
             "oos_avg_r": 0.16
           }
         ],
         "monotone": false,
-        "spread_r": 0.111,
-        "oos_spread_r": 0.137,
+        "spread_r": 0.11,
+        "oos_spread_r": 0.136,
         "verdict": "No consistent gradient across buckets (spread 0.11R). Any single cutoff here would be a cherry-pick.",
         "duplicates": null
       },
@@ -22998,52 +23013,52 @@
         "buckets": [
           {
             "label": "falling",
-            "trades": 23780,
+            "trades": 23789,
             "win_rate": 26.9,
             "avg_r": 0.106,
             "payoff": 3.1,
-            "oos_trades": 10357,
-            "oos_avg_r": 0.145
+            "oos_trades": 10366,
+            "oos_avg_r": 0.144
           },
           {
             "label": "0-10%",
-            "trades": 33255,
+            "trades": 33267,
             "win_rate": 29.9,
-            "avg_r": 0.203,
+            "avg_r": 0.202,
             "payoff": 3.01,
-            "oos_trades": 13953,
-            "oos_avg_r": 0.27
+            "oos_trades": 13965,
+            "oos_avg_r": 0.269
           },
           {
             "label": "10-25%",
-            "trades": 43683,
+            "trades": 43687,
             "win_rate": 30.3,
             "avg_r": 0.148,
             "payoff": 2.78,
-            "oos_trades": 17648,
+            "oos_trades": 17652,
             "oos_avg_r": 0.239
           },
           {
             "label": "25-50%",
-            "trades": 31153,
+            "trades": 31159,
             "win_rate": 30.3,
             "avg_r": 0.193,
             "payoff": 2.93,
-            "oos_trades": 12056,
+            "oos_trades": 12062,
             "oos_avg_r": 0.228
           },
           {
             "label": "over 50%",
-            "trades": 15485,
+            "trades": 15486,
             "win_rate": 29.1,
             "avg_r": 0.188,
             "payoff": 3.09,
-            "oos_trades": 4930,
+            "oos_trades": 4931,
             "oos_avg_r": 0.212
           }
         ],
         "monotone": false,
-        "spread_r": 0.097,
+        "spread_r": 0.096,
         "oos_spread_r": 0.125,
         "verdict": "No consistent gradient across buckets (spread 0.10R). Any single cutoff here would be a cherry-pick.",
         "duplicates": null
@@ -23055,53 +23070,53 @@
         "buckets": [
           {
             "label": "under Rs5cr",
-            "trades": 43794,
+            "trades": 43801,
             "win_rate": 28.3,
             "avg_r": 0.175,
             "payoff": 3.12,
-            "oos_trades": 12642,
-            "oos_avg_r": 0.236
+            "oos_trades": 12649,
+            "oos_avg_r": 0.235
           },
           {
             "label": "Rs5-15cr",
-            "trades": 37437,
+            "trades": 37442,
             "win_rate": 29.2,
             "avg_r": 0.16,
             "payoff": 2.96,
-            "oos_trades": 15488,
+            "oos_trades": 15493,
             "oos_avg_r": 0.199
           },
           {
             "label": "Rs15-50cr",
-            "trades": 31382,
+            "trades": 31387,
             "win_rate": 29.5,
             "avg_r": 0.152,
             "payoff": 2.9,
-            "oos_trades": 14237,
-            "oos_avg_r": 0.216
+            "oos_trades": 14242,
+            "oos_avg_r": 0.215
           },
           {
             "label": "Rs50-150cr",
-            "trades": 20242,
+            "trades": 20252,
             "win_rate": 31.2,
             "avg_r": 0.206,
             "payoff": 2.87,
-            "oos_trades": 9173,
-            "oos_avg_r": 0.317
+            "oos_trades": 9183,
+            "oos_avg_r": 0.316
           },
           {
             "label": "over Rs150cr",
-            "trades": 14619,
+            "trades": 14624,
             "win_rate": 31.6,
             "avg_r": 0.145,
             "payoff": 2.62,
-            "oos_trades": 7452,
+            "oos_trades": 7457,
             "oos_avg_r": 0.168
           }
         ],
         "monotone": false,
         "spread_r": 0.061,
-        "oos_spread_r": 0.149,
+        "oos_spread_r": 0.148,
         "verdict": "No consistent gradient across buckets (spread 0.06R). Any single cutoff here would be a cherry-pick.",
         "duplicates": null
       }
@@ -23865,20 +23880,20 @@
         "tradeable": 14
       },
       {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "counts": {
           "candidate": 11,
-          "retired": 28,
-          "watch": 5,
+          "retired": 29,
+          "watch": 4,
           "confirmed": 5,
           "rejected": 22
         },
-        "tradeable": 10
+        "tradeable": 9
       }
     ],
     "evolution_changes": [
       {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "strategy": "vcp_breakout",
         "regime": "choppy",
         "from_status": "watch",
@@ -23891,33 +23906,33 @@
         "note": "+0.62R across 96 trades overall, but -0.01R on the 27 most recent. The edge is not currently there."
       },
       {
-        "as_of": "2026-11-27",
-        "strategy": "pullback_ema21",
-        "regime": "choppy",
-        "from_status": "watch",
-        "to_status": "retired",
-        "from_label": "On watch",
-        "to_label": "Retired",
-        "trades": 1042,
-        "avg_r": 0.309,
-        "recent_avg_r": -0.08,
-        "note": "+0.31R across 1042 trades overall, but -0.08R on the 263 most recent. The edge is not currently there."
-      },
-      {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "strategy": "minervini_breakout",
         "regime": "choppy",
         "from_status": "confirmed",
         "to_status": "watch",
         "from_label": "Confirmed",
         "to_label": "On watch",
-        "trades": 727,
-        "avg_r": 0.307,
-        "recent_avg_r": 0.038,
-        "note": "+0.31R long-run against +0.04R on the last 140 trades \u2014 a 0.27R deterioration. Still positive; watch it."
+        "trades": 728,
+        "avg_r": 0.305,
+        "recent_avg_r": 0.03,
+        "note": "+0.30R long-run against +0.03R on the last 141 trades \u2014 a 0.27R deterioration. Still positive; watch it."
       },
       {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
+        "strategy": "pullback_ema21",
+        "regime": "choppy",
+        "from_status": "watch",
+        "to_status": "retired",
+        "from_label": "On watch",
+        "to_label": "Retired",
+        "trades": 1045,
+        "avg_r": 0.305,
+        "recent_avg_r": -0.091,
+        "note": "+0.31R across 1045 trades overall, but -0.09R on the 266 most recent. The edge is not currently there."
+      },
+      {
+        "as_of": "2026-11-30",
         "strategy": "vcp_breakout",
         "regime": "bull_strong",
         "from_status": "confirmed",
@@ -23926,11 +23941,11 @@
         "to_label": "On watch",
         "trades": 2322,
         "avg_r": 0.211,
-        "recent_avg_r": 0.001,
-        "note": "+0.21R long-run against +0.00R on the last 113 trades \u2014 a 0.21R deterioration. Still positive; watch it."
+        "recent_avg_r": 0.011,
+        "note": "+0.21R long-run against +0.01R on the last 112 trades \u2014 a 0.20R deterioration. Still positive; watch it."
       },
       {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "strategy": "week52_breakout",
         "regime": "bull_strong",
         "from_status": "confirmed",
@@ -23939,60 +23954,60 @@
         "to_label": "On watch",
         "trades": 8179,
         "avg_r": 0.202,
-        "recent_avg_r": 0.027,
-        "note": "+0.20R long-run against +0.03R on the last 456 trades \u2014 a 0.17R deterioration. Still positive; watch it."
+        "recent_avg_r": 0.008,
+        "note": "+0.20R long-run against +0.01R on the last 455 trades \u2014 a 0.19R deterioration. Still positive; watch it."
       },
       {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "strategy": "minervini_breakout",
         "regime": "bull_strong",
         "from_status": "confirmed",
-        "to_status": "watch",
+        "to_status": "retired",
         "from_label": "Confirmed",
-        "to_label": "On watch",
+        "to_label": "Retired",
         "trades": 10186,
         "avg_r": 0.188,
-        "recent_avg_r": 0.002,
-        "note": "+0.19R long-run against +0.00R on the last 624 trades \u2014 a 0.19R deterioration. Still positive; watch it."
+        "recent_avg_r": -0.021,
+        "note": "+0.19R across 10186 trades overall, but -0.02R on the 621 most recent. The edge is not currently there."
       },
       {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "strategy": "pocket_pivot",
         "regime": "choppy",
         "from_status": "confirmed",
         "to_status": "retired",
         "from_label": "Confirmed",
         "to_label": "Retired",
-        "trades": 1379,
-        "avg_r": 0.106,
-        "recent_avg_r": -0.086,
-        "note": "+0.11R across 1379 trades overall, but -0.09R on the 396 most recent. The edge is not currently there."
+        "trades": 1385,
+        "avg_r": 0.101,
+        "recent_avg_r": -0.1,
+        "note": "+0.10R across 1385 trades overall, but -0.10R on the 402 most recent. The edge is not currently there."
       },
       {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "strategy": "pullback_sma50",
         "regime": "choppy",
         "from_status": "confirmed",
         "to_status": "retired",
         "from_label": "Confirmed",
         "to_label": "Retired",
-        "trades": 1076,
-        "avg_r": 0.1,
-        "recent_avg_r": -0.113,
-        "note": "+0.10R across 1076 trades overall, but -0.11R on the 342 most recent. The edge is not currently there."
+        "trades": 1082,
+        "avg_r": 0.093,
+        "recent_avg_r": -0.129,
+        "note": "+0.09R across 1082 trades overall, but -0.13R on the 348 most recent. The edge is not currently there."
       },
       {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "strategy": "pullback_sma50",
         "regime": "correction",
         "from_status": "retired",
         "to_status": "rejected",
         "from_label": "Retired",
         "to_label": "Rejected",
-        "trades": 4044,
-        "avg_r": -0.003,
-        "recent_avg_r": -0.35,
-        "note": "-0.00R across 4044 trades, -0.35R on the last 1443. Holding up."
+        "trades": 4046,
+        "avg_r": -0.004,
+        "recent_avg_r": -0.349,
+        "note": "-0.00R across 4046 trades, -0.35R on the last 1442. Holding up."
       },
       {
         "as_of": "2026-11-06",
@@ -24275,10 +24290,10 @@
         "to_status": "retired",
         "from_label": "On watch",
         "to_label": "Retired",
-        "trades": 1360,
+        "trades": 1361,
         "avg_r": 0.117,
         "recent_avg_r": -0.249,
-        "note": "+0.12R across 1360 trades overall, but -0.25R on the 448 most recent. The edge is not currently there."
+        "note": "+0.12R across 1361 trades overall, but -0.25R on the 449 most recent. The edge is not currently there."
       },
       {
         "as_of": "2026-08-07",
@@ -25636,30 +25651,30 @@
         "status_label": "Candidate"
       },
       {
-        "strategy": "pullback_ema21",
-        "regime": "choppy",
-        "status": "retired",
-        "trades": 1042,
-        "win_rate": 32.8,
-        "avg_r": 0.309,
-        "payoff": 2.97,
-        "recent_trades": 263,
-        "recent_avg_r": -0.08,
-        "note": "+0.31R across 1042 trades overall, but -0.08R on the 263 most recent. The edge is not currently there.",
-        "status_label": "Retired"
-      },
-      {
         "strategy": "minervini_breakout",
         "regime": "choppy",
         "status": "watch",
-        "trades": 727,
-        "win_rate": 30.7,
-        "avg_r": 0.307,
+        "trades": 728,
+        "win_rate": 30.6,
+        "avg_r": 0.305,
         "payoff": 3.25,
-        "recent_trades": 140,
-        "recent_avg_r": 0.038,
-        "note": "+0.31R long-run against +0.04R on the last 140 trades \u2014 a 0.27R deterioration. Still positive; watch it.",
+        "recent_trades": 141,
+        "recent_avg_r": 0.03,
+        "note": "+0.30R long-run against +0.03R on the last 141 trades \u2014 a 0.27R deterioration. Still positive; watch it.",
         "status_label": "On watch"
+      },
+      {
+        "strategy": "pullback_ema21",
+        "regime": "choppy",
+        "status": "retired",
+        "trades": 1045,
+        "win_rate": 32.7,
+        "avg_r": 0.305,
+        "payoff": 2.97,
+        "recent_trades": 266,
+        "recent_avg_r": -0.091,
+        "note": "+0.31R across 1045 trades overall, but -0.09R on the 266 most recent. The edge is not currently there.",
+        "status_label": "Retired"
       },
       {
         "strategy": "oversold_bounce",
@@ -25669,9 +25684,9 @@
         "win_rate": 33.6,
         "avg_r": 0.285,
         "payoff": 2.82,
-        "recent_trades": 200,
-        "recent_avg_r": -0.299,
-        "note": "+0.29R across 1984 trades overall, but -0.30R on the 200 most recent. The edge is not currently there.",
+        "recent_trades": 199,
+        "recent_avg_r": -0.343,
+        "note": "+0.29R across 1984 trades overall, but -0.34R on the 199 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -25682,9 +25697,9 @@
         "win_rate": 28.9,
         "avg_r": 0.267,
         "payoff": 3.36,
-        "recent_trades": 1050,
-        "recent_avg_r": -0.094,
-        "note": "+0.27R across 15368 trades overall, but -0.09R on the 1050 most recent. The edge is not currently there.",
+        "recent_trades": 1044,
+        "recent_avg_r": -0.125,
+        "note": "+0.27R across 15368 trades overall, but -0.12R on the 1044 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -25695,22 +25710,22 @@
         "win_rate": 31.5,
         "avg_r": 0.265,
         "payoff": 3.01,
-        "recent_trades": 1220,
-        "recent_avg_r": -0.175,
-        "note": "+0.26R across 15044 trades overall, but -0.18R on the 1220 most recent. The edge is not currently there.",
+        "recent_trades": 1211,
+        "recent_avg_r": -0.209,
+        "note": "+0.26R across 15044 trades overall, but -0.21R on the 1211 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
         "strategy": "gap_continuation",
         "regime": "choppy",
         "status": "confirmed",
-        "trades": 311,
-        "win_rate": 38.9,
-        "avg_r": 0.256,
-        "payoff": 2.24,
-        "recent_trades": 125,
-        "recent_avg_r": 0.122,
-        "note": "+0.26R across 311 trades, +0.12R on the last 125. Holding up.",
+        "trades": 312,
+        "win_rate": 38.8,
+        "avg_r": 0.252,
+        "payoff": 2.23,
+        "recent_trades": 126,
+        "recent_avg_r": 0.113,
+        "note": "+0.25R across 312 trades, +0.11R on the last 126. Holding up.",
         "status_label": "Confirmed"
       },
       {
@@ -25730,13 +25745,13 @@
         "strategy": "momentum_burst",
         "regime": "choppy",
         "status": "retired",
-        "trades": 1437,
-        "win_rate": 36.3,
-        "avg_r": 0.227,
+        "trades": 1438,
+        "win_rate": 36.2,
+        "avg_r": 0.226,
         "payoff": 2.39,
-        "recent_trades": 402,
-        "recent_avg_r": -0.125,
-        "note": "+0.23R across 1437 trades overall, but -0.12R on the 402 most recent. The edge is not currently there.",
+        "recent_trades": 403,
+        "recent_avg_r": -0.127,
+        "note": "+0.23R across 1438 trades overall, but -0.13R on the 403 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -25747,9 +25762,9 @@
         "win_rate": 28.3,
         "avg_r": 0.219,
         "payoff": 3.29,
-        "recent_trades": 1251,
-        "recent_avg_r": -0.197,
-        "note": "+0.22R across 16907 trades overall, but -0.20R on the 1251 most recent. The edge is not currently there.",
+        "recent_trades": 1240,
+        "recent_avg_r": -0.238,
+        "note": "+0.22R across 16907 trades overall, but -0.24R on the 1240 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -25760,9 +25775,9 @@
         "win_rate": 24.6,
         "avg_r": 0.211,
         "payoff": 3.88,
-        "recent_trades": 113,
-        "recent_avg_r": 0.001,
-        "note": "+0.21R long-run against +0.00R on the last 113 trades \u2014 a 0.21R deterioration. Still positive; watch it.",
+        "recent_trades": 112,
+        "recent_avg_r": 0.011,
+        "note": "+0.21R long-run against +0.01R on the last 112 trades \u2014 a 0.20R deterioration. Still positive; watch it.",
         "status_label": "On watch"
       },
       {
@@ -25773,9 +25788,9 @@
         "win_rate": 28.8,
         "avg_r": 0.206,
         "payoff": 3.18,
-        "recent_trades": 1438,
-        "recent_avg_r": -0.35,
-        "note": "+0.21R across 14822 trades overall, but -0.35R on the 1438 most recent. The edge is not currently there.",
+        "recent_trades": 1435,
+        "recent_avg_r": -0.355,
+        "note": "+0.21R across 14822 trades overall, but -0.36R on the 1435 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -25786,23 +25801,10 @@
         "win_rate": 30.6,
         "avg_r": 0.202,
         "payoff": 2.93,
-        "recent_trades": 456,
-        "recent_avg_r": 0.027,
-        "note": "+0.20R long-run against +0.03R on the last 456 trades \u2014 a 0.17R deterioration. Still positive; watch it.",
+        "recent_trades": 455,
+        "recent_avg_r": 0.008,
+        "note": "+0.20R long-run against +0.01R on the last 455 trades \u2014 a 0.19R deterioration. Still positive; watch it.",
         "status_label": "On watch"
-      },
-      {
-        "strategy": "week52_breakout",
-        "regime": "choppy",
-        "status": "confirmed",
-        "trades": 664,
-        "win_rate": 30.6,
-        "avg_r": 0.192,
-        "payoff": 2.9,
-        "recent_trades": 141,
-        "recent_avg_r": 0.065,
-        "note": "+0.19R across 664 trades, +0.07R on the last 141. Holding up.",
-        "status_label": "Confirmed"
       },
       {
         "strategy": "squeeze_release",
@@ -25818,17 +25820,30 @@
         "status_label": "Retired"
       },
       {
+        "strategy": "week52_breakout",
+        "regime": "choppy",
+        "status": "confirmed",
+        "trades": 665,
+        "win_rate": 30.5,
+        "avg_r": 0.19,
+        "payoff": 2.9,
+        "recent_trades": 142,
+        "recent_avg_r": 0.057,
+        "note": "+0.19R across 665 trades, +0.06R on the last 142. Holding up.",
+        "status_label": "Confirmed"
+      },
+      {
         "strategy": "minervini_breakout",
         "regime": "bull_strong",
-        "status": "watch",
+        "status": "retired",
         "trades": 10186,
         "win_rate": 27.6,
         "avg_r": 0.188,
         "payoff": 3.29,
-        "recent_trades": 624,
-        "recent_avg_r": 0.002,
-        "note": "+0.19R long-run against +0.00R on the last 624 trades \u2014 a 0.19R deterioration. Still positive; watch it.",
-        "status_label": "On watch"
+        "recent_trades": 621,
+        "recent_avg_r": -0.021,
+        "note": "+0.19R across 10186 trades overall, but -0.02R on the 621 most recent. The edge is not currently there.",
+        "status_label": "Retired"
       },
       {
         "strategy": "gap_continuation",
@@ -25851,22 +25866,22 @@
         "win_rate": 32.4,
         "avg_r": 0.187,
         "payoff": 2.66,
-        "recent_trades": 1045,
-        "recent_avg_r": -0.31,
-        "note": "+0.19R across 11238 trades overall, but -0.31R on the 1045 most recent. The edge is not currently there.",
+        "recent_trades": 1041,
+        "recent_avg_r": -0.326,
+        "note": "+0.19R across 11238 trades overall, but -0.33R on the 1041 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
         "strategy": "nr7_release",
         "regime": "choppy",
         "status": "retired",
-        "trades": 1634,
+        "trades": 1636,
         "win_rate": 31.8,
-        "avg_r": 0.187,
+        "avg_r": 0.186,
         "payoff": 2.72,
-        "recent_trades": 477,
-        "recent_avg_r": -0.276,
-        "note": "+0.19R across 1634 trades overall, but -0.28R on the 477 most recent. The edge is not currently there.",
+        "recent_trades": 479,
+        "recent_avg_r": -0.279,
+        "note": "+0.19R across 1636 trades overall, but -0.28R on the 479 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -25916,9 +25931,9 @@
         "win_rate": 32.7,
         "avg_r": 0.131,
         "payoff": 2.46,
-        "recent_trades": 173,
-        "recent_avg_r": -0.21,
-        "note": "+0.13R across 2117 trades overall, but -0.21R on the 173 most recent. The edge is not currently there.",
+        "recent_trades": 172,
+        "recent_avg_r": -0.237,
+        "note": "+0.13R across 2117 trades overall, but -0.24R on the 172 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -25938,13 +25953,13 @@
         "strategy": "pocket_pivot",
         "regime": "choppy",
         "status": "retired",
-        "trades": 1379,
-        "win_rate": 31.6,
-        "avg_r": 0.106,
-        "payoff": 2.5,
-        "recent_trades": 396,
-        "recent_avg_r": -0.086,
-        "note": "+0.11R across 1379 trades overall, but -0.09R on the 396 most recent. The edge is not currently there.",
+        "trades": 1385,
+        "win_rate": 31.5,
+        "avg_r": 0.101,
+        "payoff": 2.49,
+        "recent_trades": 402,
+        "recent_avg_r": -0.1,
+        "note": "+0.10R across 1385 trades overall, but -0.10R on the 402 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -25961,19 +25976,6 @@
         "status_label": "Retired"
       },
       {
-        "strategy": "pullback_sma50",
-        "regime": "choppy",
-        "status": "retired",
-        "trades": 1076,
-        "win_rate": 32.2,
-        "avg_r": 0.1,
-        "payoff": 2.4,
-        "recent_trades": 342,
-        "recent_avg_r": -0.113,
-        "note": "+0.10R across 1076 trades overall, but -0.11R on the 342 most recent. The edge is not currently there.",
-        "status_label": "Retired"
-      },
-      {
         "strategy": "gap_continuation",
         "regime": "recovery",
         "status": "retired",
@@ -25984,6 +25986,19 @@
         "recent_trades": 153,
         "recent_avg_r": -0.219,
         "note": "+0.10R across 311 trades overall, but -0.22R on the 153 most recent. The edge is not currently there.",
+        "status_label": "Retired"
+      },
+      {
+        "strategy": "pullback_sma50",
+        "regime": "choppy",
+        "status": "retired",
+        "trades": 1082,
+        "win_rate": 32.1,
+        "avg_r": 0.093,
+        "payoff": 2.4,
+        "recent_trades": 348,
+        "recent_avg_r": -0.129,
+        "note": "+0.09R across 1082 trades overall, but -0.13R on the 348 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -26003,13 +26018,13 @@
         "strategy": "momentum_burst",
         "regime": "recovery",
         "status": "retired",
-        "trades": 1659,
+        "trades": 1660,
         "win_rate": 35.4,
         "avg_r": 0.069,
         "payoff": 2.01,
-        "recent_trades": 747,
+        "recent_trades": 748,
         "recent_avg_r": -0.208,
-        "note": "+0.07R across 1659 trades overall, but -0.21R on the 747 most recent. The edge is not currently there.",
+        "note": "+0.07R across 1660 trades overall, but -0.21R on the 748 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
@@ -26039,68 +26054,68 @@
         "status_label": "Retired"
       },
       {
+        "strategy": "oversold_bounce",
+        "regime": "correction",
+        "status": "retired",
+        "trades": 952,
+        "win_rate": 32.2,
+        "avg_r": 0.043,
+        "payoff": 2.23,
+        "recent_trades": 331,
+        "recent_avg_r": -0.704,
+        "note": "+0.04R across 952 trades overall, but -0.70R on the 331 most recent. The edge is not currently there.",
+        "status_label": "Retired"
+      },
+      {
         "strategy": "nr7_release",
         "regime": "correction",
         "status": "retired",
-        "trades": 3258,
+        "trades": 3260,
         "win_rate": 28.7,
         "avg_r": 0.043,
         "payoff": 2.63,
         "recent_trades": 1463,
-        "recent_avg_r": -0.01,
-        "note": "+0.04R across 3258 trades overall, but -0.01R on the 1463 most recent. The edge is not currently there.",
-        "status_label": "Retired"
-      },
-      {
-        "strategy": "oversold_bounce",
-        "regime": "correction",
-        "status": "retired",
-        "trades": 951,
-        "win_rate": 32.2,
-        "avg_r": 0.042,
-        "payoff": 2.24,
-        "recent_trades": 330,
-        "recent_avg_r": -0.707,
-        "note": "+0.04R across 951 trades overall, but -0.71R on the 330 most recent. The edge is not currently there.",
+        "recent_avg_r": -0.013,
+        "note": "+0.04R across 3260 trades overall, but -0.01R on the 1463 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
         "strategy": "pocket_pivot",
         "regime": "correction",
         "status": "retired",
-        "trades": 3625,
+        "trades": 3627,
         "win_rate": 27.4,
         "avg_r": 0.002,
         "payoff": 2.65,
-        "recent_trades": 1408,
-        "recent_avg_r": -0.238,
-        "note": "+0.00R across 3625 trades overall, but -0.24R on the 1408 most recent. The edge is not currently there.",
+        "recent_trades": 1406,
+        "recent_avg_r": -0.236,
+        "note": "+0.00R across 3627 trades overall, but -0.24R on the 1406 most recent. The edge is not currently there.",
         "status_label": "Retired"
       },
       {
         "strategy": "pullback_sma50",
         "regime": "correction",
         "status": "rejected",
-        "trades": 4044,
+        "trades": 4046,
         "win_rate": 29.0,
-        "avg_r": -0.003,
+        "avg_r": -0.004,
         "payoff": 2.44,
-        "recent_trades": 1443,
-        "recent_avg_r": -0.35,
-        "note": "-0.00R across 4044 trades, -0.35R on the last 1443. Holding up.",
+        "recent_trades": 1442,
+        "recent_avg_r": -0.349,
+        "note": "-0.00R across 4046 trades, -0.35R on the last 1442. Holding up.",
         "status_label": "Rejected"
       },
       {
         "strategy": "momentum_burst",
         "regime": "correction",
         "status": "rejected",
-        "trades": 2012,
+        "trades": 2014,
         "win_rate": 30.1,
-        "avg_r": -0.023,
+        "avg_r": -0.022,
         "payoff": 2.24,
-        "recent_trades": 1190,
-        "recent_avg_r": 0.034,
-        "note": "-0.02R across 2012 trades, +0.03R on the last 1190. Holding up.",
+        "recent_trades": 1192,
+        "recent_avg_r": 0.035,
+        "note": "-0.02R across 2014 trades, +0.04R on the last 1192. Holding up.",
         "status_label": "Rejected"
       },
       {
@@ -26120,13 +26135,13 @@
         "strategy": "pullback_ema21",
         "regime": "correction",
         "status": "rejected",
-        "trades": 3492,
+        "trades": 3493,
         "win_rate": 24.6,
         "avg_r": -0.068,
         "payoff": 2.8,
-        "recent_trades": 1295,
-        "recent_avg_r": -0.331,
-        "note": "-0.07R across 3492 trades, -0.33R on the last 1295. Holding up.",
+        "recent_trades": 1290,
+        "recent_avg_r": -0.328,
+        "note": "-0.07R across 3493 trades, -0.33R on the last 1290. Holding up.",
         "status_label": "Rejected"
       },
       {
@@ -26137,9 +26152,9 @@
         "win_rate": 26.2,
         "avg_r": -0.088,
         "payoff": 2.49,
-        "recent_trades": 475,
-        "recent_avg_r": -0.07,
-        "note": "-0.09R across 982 trades, -0.07R on the last 475. Holding up.",
+        "recent_trades": 473,
+        "recent_avg_r": -0.066,
+        "note": "-0.09R across 982 trades, -0.07R on the last 473. Holding up.",
         "status_label": "Rejected"
       },
       {
@@ -26176,9 +26191,9 @@
         "win_rate": 22.7,
         "avg_r": -0.14,
         "payoff": 2.8,
-        "recent_trades": 605,
-        "recent_avg_r": -0.275,
-        "note": "-0.14R across 1402 trades, -0.27R on the last 605. Holding up.",
+        "recent_trades": 603,
+        "recent_avg_r": -0.272,
+        "note": "-0.14R across 1402 trades, -0.27R on the last 603. Holding up.",
         "status_label": "Rejected"
       },
       {
@@ -26241,9 +26256,9 @@
         "win_rate": 18.7,
         "avg_r": -0.291,
         "payoff": 2.83,
-        "recent_trades": 108,
-        "recent_avg_r": -0.454,
-        "note": "-0.29R across 209 trades, -0.45R on the last 108. Holding up.",
+        "recent_trades": 107,
+        "recent_avg_r": -0.449,
+        "note": "-0.29R across 209 trades, -0.45R on the last 107. Holding up.",
         "status_label": "Rejected"
       },
       {
@@ -26364,7 +26379,7 @@
         "status_label": "Rejected"
       }
     ],
-    "cell_status_as_of": "2026-11-27",
+    "cell_status_as_of": "2026-11-30",
     "status_catalogue": [
       {
         "id": "confirmed",
@@ -33433,109 +33448,109 @@
     },
     {
       "strategy": "momentum_burst",
-      "symbol": "PRIVISCL",
+      "symbol": "NIVABUPA",
       "signal_day": "2026-05-11",
       "entry_day": "2026-05-12",
-      "exit_day": "2026-05-12",
-      "entry": 3486.93,
-      "stop": 3244.31,
-      "exit_price": 3236.2,
-      "exit_reason": "stop",
-      "sessions_held": 1,
-      "r_multiple": -1.066,
-      "gross_pct": -7.19,
-      "net_pct": -7.42,
-      "mae_r": -1.32,
-      "mfe_r": 0.13,
-      "risk_pct": 6.96,
-      "atr_pct_at_entry": 2.8,
-      "ret_63_at_entry": 22.61,
-      "ret_252_at_entry": 72.22,
-      "dist_52w_high_at_entry": -3.29,
-      "rel_volume_at_entry": 4.82,
-      "turnover_crore_at_entry": 36.21,
-      "above_200dma_pct_at_entry": 23.33,
+      "exit_day": "2026-09-14",
+      "entry": 84.92,
+      "stop": 77.84,
+      "exit_price": 79.61,
+      "exit_reason": "time",
+      "sessions_held": 90,
+      "r_multiple": -0.778,
+      "gross_pct": -6.25,
+      "net_pct": -6.48,
+      "mae_r": -0.97,
+      "mfe_r": 0.92,
+      "risk_pct": 8.33,
+      "atr_pct_at_entry": 3.36,
+      "ret_63_at_entry": 7.07,
+      "ret_252_at_entry": -2.14,
+      "dist_52w_high_at_entry": -11.45,
+      "rel_volume_at_entry": 22.21,
+      "turnover_crore_at_entry": 6.78,
+      "above_200dma_pct_at_entry": 8.33,
       "regime": "correction",
       "volatility_band": "stressed"
     },
     {
       "strategy": "momentum_burst",
-      "symbol": "TINNARUBR",
+      "symbol": "SIS",
       "signal_day": "2026-06-01",
       "entry_day": "2026-06-02",
-      "exit_day": "2026-09-15",
-      "entry": 802.11,
-      "stop": 681.93,
-      "exit_price": 954.04,
-      "exit_reason": "stop",
-      "sessions_held": 74,
-      "r_multiple": 1.247,
-      "gross_pct": 18.94,
-      "net_pct": 18.68,
-      "mae_r": -0.18,
-      "mfe_r": 4.29,
-      "risk_pct": 14.98,
-      "atr_pct_at_entry": 6.0,
-      "ret_63_at_entry": 8.21,
-      "ret_252_at_entry": -20.81,
-      "dist_52w_high_at_entry": -24.8,
-      "rel_volume_at_entry": 2.78,
-      "turnover_crore_at_entry": 3.27,
-      "above_200dma_pct_at_entry": 1.99,
+      "exit_day": "2026-10-06",
+      "entry": 406.37,
+      "stop": 366.29,
+      "exit_price": 413.99,
+      "exit_reason": "time",
+      "sessions_held": 90,
+      "r_multiple": 0.166,
+      "gross_pct": 1.87,
+      "net_pct": 1.64,
+      "mae_r": -0.7,
+      "mfe_r": 1.86,
+      "risk_pct": 9.86,
+      "atr_pct_at_entry": 3.93,
+      "ret_63_at_entry": 38.62,
+      "ret_252_at_entry": 20.05,
+      "dist_52w_high_at_entry": -3.85,
+      "rel_volume_at_entry": 2.92,
+      "turnover_crore_at_entry": 2.67,
+      "above_200dma_pct_at_entry": 22.67,
       "regime": "correction",
       "volatility_band": "normal"
     },
     {
       "strategy": "momentum_burst",
-      "symbol": "NSLNISP",
+      "symbol": "MARINE",
       "signal_day": "2026-08-28",
       "entry_day": "2026-08-31",
-      "exit_day": "2026-09-10",
-      "entry": 48.47,
-      "stop": 44.22,
-      "exit_price": 44.11,
+      "exit_day": "2026-09-16",
+      "entry": 407.22,
+      "stop": 361.73,
+      "exit_price": 360.83,
       "exit_reason": "stop",
-      "sessions_held": 9,
-      "r_multiple": -1.052,
-      "gross_pct": -8.99,
-      "net_pct": -9.22,
-      "mae_r": -1.12,
-      "mfe_r": 0.0,
-      "risk_pct": 8.76,
-      "atr_pct_at_entry": 3.47,
-      "ret_63_at_entry": -6.72,
-      "ret_252_at_entry": 28.16,
-      "dist_52w_high_at_entry": -8.8,
-      "rel_volume_at_entry": 8.88,
-      "turnover_crore_at_entry": 17.69,
-      "above_200dma_pct_at_entry": 16.15,
+      "sessions_held": 13,
+      "r_multiple": -1.04,
+      "gross_pct": -11.39,
+      "net_pct": -11.62,
+      "mae_r": -1.2,
+      "mfe_r": 0.93,
+      "risk_pct": 11.17,
+      "atr_pct_at_entry": 4.48,
+      "ret_63_at_entry": 57.61,
+      "ret_252_at_entry": 141.89,
+      "dist_52w_high_at_entry": -1.3,
+      "rel_volume_at_entry": 2.47,
+      "turnover_crore_at_entry": 43.62,
+      "above_200dma_pct_at_entry": 74.93,
       "regime": "correction",
       "volatility_band": "calm"
     },
     {
       "strategy": "momentum_burst",
-      "symbol": "PATANJALI",
+      "symbol": "FILATEX",
       "signal_day": "2026-09-21",
       "entry_day": "2026-09-22",
-      "exit_day": "2026-09-30",
-      "entry": 394.59,
-      "stop": 368.7,
-      "exit_price": 368.15,
+      "exit_day": "2026-10-23",
+      "entry": 103.29,
+      "stop": 89.62,
+      "exit_price": 89.26,
       "exit_reason": "stop",
-      "sessions_held": 7,
-      "r_multiple": -1.056,
-      "gross_pct": -6.7,
-      "net_pct": -6.93,
-      "mae_r": -1.22,
-      "mfe_r": 0.71,
-      "risk_pct": 6.56,
-      "atr_pct_at_entry": 2.61,
-      "ret_63_at_entry": -3.72,
-      "ret_252_at_entry": -33.75,
-      "dist_52w_high_at_entry": -34.71,
-      "rel_volume_at_entry": 3.68,
-      "turnover_crore_at_entry": 67.58,
-      "above_200dma_pct_at_entry": -11.43,
+      "sessions_held": 23,
+      "r_multiple": -1.043,
+      "gross_pct": -13.58,
+      "net_pct": -13.81,
+      "mae_r": -1.14,
+      "mfe_r": 0.83,
+      "risk_pct": 13.24,
+      "atr_pct_at_entry": 5.35,
+      "ret_63_at_entry": 90.83,
+      "ret_252_at_entry": 79.23,
+      "dist_52w_high_at_entry": -0.78,
+      "rel_volume_at_entry": 2.31,
+      "turnover_crore_at_entry": 13.65,
+      "above_200dma_pct_at_entry": 86.62,
       "regime": "correction",
       "volatility_band": "calm"
     },
@@ -35300,9 +35315,9 @@
       "signal_day": "2020-11-20",
       "entry_day": "2020-11-23",
       "exit_day": "2021-01-25",
-      "entry": 680.61,
-      "stop": 645.62,
-      "exit_price": 782.58,
+      "entry": 340.31,
+      "stop": 322.81,
+      "exit_price": 391.29,
       "exit_reason": "stop",
       "sessions_held": 44,
       "r_multiple": 2.865,
@@ -40237,55 +40252,55 @@
     },
     {
       "strategy": "oversold_bounce",
-      "symbol": "MAHLIFE",
+      "symbol": "LLOYDSENT",
       "signal_day": "2026-09-17",
       "entry_day": "2026-09-18",
-      "exit_day": "2026-10-08",
-      "entry": 366.37,
-      "stop": 343.28,
-      "exit_price": 341.05,
+      "exit_day": "2026-10-21",
+      "entry": 67.02,
+      "stop": 62.28,
+      "exit_price": 67.09,
       "exit_reason": "stop",
-      "sessions_held": 15,
-      "r_multiple": -1.133,
-      "gross_pct": -6.91,
-      "net_pct": -7.14,
-      "mae_r": -1.18,
-      "mfe_r": 0.2,
-      "risk_pct": 6.3,
-      "atr_pct_at_entry": 3.17,
-      "ret_63_at_entry": 1.97,
-      "ret_252_at_entry": -0.61,
-      "dist_52w_high_at_entry": -14.03,
-      "rel_volume_at_entry": 0.68,
-      "turnover_crore_at_entry": 2.87,
-      "above_200dma_pct_at_entry": 1.41,
+      "sessions_held": 23,
+      "r_multiple": -0.018,
+      "gross_pct": 0.11,
+      "net_pct": -0.13,
+      "mae_r": -0.24,
+      "mfe_r": 3.18,
+      "risk_pct": 7.07,
+      "atr_pct_at_entry": 3.54,
+      "ret_63_at_entry": -13.7,
+      "ret_252_at_entry": -5.03,
+      "dist_52w_high_at_entry": -20.9,
+      "rel_volume_at_entry": 0.25,
+      "turnover_crore_at_entry": 13.74,
+      "above_200dma_pct_at_entry": 2.39,
       "regime": "correction",
       "volatility_band": "calm"
     },
     {
       "strategy": "oversold_bounce",
-      "symbol": "VIMTALABS",
+      "symbol": "THYROCARE",
       "signal_day": "2026-10-12",
       "entry_day": "2026-10-13",
-      "exit_day": "2026-10-21",
-      "entry": 537.69,
-      "stop": 494.41,
-      "exit_price": 492.43,
+      "exit_day": "2026-10-16",
+      "entry": 515.05,
+      "stop": 481.88,
+      "exit_price": 479.95,
       "exit_reason": "stop",
-      "sessions_held": 6,
-      "r_multiple": -1.074,
-      "gross_pct": -8.42,
-      "net_pct": -8.65,
-      "mae_r": -1.22,
-      "mfe_r": 0.16,
-      "risk_pct": 8.05,
-      "atr_pct_at_entry": 4.02,
-      "ret_63_at_entry": -2.67,
-      "ret_252_at_entry": -25.1,
-      "dist_52w_high_at_entry": -26.8,
-      "rel_volume_at_entry": 0.3,
-      "turnover_crore_at_entry": 8.04,
-      "above_200dma_pct_at_entry": 1.66,
+      "sessions_held": 4,
+      "r_multiple": -1.094,
+      "gross_pct": -6.82,
+      "net_pct": -7.05,
+      "mae_r": -1.04,
+      "mfe_r": 0.0,
+      "risk_pct": 6.44,
+      "atr_pct_at_entry": 3.22,
+      "ret_63_at_entry": -2.89,
+      "ret_252_at_entry": 24.49,
+      "dist_52w_high_at_entry": -22.22,
+      "rel_volume_at_entry": 0.98,
+      "turnover_crore_at_entry": 12.31,
+      "above_200dma_pct_at_entry": 6.63,
       "regime": "correction",
       "volatility_band": "normal"
     },
@@ -51230,9 +51245,9 @@
       "signal_day": "2013-04-25",
       "entry_day": "2013-04-26",
       "exit_day": "2013-09-03",
-      "entry": 158.45,
-      "stop": 148.11,
-      "exit_price": 237.66,
+      "entry": 79.22,
+      "stop": 74.06,
+      "exit_price": 118.83,
       "exit_reason": "time",
       "sessions_held": 90,
       "r_multiple": 7.62,
@@ -51635,11 +51650,11 @@
       "signal_day": "2026-01-12",
       "entry_day": "2026-01-13",
       "exit_day": "2026-01-19",
-      "entry": 2171.51,
-      "stop": 1993.46,
-      "exit_price": 1985.49,
+      "entry": 434.3,
+      "stop": 398.69,
+      "exit_price": 397.1,
       "exit_reason": "stop",
-      "sessions_held": 4,
+      "sessions_held": 5,
       "r_multiple": -1.073,
       "gross_pct": -8.57,
       "net_pct": -8.79,
@@ -55681,136 +55696,136 @@
     },
     {
       "strategy": "momentum_burst",
-      "symbol": "AFCOM",
+      "symbol": "AETHER",
       "signal_day": "2026-06-24",
       "entry_day": "2026-06-25",
-      "exit_day": "2026-09-16",
-      "entry": 1234.92,
-      "stop": 1095.51,
-      "exit_price": 1334.19,
+      "exit_day": "2026-10-16",
+      "entry": 1351.47,
+      "stop": 1220.77,
+      "exit_price": 1541.18,
       "exit_reason": "stop",
-      "sessions_held": 59,
-      "r_multiple": 0.69,
-      "gross_pct": 8.04,
-      "net_pct": 7.79,
-      "mae_r": -0.66,
-      "mfe_r": 3.42,
-      "risk_pct": 11.29,
-      "atr_pct_at_entry": 4.58,
-      "ret_63_at_entry": 65.15,
-      "ret_252_at_entry": 38.65,
-      "dist_52w_high_at_entry": -0.71,
-      "rel_volume_at_entry": 2.65,
-      "turnover_crore_at_entry": 13.18,
-      "above_200dma_pct_at_entry": 42.61,
+      "sessions_held": 82,
+      "r_multiple": 1.425,
+      "gross_pct": 14.04,
+      "net_pct": 13.79,
+      "mae_r": -0.36,
+      "mfe_r": 3.54,
+      "risk_pct": 9.67,
+      "atr_pct_at_entry": 3.85,
+      "ret_63_at_entry": 25.08,
+      "ret_252_at_entry": 78.38,
+      "dist_52w_high_at_entry": -0.98,
+      "rel_volume_at_entry": 7.47,
+      "turnover_crore_at_entry": 29.83,
+      "above_200dma_pct_at_entry": 40.99,
       "regime": "recovery",
       "volatility_band": "normal"
     },
     {
       "strategy": "momentum_burst",
-      "symbol": "SPANDANA",
+      "symbol": "PICCADIL",
       "signal_day": "2026-07-03",
       "entry_day": "2026-07-06",
-      "exit_day": "2026-07-24",
-      "entry": 304.66,
-      "stop": 275.03,
-      "exit_price": 273.93,
+      "exit_day": "2026-08-12",
+      "entry": 659.18,
+      "stop": 614.17,
+      "exit_price": 674.86,
       "exit_reason": "stop",
-      "sessions_held": 15,
-      "r_multiple": -1.06,
-      "gross_pct": -10.09,
-      "net_pct": -10.31,
-      "mae_r": -1.58,
-      "mfe_r": 0.5,
-      "risk_pct": 9.73,
-      "atr_pct_at_entry": 3.93,
-      "ret_63_at_entry": 49.13,
-      "ret_252_at_entry": 8.33,
-      "dist_52w_high_at_entry": -1.32,
-      "rel_volume_at_entry": 2.87,
-      "turnover_crore_at_entry": 7.81,
-      "above_200dma_pct_at_entry": 21.2,
+      "sessions_held": 28,
+      "r_multiple": 0.313,
+      "gross_pct": 2.38,
+      "net_pct": 2.14,
+      "mae_r": -0.49,
+      "mfe_r": 3.31,
+      "risk_pct": 6.83,
+      "atr_pct_at_entry": 2.79,
+      "ret_63_at_entry": 21.22,
+      "ret_252_at_entry": 0.0,
+      "dist_52w_high_at_entry": 0.0,
+      "rel_volume_at_entry": 4.42,
+      "turnover_crore_at_entry": 5.61,
+      "above_200dma_pct_at_entry": 7.79,
       "regime": "recovery",
       "volatility_band": "calm"
     },
     {
       "strategy": "momentum_burst",
-      "symbol": "INDIAGLYCO",
+      "symbol": "IDBI",
       "signal_day": "2026-07-14",
       "entry_day": "2026-07-15",
-      "exit_day": "2026-09-02",
-      "entry": 1114.44,
-      "stop": 1019.77,
-      "exit_price": 224.1,
-      "exit_reason": "gap_stop",
-      "sessions_held": 36,
-      "r_multiple": -9.423,
-      "gross_pct": -79.89,
-      "net_pct": -80.05,
-      "mae_r": -9.4,
-      "mfe_r": 1.1,
-      "risk_pct": 8.49,
-      "atr_pct_at_entry": 3.43,
-      "ret_63_at_entry": 14.35,
-      "ret_252_at_entry": 7.55,
-      "dist_52w_high_at_entry": -8.99,
-      "rel_volume_at_entry": 2.17,
-      "turnover_crore_at_entry": 11.1,
-      "above_200dma_pct_at_entry": 13.68,
+      "exit_day": "2026-09-08",
+      "entry": 87.59,
+      "stop": 79.94,
+      "exit_price": 79.86,
+      "exit_reason": "stop",
+      "sessions_held": 40,
+      "r_multiple": -1.037,
+      "gross_pct": -8.82,
+      "net_pct": -9.05,
+      "mae_r": -1.12,
+      "mfe_r": 1.13,
+      "risk_pct": 8.73,
+      "atr_pct_at_entry": 3.54,
+      "ret_63_at_entry": 16.41,
+      "ret_252_at_entry": -11.5,
+      "dist_52w_high_at_entry": -26.9,
+      "rel_volume_at_entry": 3.07,
+      "turnover_crore_at_entry": 139.62,
+      "above_200dma_pct_at_entry": -4.43,
       "regime": "recovery",
       "volatility_band": "normal"
     },
     {
       "strategy": "momentum_burst",
-      "symbol": "ATULAUTO",
-      "signal_day": "2026-08-03",
-      "entry_day": "2026-08-04",
-      "exit_day": "2026-08-10",
-      "entry": 569.88,
-      "stop": 521.46,
-      "exit_price": 518.07,
+      "symbol": "BAJFINANCE",
+      "signal_day": "2026-07-31",
+      "entry_day": "2026-08-03",
+      "exit_day": "2026-08-07",
+      "entry": 1177.48,
+      "stop": 1103.42,
+      "exit_price": 1102.31,
       "exit_reason": "stop",
       "sessions_held": 5,
-      "r_multiple": -1.097,
-      "gross_pct": -9.09,
-      "net_pct": -9.32,
-      "mae_r": -1.41,
-      "mfe_r": 0.47,
-      "risk_pct": 8.5,
-      "atr_pct_at_entry": 3.46,
-      "ret_63_at_entry": 13.92,
-      "ret_252_at_entry": 25.09,
-      "dist_52w_high_at_entry": -1.81,
-      "rel_volume_at_entry": 10.5,
-      "turnover_crore_at_entry": 3.94,
-      "above_200dma_pct_at_entry": 21.84,
+      "r_multiple": -1.052,
+      "gross_pct": -6.38,
+      "net_pct": -6.61,
+      "mae_r": -1.39,
+      "mfe_r": 0.0,
+      "risk_pct": 6.29,
+      "atr_pct_at_entry": 2.6,
+      "ret_63_at_entry": 19.78,
+      "ret_252_at_entry": 30.4,
+      "dist_52w_high_at_entry": -0.89,
+      "rel_volume_at_entry": 4.04,
+      "turnover_crore_at_entry": 815.71,
+      "above_200dma_pct_at_entry": 18.09,
       "regime": "recovery",
       "volatility_band": "calm"
     },
     {
       "strategy": "momentum_burst",
-      "symbol": "NATIONALUM",
+      "symbol": "BOSCHLTD",
       "signal_day": "2026-08-12",
       "entry_day": "2026-08-13",
-      "exit_day": "2026-08-14",
-      "entry": 404.3,
-      "stop": 374.66,
-      "exit_price": 372.13,
-      "exit_reason": "gap_stop",
-      "sessions_held": 2,
-      "r_multiple": -1.117,
-      "gross_pct": -7.96,
-      "net_pct": -8.18,
-      "mae_r": -1.07,
-      "mfe_r": 0.09,
-      "risk_pct": 7.33,
-      "atr_pct_at_entry": 2.87,
-      "ret_63_at_entry": 2.88,
-      "ret_252_at_entry": 134.57,
-      "dist_52w_high_at_entry": -5.51,
-      "rel_volume_at_entry": 3.35,
-      "turnover_crore_at_entry": 212.16,
-      "above_200dma_pct_at_entry": 20.87,
+      "exit_day": "2026-10-08",
+      "entry": 46546.5,
+      "stop": 43770.31,
+      "exit_price": 43726.54,
+      "exit_reason": "stop",
+      "sessions_held": 40,
+      "r_multiple": -1.054,
+      "gross_pct": -6.06,
+      "net_pct": -6.29,
+      "mae_r": -1.28,
+      "mfe_r": 1.24,
+      "risk_pct": 5.96,
+      "atr_pct_at_entry": 2.39,
+      "ret_63_at_entry": 23.97,
+      "ret_252_at_entry": 22.3,
+      "dist_52w_high_at_entry": -0.55,
+      "rel_volume_at_entry": 2.42,
+      "turnover_crore_at_entry": 106.91,
+      "above_200dma_pct_at_entry": 25.93,
       "regime": "recovery",
       "volatility_band": "calm"
     },
@@ -70346,9 +70361,9 @@
       "signal_day": "2009-08-25",
       "entry_day": "2009-08-26",
       "exit_day": "2010-01-08",
-      "entry": 151.19,
-      "stop": 132.96,
-      "exit_price": 174.84,
+      "entry": 75.59,
+      "stop": 66.48,
+      "exit_price": 87.42,
       "exit_reason": "time",
       "sessions_held": 90,
       "r_multiple": 1.277,
@@ -75908,9 +75923,9 @@
       "signal_day": "2023-03-13",
       "entry_day": "2023-03-14",
       "exit_day": "2023-03-29",
-      "entry": 995.15,
-      "stop": 939.45,
-      "exit_price": 938.51,
+      "entry": 497.58,
+      "stop": 469.72,
+      "exit_price": 469.25,
       "exit_reason": "stop",
       "sessions_held": 12,
       "r_multiple": -1.058,
