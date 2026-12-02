@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-02T08:55:25.770619+00:00",
+  "generated_at": "2026-12-02T09:11:15.172764+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
@@ -16,7 +16,7 @@
     "NAHARSPING": {
       "symbol": "NAHARSPING",
       "earnings_date": "2026-12-02",
-      "close_in_range_pct": 0.6375,
+      "close_in_range_pct": 0.5,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
@@ -16959,7 +16959,7 @@
       "close_in_range_pct": 0.5006,
       "next_day_gap_pct": 8.808,
       "day_rvol_50d": 1.046,
-      "return_5d_pct": 12.081,
+      "return_5d_pct": 12.162,
       "source": "bse-calendar",
       "best_pop_pct": 2.963,
       "best_pop_rvol": 6.32
