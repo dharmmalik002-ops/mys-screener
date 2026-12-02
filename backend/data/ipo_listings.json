@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-01",
+ "bse_ipos_as_of": "2026-12-02",
  "bse_ipos": {
   "544632": {
    "name": "Meesho Limited",
@@ -2635,6 +2635,19 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
+  "INFINIUM": {
+   "listing_date": "2026-12-02",
+   "name": "Infinium Pharmachem Limited",
+   "isin": "INE0MRE01011",
+   "series": "BE",
+   "exchange": "NSE",
+   "checked_session": "2026-12-01",
+   "prior_trading": true,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": false
+  },
   "INNOVISION": {
    "listing_date": "2026-03-23",
    "name": "Innovision Limited",
@@ -3930,16 +3943,6 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "506128",
-   "ipo": false,
-   "basis": "bse_ipo_list"
-  },
-  "PAUSHAKLTD": {
-   "listing_date": "2025-12-01",
-   "name": "Paushak Limited",
-   "isin": "INE111F01024",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "532742",
    "ipo": false,
    "basis": "bse_ipo_list"
   },
