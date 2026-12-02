@@ -1,11 +1,11 @@
 {
   "summary": {
     "started": "2026-09-18",
-    "last_session": "2026-11-30",
-    "sessions": 47,
+    "last_session": "2026-12-02",
+    "sessions": 49,
     "starting_equity": 1000000.0,
-    "equity": 982871.29,
-    "return_pct": -1.71,
+    "equity": 986807.03,
+    "return_pct": -1.32,
     "max_drawdown_pct": -2.36,
     "open_positions": 0,
     "closed_trades": 0,
@@ -16,17 +16,17 @@
     "declined_recent": 0
   },
   "holdings": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-02",
     "regime": "choppy",
     "cash": 0.0,
     "stocks": 0.0,
-    "sleeve": 982871.29,
+    "sleeve": 986807.03,
     "sleeve_mix": [
       {
         "asset": "small",
         "name": "Nifty Smallcap 250",
         "weight": 1.0,
-        "value": 982871.29
+        "value": 986807.03
       }
     ]
   },
@@ -361,6 +361,20 @@
       "open": 0,
       "cash": 0.0,
       "sleeve": 982871.29
+    },
+    {
+      "day": "2026-12-01",
+      "equity": 991388.97,
+      "open": 0,
+      "cash": 0.0,
+      "sleeve": 991388.97
+    },
+    {
+      "day": "2026-12-02",
+      "equity": 986807.03,
+      "open": 0,
+      "cash": 0.0,
+      "sleeve": 986807.03
     }
   ]
 }
