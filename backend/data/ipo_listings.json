@@ -2152,12 +2152,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545033",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 191.0,
    "sector": "Consumer Services",
    "sub_sector": "Restaurants",
-   "shares_crore": 6.235091
+   "shares_crore": 6.235091,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 191.0
   },
   "FRACTAL": {
    "listing_date": "2026-02-16",
