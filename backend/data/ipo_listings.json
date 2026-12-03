@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-02",
+ "bse_ipos_as_of": "2026-12-03",
  "bse_ipos": {
   "544632": {
    "name": "Meesho Limited",
@@ -737,6 +737,12 @@
    "symbol": "MAHACOAL",
    "listing_date": "2026-11-27",
    "issue_price": 136.0
+  },
+  "545033": {
+   "name": "Foodlink F&B Holdings (India) Limited",
+   "symbol": "FOODLINK",
+   "listing_date": "2026-12-03",
+   "issue_price": 191.0
   }
  },
  "listings": {
@@ -2139,6 +2145,20 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
+  "FOODLINK": {
+   "listing_date": "2026-12-03",
+   "name": "Foodlink F&B Holdings (India) Limited",
+   "isin": "INE0PJD01021",
+   "series": "EQ",
+   "exchange": "NSE",
+   "bse_code": "545033",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 191.0,
+   "sector": "Consumer Services",
+   "sub_sector": "Restaurants",
+   "shares_crore": 6.235091
+  },
   "FRACTAL": {
    "listing_date": "2026-02-16",
    "name": "Fractal Analytics Limited",
@@ -2736,7 +2756,7 @@
    "listing_date": "2026-11-18",
    "name": "J.K.Shah Commerce Education Limited",
    "isin": "INE2OD001016",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "544956",
    "ipo": false,
@@ -5098,7 +5118,7 @@
    "listing_date": "2026-08-17",
    "name": "Terai Tea Company Limited",
    "isin": "INE390D01011",
-   "series": "EQ",
+   "series": "BE",
    "exchange": "NSE",
    "bse_code": "530533",
    "ipo": false,
