@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-03",
+ "bse_ipos_as_of": "2026-12-04",
  "bse_ipos": {
   "544632": {
    "name": "Meesho Limited",
@@ -2729,16 +2729,6 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "540954",
-   "ipo": false,
-   "basis": "bse_ipo_list"
-  },
-  "JAYKAY": {
-   "listing_date": "2025-12-03",
-   "name": "Jaykay Enterprises Limited",
-   "isin": "INE903A01025",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "500306",
    "ipo": false,
    "basis": "bse_ipo_list"
   },
