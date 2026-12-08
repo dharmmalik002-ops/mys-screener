@@ -3369,12 +3369,12 @@
    "series": "BE",
    "exchange": "NSE",
    "bse_code": "545038",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 172.0,
    "sector": "Automobile and Auto Components",
    "sub_sector": "Tyres & Rubber Products",
-   "shares_crore": 2.861729
+   "shares_crore": 2.861729,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 172.0
   },
   "MCCHRLS-B": {
    "listing_date": "2026-04-20",
