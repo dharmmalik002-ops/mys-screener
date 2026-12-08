@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-07",
+ "bse_ipos_as_of": "2026-12-08",
  "bse_ipos": {
   "544632": {
    "name": "Meesho Limited",
@@ -3361,6 +3361,20 @@
    "bse_code": "517467",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "MATANGI": {
+   "listing_date": "2026-12-08",
+   "name": "Matangi Rubber Limited",
+   "isin": "INE1DHT01017",
+   "series": "BE",
+   "exchange": "NSE",
+   "bse_code": "545038",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 172.0,
+   "sector": "Automobile and Auto Components",
+   "sub_sector": "Tyres & Rubber Products",
+   "shares_crore": 2.861729
   },
   "MCCHRLS-B": {
    "listing_date": "2026-04-20",
