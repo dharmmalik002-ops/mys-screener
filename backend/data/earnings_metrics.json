@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-07T13:05:28.881669+00:00",
+  "generated_at": "2026-12-08T00:10:37.708081+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
@@ -46,17 +46,6 @@
       "best_pop_pct": 3.349,
       "best_pop_rvol": 1.173
     },
-    "GRANDOAK": {
-      "symbol": "GRANDOAK",
-      "earnings_date": "2026-10-08",
-      "close_in_range_pct": 0.8319,
-      "next_day_gap_pct": 3.028,
-      "day_rvol_50d": 0.362,
-      "return_5d_pct": -4.778,
-      "source": "bse-calendar",
-      "best_pop_pct": 4.5,
-      "best_pop_rvol": 2.802
-    },
     "BFUTILITIE": {
       "symbol": "BFUTILITIE",
       "earnings_date": "2026-11-06",
@@ -89,17 +78,6 @@
       "source": "bse-calendar",
       "best_pop_pct": 0.946,
       "best_pop_rvol": 1.231
-    },
-    "TCS": {
-      "symbol": "TCS",
-      "earnings_date": "2026-10-08",
-      "close_in_range_pct": 0.5932,
-      "next_day_gap_pct": 0.482,
-      "day_rvol_50d": 1.343,
-      "return_5d_pct": 13.198,
-      "source": "bse-calendar",
-      "best_pop_pct": 3.854,
-      "best_pop_rvol": 3.661
     },
     "POONAWALLA": {
       "symbol": "POONAWALLA",
@@ -155,39 +133,6 @@
       "source": "bse-calendar",
       "best_pop_pct": 1.166,
       "best_pop_rvol": 1.365
-    },
-    "ONIXSOLAR": {
-      "symbol": "ONIXSOLAR",
-      "earnings_date": "2026-10-08",
-      "close_in_range_pct": 0.9562,
-      "next_day_gap_pct": -4.812,
-      "day_rvol_50d": 0.266,
-      "return_5d_pct": 1.035,
-      "source": "bse",
-      "best_pop_pct": 4.834,
-      "best_pop_rvol": 0.266
-    },
-    "GMBREW": {
-      "symbol": "GMBREW",
-      "earnings_date": "2026-10-08",
-      "close_in_range_pct": 0.0895,
-      "next_day_gap_pct": 2.541,
-      "day_rvol_50d": 33.511,
-      "return_5d_pct": -2.113,
-      "source": "bse-calendar",
-      "best_pop_pct": -0.192,
-      "best_pop_rvol": 6.961
-    },
-    "LOTUSCHO": {
-      "symbol": "LOTUSCHO",
-      "earnings_date": "2026-10-08",
-      "close_in_range_pct": 0.1521,
-      "next_day_gap_pct": -6.909,
-      "day_rvol_50d": 3.816,
-      "return_5d_pct": -15.151,
-      "source": "bse",
-      "best_pop_pct": 2.386,
-      "best_pop_rvol": 3.816
     },
     "ICICIAMC": {
       "symbol": "ICICIAMC",
