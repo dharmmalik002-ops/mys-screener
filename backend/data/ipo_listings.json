@@ -3618,12 +3618,13 @@
    "isin": "INE1WHW01011",
    "series": "BE",
    "exchange": "NSE",
-   "checked_session": "2026-12-08",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545045",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 65.0,
+   "sector": "Services",
+   "sub_sector": "Diversified Commercial Services",
+   "shares_crore": 9.604113
   },
   "MPDL": {
    "listing_date": "2026-08-17",
@@ -5000,12 +5001,13 @@
    "isin": "INE1CDT01026",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-08",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545046",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 111.0,
+   "sector": "Fast Moving Consumer Goods",
+   "sub_sector": "Personal Care",
+   "shares_crore": 28.483489
   },
   "SWARAJ": {
    "listing_date": "2026-08-13",
