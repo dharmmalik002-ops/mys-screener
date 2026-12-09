@@ -1,10 +1,10 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-08T23:54:39.216602+00:00",
+  "generated_at": "2026-12-09T10:47:57.810842+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
-      "earnings_date": "2026-12-08",
+      "earnings_date": "2026-12-09",
       "close_in_range_pct": 1.0,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
@@ -15,8 +15,8 @@
     },
     "NAHARSPING": {
       "symbol": "NAHARSPING",
-      "earnings_date": "2026-12-08",
-      "close_in_range_pct": 0.1034,
+      "earnings_date": "2026-12-09",
+      "close_in_range_pct": 0.434,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
@@ -26,8 +26,8 @@
     },
     "HMT": {
       "symbol": "HMT",
-      "earnings_date": "2026-12-08",
-      "close_in_range_pct": 1.0,
+      "earnings_date": "2026-12-09",
+      "close_in_range_pct": 0.1818,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
@@ -78,61 +78,6 @@
       "source": "bse-calendar",
       "best_pop_pct": 0.946,
       "best_pop_rvol": 1.231
-    },
-    "POONAWALLA": {
-      "symbol": "POONAWALLA",
-      "earnings_date": "2026-10-09",
-      "close_in_range_pct": 0.7429,
-      "next_day_gap_pct": 6.617,
-      "day_rvol_50d": 1.098,
-      "return_5d_pct": 0.369,
-      "source": "bse-calendar",
-      "best_pop_pct": 2.147,
-      "best_pop_rvol": 1.098
-    },
-    "ANANDRATHI": {
-      "symbol": "ANANDRATHI",
-      "earnings_date": "2026-10-09",
-      "close_in_range_pct": 0.9889,
-      "next_day_gap_pct": -0.525,
-      "day_rvol_50d": 3.6,
-      "return_5d_pct": 5.935,
-      "source": "bse-calendar",
-      "best_pop_pct": 2.369,
-      "best_pop_rvol": 3.08
-    },
-    "CANHLIFE": {
-      "symbol": "CANHLIFE",
-      "earnings_date": "2026-10-09",
-      "close_in_range_pct": 0.2637,
-      "next_day_gap_pct": 1.997,
-      "day_rvol_50d": 0.841,
-      "return_5d_pct": -6.357,
-      "source": "bse-calendar",
-      "best_pop_pct": -0.176,
-      "best_pop_rvol": 0.678
-    },
-    "CANFINHOME": {
-      "symbol": "CANFINHOME",
-      "earnings_date": "2026-10-09",
-      "close_in_range_pct": 0.4282,
-      "next_day_gap_pct": 0.146,
-      "day_rvol_50d": 0.492,
-      "return_5d_pct": 1.949,
-      "source": "bse-calendar",
-      "best_pop_pct": 2.346,
-      "best_pop_rvol": 3.306
-    },
-    "CRAMC": {
-      "symbol": "CRAMC",
-      "earnings_date": "2026-10-09",
-      "close_in_range_pct": 0.1983,
-      "next_day_gap_pct": 3.092,
-      "day_rvol_50d": 1.367,
-      "return_5d_pct": 3.087,
-      "source": "bse-calendar",
-      "best_pop_pct": 1.166,
-      "best_pop_rvol": 1.365
     },
     "ICICIAMC": {
       "symbol": "ICICIAMC",

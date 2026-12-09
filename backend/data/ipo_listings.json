@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-09",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-08",
+ "bse_ipos_as_of": "2026-12-09",
  "bse_ipos": {
   "544632": {
    "name": "Meesho Limited",
@@ -749,6 +749,18 @@
    "symbol": "MATANGI",
    "listing_date": "2026-12-08",
    "issue_price": 172.0
+  },
+  "545045": {
+   "name": "Monomark Engineering (India) Limited",
+   "symbol": "MONOMARK",
+   "listing_date": "2026-12-09",
+   "issue_price": 65.0
+  },
+  "545046": {
+   "name": "Swara Baby Products Limited",
+   "symbol": "SWARA",
+   "listing_date": "2026-12-09",
+   "issue_price": 111.0
   }
  },
  "listings": {
@@ -3600,6 +3612,19 @@
    "basis": "bse_ipo_list",
    "issue_price": 34.0
   },
+  "MONOMARK": {
+   "listing_date": "2026-12-09",
+   "name": "Monomark Engineering (India) Limited",
+   "isin": "INE1WHW01011",
+   "series": "BE",
+   "exchange": "NSE",
+   "checked_session": "2026-12-08",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
+  },
   "MPDL": {
    "listing_date": "2026-08-17",
    "name": "MPDL Limited",
@@ -4968,6 +4993,19 @@
    "bse_code": "535621",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "SWARA": {
+   "listing_date": "2026-12-09",
+   "name": "Swara Baby Products Limited",
+   "isin": "INE1CDT01026",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-08",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "SWARAJ": {
    "listing_date": "2026-08-13",
