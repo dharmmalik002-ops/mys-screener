@@ -3619,12 +3619,12 @@
    "series": "BE",
    "exchange": "NSE",
    "bse_code": "545045",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 65.0,
    "sector": "Services",
    "sub_sector": "Diversified Commercial Services",
-   "shares_crore": 9.604113
+   "shares_crore": 9.604113,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 65.0
   },
   "MPDL": {
    "listing_date": "2026-08-17",
@@ -5002,12 +5002,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545046",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 111.0,
    "sector": "Fast Moving Consumer Goods",
    "sub_sector": "Personal Care",
-   "shares_crore": 28.483489
+   "shares_crore": 28.483489,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 111.0
   },
   "SWARAJ": {
    "listing_date": "2026-08-13",
