@@ -2098,12 +2098,13 @@
    "isin": "INE302V01026",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-09",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545047",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 657.0,
+   "sector": "Healthcare",
+   "sub_sector": "Pharmaceuticals",
+   "shares_crore": 30.492627
   },
   "ENKEIWHEL": {
    "listing_date": "2026-08-17",
