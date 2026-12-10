@@ -2099,12 +2099,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545047",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 657.0,
    "sector": "Healthcare",
    "sub_sector": "Pharmaceuticals",
-   "shares_crore": 30.492627
+   "shares_crore": 30.492627,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 657.0
   },
   "ENKEIWHEL": {
    "listing_date": "2026-08-17",
