@@ -2712,12 +2712,13 @@
    "isin": "INE05GT01023",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-10",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545050",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 473.0,
+   "sector": "Healthcare",
+   "sub_sector": "Medical Equipment & Supplies",
+   "shares_crore": 12.102296
   },
   "INVPRECQ": {
    "listing_date": "2026-04-20",
@@ -5199,12 +5200,9 @@
    "isin": "INE2S5801018",
    "series": "BE",
    "exchange": "NSE",
-   "checked_session": "2026-12-10",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "544968",
+   "ipo": false,
+   "basis": "bse_ipo_list"
   },
   "TIMEX": {
    "listing_date": "2026-04-20",
@@ -5222,12 +5220,13 @@
    "isin": "INE1EKW01013",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-10",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545049",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 642.0,
+   "sector": "Capital Goods",
+   "sub_sector": "Heavy Electrical Equipment",
+   "shares_crore": 7.942834
   },
   "TONBO": {
    "listing_date": "2026-10-23",
@@ -5279,12 +5278,13 @@
    "isin": "INE077301021",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-10",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545051",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 175.0,
+   "sector": "Consumer Services",
+   "sub_sector": "Tour, Travel Related Services",
+   "shares_crore": 15.744785
   },
   "TRITONV": {
    "listing_date": "2026-08-17",
