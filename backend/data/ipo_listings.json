@@ -2713,12 +2713,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545050",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 473.0,
    "sector": "Healthcare",
    "sub_sector": "Medical Equipment & Supplies",
-   "shares_crore": 12.102296
+   "shares_crore": 12.102296,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 473.0
   },
   "INVPRECQ": {
    "listing_date": "2026-04-20",
@@ -5221,12 +5221,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545049",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 642.0,
    "sector": "Capital Goods",
    "sub_sector": "Heavy Electrical Equipment",
-   "shares_crore": 7.942834
+   "shares_crore": 7.942834,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 642.0
   },
   "TONBO": {
    "listing_date": "2026-10-23",
@@ -5279,12 +5279,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545051",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 175.0,
    "sector": "Consumer Services",
    "sub_sector": "Tour, Travel Related Services",
-   "shares_crore": 15.744785
+   "shares_crore": 15.744785,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 175.0
   },
   "TRITONV": {
    "listing_date": "2026-08-17",
