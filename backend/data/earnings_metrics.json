@@ -1,11 +1,11 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-11T04:50:24.309517+00:00",
+  "generated_at": "2026-12-11T06:01:43.358140+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
       "earnings_date": "2026-12-11",
-      "close_in_range_pct": 0.5,
+      "close_in_range_pct": 0.1333,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
@@ -16,7 +16,7 @@
     "NAHARSPING": {
       "symbol": "NAHARSPING",
       "earnings_date": "2026-12-11",
-      "close_in_range_pct": 0.5,
+      "close_in_range_pct": 0.0,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
@@ -27,7 +27,7 @@
     "HMT": {
       "symbol": "HMT",
       "earnings_date": "2026-12-11",
-      "close_in_range_pct": 0.0,
+      "close_in_range_pct": 1.0,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
