@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,26 +10,8 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-10",
+ "bse_ipos_as_of": "2026-12-11",
  "bse_ipos": {
-  "544632": {
-   "name": "Meesho Limited",
-   "symbol": "MEESHO",
-   "listing_date": "2025-12-10",
-   "issue_price": 111.0
-  },
-  "544633": {
-   "name": "VIDYA WIRES LIMITED",
-   "symbol": "VIDYAWIRES",
-   "listing_date": "2025-12-10",
-   "issue_price": 52.0
-  },
-  "544634": {
-   "name": "Aequs Limited",
-   "symbol": "AEQUS",
-   "listing_date": "2025-12-10",
-   "issue_price": 124.0
-  },
   "544642": {
    "name": "Wakefit Innovations Limited",
    "symbol": "WAKEFIT",
@@ -767,6 +749,24 @@
    "symbol": "ENCUBE",
    "listing_date": "2026-12-10",
    "issue_price": 657.0
+  },
+  "545049": {
+   "name": "TMC TRANSFORMERS (INDIA) LIMITED",
+   "symbol": "TMCINDIA",
+   "listing_date": "2026-12-11",
+   "issue_price": 642.0
+  },
+  "545050": {
+   "name": "Integris Medtech Limited",
+   "symbol": "INTEGRIS",
+   "listing_date": "2026-12-11",
+   "issue_price": 473.0
+  },
+  "545051": {
+   "name": "Travelstack Tech Limited",
+   "symbol": "TRAVELPLUS",
+   "listing_date": "2026-12-11",
+   "issue_price": 175.0
   }
  },
  "listings": {
@@ -911,20 +911,6 @@
    "bse_code": "542670",
    "ipo": false,
    "basis": "bse_ipo_list"
-  },
-  "AEQUS": {
-   "listing_date": "2025-12-10",
-   "name": "Aequs Limited",
-   "isin": "INE947N01017",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544634",
-   "sector": "Capital Goods",
-   "sub_sector": "Aerospace & Defense",
-   "shares_crore": 67.066576,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 124.0
   },
   "AEROPLANE": {
    "listing_date": "2026-04-02",
@@ -2513,7 +2499,7 @@
    "listing_date": "2026-11-27",
    "name": "HEG Limited",
    "isin": "INE0Y9J01020",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "544896",
    "ipo": false,
@@ -2719,6 +2705,19 @@
    "ipo": true,
    "basis": "bse_ipo_list",
    "issue_price": 519.0
+  },
+  "INTEGRIS": {
+   "listing_date": "2026-12-11",
+   "name": "Integris Medtech Limited",
+   "isin": "INE05GT01023",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-10",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "INVPRECQ": {
    "listing_date": "2026-04-20",
@@ -3415,20 +3414,6 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
-  "MEESHO": {
-   "listing_date": "2025-12-10",
-   "name": "Meesho Limited",
-   "isin": "INE0VDM01015",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544632",
-   "sector": "Consumer Services",
-   "sub_sector": "E-Retail/ E-Commerce",
-   "shares_crore": 462.62208,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 111.0
-  },
   "MENNPIS": {
    "listing_date": "2026-04-20",
    "name": "Menon Pistons Limited",
@@ -3541,7 +3526,7 @@
    "listing_date": "2026-08-17",
    "name": "Milkfood Limited",
    "isin": "INE588G01021",
-   "series": "EQ",
+   "series": "BE",
    "exchange": "NSE",
    "bse_code": "507621",
    "ipo": false,
@@ -4757,6 +4742,16 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
+  "SKCIL": {
+   "listing_date": "2026-12-11",
+   "name": "Shri Keshav Cements and Infra Limited",
+   "isin": "INE260E01014",
+   "series": "EQ",
+   "exchange": "NSE",
+   "bse_code": "530977",
+   "ipo": false,
+   "basis": "bse_ipo_list"
+  },
   "SKYWAYS": {
    "listing_date": "2026-09-01",
    "name": "Skyways Air Services Limited",
@@ -5198,6 +5193,19 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
+  "TIERAMET": {
+   "listing_date": "2026-12-11",
+   "name": "Tieramet Limited",
+   "isin": "INE2S5801018",
+   "series": "BE",
+   "exchange": "NSE",
+   "checked_session": "2026-12-10",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
+  },
   "TIMEX": {
    "listing_date": "2026-04-20",
    "name": "Timex Group India Limited",
@@ -5207,6 +5215,19 @@
    "bse_code": "500414",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "TMCINDIA": {
+   "listing_date": "2026-12-11",
+   "name": "TMC Transformers (India) Limited",
+   "isin": "INE1EKW01013",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-10",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "TONBO": {
    "listing_date": "2026-10-23",
@@ -5251,6 +5272,19 @@
    "bse_code": "506687",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "TRAVELPLUS": {
+   "listing_date": "2026-12-11",
+   "name": "Travelstack Tech Limited",
+   "isin": "INE077301021",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-10",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "TRITONV": {
    "listing_date": "2026-08-17",
@@ -5439,20 +5473,6 @@
    "bse_code": "538732",
    "ipo": false,
    "basis": "bse_ipo_list"
-  },
-  "VIDYAWIRES": {
-   "listing_date": "2025-12-10",
-   "name": "Vidya Wires Limited",
-   "isin": "INE14UN01029",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544633",
-   "sector": "Capital Goods",
-   "sub_sector": "Aluminium, Copper & Zinc Products",
-   "shares_crore": 21.269181,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 52.0
   },
   "VIJSOLX": {
    "listing_date": "2026-08-17",
