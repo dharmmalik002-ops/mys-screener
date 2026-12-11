@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-11T06:01:43.358140+00:00",
+  "generated_at": "2026-12-11T06:20:57.667575+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
@@ -27,7 +27,7 @@
     "HMT": {
       "symbol": "HMT",
       "earnings_date": "2026-12-11",
-      "close_in_range_pct": 1.0,
+      "close_in_range_pct": 0.1473,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
