@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-11T13:06:08.858980+00:00",
+  "generated_at": "2026-12-12T03:52:42.930735+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
@@ -16,7 +16,7 @@
     "NAHARSPING": {
       "symbol": "NAHARSPING",
       "earnings_date": "2026-12-11",
-      "close_in_range_pct": 0.6,
+      "close_in_range_pct": 0.28,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
@@ -67,94 +67,6 @@
       "source": "bse-calendar",
       "best_pop_pct": -4.915,
       "best_pop_rvol": 1.54
-    },
-    "DMART": {
-      "symbol": "DMART",
-      "earnings_date": "2026-10-12",
-      "close_in_range_pct": 0.8413,
-      "next_day_gap_pct": 0.241,
-      "day_rvol_50d": 6.091,
-      "return_5d_pct": -1.81,
-      "source": "bse-calendar",
-      "best_pop_pct": 0.946,
-      "best_pop_rvol": 1.231
-    },
-    "ICICIAMC": {
-      "symbol": "ICICIAMC",
-      "earnings_date": "2026-10-12",
-      "close_in_range_pct": 0.1425,
-      "next_day_gap_pct": 1.0,
-      "day_rvol_50d": 0.773,
-      "return_5d_pct": -6.53,
-      "source": "bse-calendar",
-      "best_pop_pct": -0.793,
-      "best_pop_rvol": 0.625
-    },
-    "HCLTECH": {
-      "symbol": "HCLTECH",
-      "earnings_date": "2026-10-12",
-      "close_in_range_pct": 1.0,
-      "next_day_gap_pct": 1.832,
-      "day_rvol_50d": 1.043,
-      "return_5d_pct": 12.829,
-      "source": "bse-calendar",
-      "best_pop_pct": 8.422,
-      "best_pop_rvol": 9.035
-    },
-    "RBLBANK": {
-      "symbol": "RBLBANK",
-      "earnings_date": "2026-10-12",
-      "close_in_range_pct": 0.3824,
-      "next_day_gap_pct": -4.237,
-      "day_rvol_50d": 0.961,
-      "return_5d_pct": -10.043,
-      "source": "bse-calendar",
-      "best_pop_pct": -0.072,
-      "best_pop_rvol": 0.961
-    },
-    "SWANDEF": {
-      "symbol": "SWANDEF",
-      "earnings_date": "2026-10-12",
-      "close_in_range_pct": 1.0,
-      "next_day_gap_pct": 4.015,
-      "day_rvol_50d": 0.973,
-      "return_5d_pct": 1.865,
-      "source": "bse-calendar",
-      "best_pop_pct": 4.999,
-      "best_pop_rvol": 0.973
-    },
-    "SWARAJENG": {
-      "symbol": "SWARAJENG",
-      "earnings_date": "2026-10-12",
-      "close_in_range_pct": 0.5709,
-      "next_day_gap_pct": -0.519,
-      "day_rvol_50d": 187.533,
-      "return_5d_pct": -5.173,
-      "source": "bse-calendar",
-      "best_pop_pct": 8.703,
-      "best_pop_rvol": 187.533
-    },
-    "BSHSL": {
-      "symbol": "BSHSL",
-      "earnings_date": "2026-10-12",
-      "close_in_range_pct": 0.7465,
-      "next_day_gap_pct": -0.011,
-      "day_rvol_50d": 1.802,
-      "return_5d_pct": 6.267,
-      "source": "bse-calendar",
-      "best_pop_pct": 7.095,
-      "best_pop_rvol": 1.802
-    },
-    "BRIGHT": {
-      "symbol": "BRIGHT",
-      "earnings_date": "2026-10-12",
-      "close_in_range_pct": 0.0,
-      "next_day_gap_pct": null,
-      "day_rvol_50d": 5.675,
-      "return_5d_pct": null,
-      "source": "bse-calendar",
-      "best_pop_pct": 0.0,
-      "best_pop_rvol": 5.675
     },
     "ICICIPRULI": {
       "symbol": "ICICIPRULI",
