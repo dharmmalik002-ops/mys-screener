@@ -2423,12 +2423,13 @@
    "isin": "INE2CH301028",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-11",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545052",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 152.0,
+   "sector": "Capital Goods",
+   "sub_sector": "Aluminium, Copper & Zinc Products",
+   "shares_crore": 7.39477
   },
   "GYFTR": {
    "listing_date": "2026-07-10",
