@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-14",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-11",
+ "bse_ipos_as_of": "2026-12-14",
  "bse_ipos": {
   "544642": {
    "name": "Wakefit Innovations Limited",
@@ -767,6 +767,12 @@
    "symbol": "TRAVELPLUS",
    "listing_date": "2026-12-11",
    "issue_price": 175.0
+  },
+  "545052": {
+   "name": "GUJARAT VICTORY FORGINGS LTD",
+   "symbol": "GUJVICTORY",
+   "listing_date": "2026-12-14",
+   "issue_price": 152.0
   }
  },
  "listings": {
@@ -852,7 +858,7 @@
    "listing_date": "2026-04-20",
    "name": "ACS Technologies Limited",
    "isin": "INE366C01021",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "530745",
    "ipo": false,
@@ -1446,7 +1452,7 @@
    "listing_date": "2026-04-20",
    "name": "Birla Precision Technologies Limited",
    "isin": "INE372E01025",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "522105",
    "ipo": false,
@@ -2106,7 +2112,7 @@
    "listing_date": "2026-11-04",
    "name": "Ennature Bio Pharma Limited",
    "isin": "INE2WCT01016",
-   "series": "EQ",
+   "series": "BE",
    "exchange": "NSE",
    "bse_code": "545012",
    "ipo": false,
@@ -2277,7 +2283,7 @@
    "listing_date": "2026-02-18",
    "name": "Globe International Carriers Limited",
    "isin": "INE947T01022",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "checked_session": "2026-02-17",
    "prior_trading": true,
@@ -2410,6 +2416,19 @@
    "bse_code": "544801",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "GUJVICTORY": {
+   "listing_date": "2026-12-14",
+   "name": "Gujarat Victory Forgings Limited",
+   "isin": "INE2CH301028",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-11",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "GYFTR": {
    "listing_date": "2026-07-10",
@@ -3242,19 +3261,6 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
-  "LEMERITE": {
-   "listing_date": "2025-12-12",
-   "name": "Le Merite Exports Limited",
-   "isin": "INE0G1L01025",
-   "series": "BE",
-   "exchange": "NSE",
-   "checked_session": "2025-12-11",
-   "prior_trading": true,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": false
-  },
   "LKPSEC": {
    "listing_date": "2026-08-17",
    "name": "LKP Securities Limited",
@@ -3419,7 +3425,7 @@
    "listing_date": "2026-04-20",
    "name": "Menon Pistons Limited",
    "isin": "INE650G01029",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "531727",
    "ipo": false,
@@ -3540,16 +3546,6 @@
    "series": "BE",
    "exchange": "NSE",
    "bse_code": "512267",
-   "ipo": false,
-   "basis": "bse_ipo_list"
-  },
-  "MODINATUR": {
-   "listing_date": "2025-12-11",
-   "name": "Modi Naturals Limited",
-   "isin": "INE537F01012",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "519003",
    "ipo": false,
    "basis": "bse_ipo_list"
   },
@@ -4511,7 +4507,7 @@
    "listing_date": "2026-08-17",
    "name": "SGL Resources Limited",
    "isin": "INE967B01028",
-   "series": "EQ",
+   "series": "BE",
    "exchange": "NSE",
    "bse_code": "526544",
    "ipo": false,
@@ -4832,7 +4828,7 @@
    "listing_date": "2026-08-17",
    "name": "Sri KPR Industries Limited",
    "isin": "INE009C01019",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "514442",
    "ipo": false,
