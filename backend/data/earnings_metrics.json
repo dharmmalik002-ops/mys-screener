@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-15T08:49:21.438963+00:00",
+  "generated_at": "2026-12-15T09:01:52.851703+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
@@ -16,7 +16,7 @@
     "NAHARSPING": {
       "symbol": "NAHARSPING",
       "earnings_date": "2026-12-15",
-      "close_in_range_pct": 0.1491,
+      "close_in_range_pct": 0.3246,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
