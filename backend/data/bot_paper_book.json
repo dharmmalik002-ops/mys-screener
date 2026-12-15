@@ -2,10 +2,10 @@
   "started": "2026-09-18",
   "starting_equity": 1000000.0,
   "cash": 0.0,
-  "last_session": "2026-12-11",
-  "sessions": 56,
+  "last_session": "2026-12-15",
+  "sessions": 58,
   "sleeve_units": 515.283313,
-  "sleeve_level": 1923.991962,
+  "sleeve_level": 1918.737223,
   "positions": [],
   "closed": [],
   "equity_curve": [
@@ -400,6 +400,20 @@
       "open": 0,
       "cash": 0.0,
       "sleeve": 991400.95
+    },
+    {
+      "day": "2026-12-14",
+      "equity": 990954.31,
+      "open": 0,
+      "cash": 0.0,
+      "sleeve": 990954.31
+    },
+    {
+      "day": "2026-12-15",
+      "equity": 988693.27,
+      "open": 0,
+      "cash": 0.0,
+      "sleeve": 988693.27
     }
   ],
   "declined": []
