@@ -3440,12 +3440,13 @@
    "isin": "INE1FZX01016",
    "series": "BE",
    "exchange": "NSE",
-   "checked_session": "2026-12-14",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545055",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 240.0,
+   "sector": "Capital Goods",
+   "sub_sector": "Industrial Products",
+   "shares_crore": 2.405173
   },
   "MENNPIS": {
    "listing_date": "2026-04-20",
@@ -3503,12 +3504,13 @@
    "isin": "INE1V5E01021",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-14",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545056",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 222.0,
+   "sector": "Automobile and Auto Components",
+   "sub_sector": "Auto Components & Equipments",
+   "shares_crore": 12.603606
   },
   "MILKYMIST": {
    "listing_date": "2026-08-18",
