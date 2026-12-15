@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-14",
+ "bse_ipos_as_of": "2026-12-15",
  "bse_ipos": {
   "544642": {
    "name": "Wakefit Innovations Limited",
@@ -773,6 +773,18 @@
    "symbol": "GUJVICTORY",
    "listing_date": "2026-12-14",
    "issue_price": 152.0
+  },
+  "545055": {
+   "name": "MEHTA HITECH INDUSTRIES LIMITED",
+   "symbol": "MEHTAHITEC",
+   "listing_date": "2026-12-15",
+   "issue_price": 240.0
+  },
+  "545056": {
+   "name": "MILESTONE GEARS LIMITED",
+   "symbol": "MILEGEARS",
+   "listing_date": "2026-12-15",
+   "issue_price": 222.0
   }
  },
  "listings": {
@@ -3422,6 +3434,19 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
+  "MEHTAHITEC": {
+   "listing_date": "2026-12-15",
+   "name": "Mehta Hitech Industries Limited",
+   "isin": "INE1FZX01016",
+   "series": "BE",
+   "exchange": "NSE",
+   "checked_session": "2026-12-14",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
+  },
   "MENNPIS": {
    "listing_date": "2026-04-20",
    "name": "Menon Pistons Limited",
@@ -3471,6 +3496,19 @@
    "bse_code": "538668",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "MILEGEARS": {
+   "listing_date": "2026-12-15",
+   "name": "Milestone Gears Limited",
+   "isin": "INE1V5E01021",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-14",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "MILKYMIST": {
    "listing_date": "2026-08-18",
@@ -4782,7 +4820,7 @@
    "listing_date": "2026-09-24",
    "name": "Sonaselection India Limited",
    "isin": "INE0LLZ01011",
-   "series": "EQ",
+   "series": "BE",
    "exchange": "NSE",
    "bse_code": "544938",
    "sector": "Textiles",
@@ -5097,6 +5135,16 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "522229",
+   "ipo": false,
+   "basis": "bse_ipo_list"
+  },
+  "TANFACIND": {
+   "listing_date": "2026-12-15",
+   "name": "Tanfac Industries Limited",
+   "isin": "INE639B01023",
+   "series": "EQ",
+   "exchange": "NSE",
+   "bse_code": "506854",
    "ipo": false,
    "basis": "bse_ipo_list"
   },
