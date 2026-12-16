@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,20 +10,8 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-15",
+ "bse_ipos_as_of": "2026-12-16",
  "bse_ipos": {
-  "544642": {
-   "name": "Wakefit Innovations Limited",
-   "symbol": "WAKEFIT",
-   "listing_date": "2025-12-15",
-   "issue_price": 195.0
-  },
-  "544644": {
-   "name": "Corona Remedies Limited",
-   "symbol": "CORONA",
-   "listing_date": "2025-12-15",
-   "issue_price": 1062.0
-  },
   "544645": {
    "name": "PARK MEDI WORLD LIMITED",
    "symbol": "PARKHOSPS",
@@ -785,6 +773,18 @@
    "symbol": "MILEGEARS",
    "listing_date": "2026-12-15",
    "issue_price": 222.0
+  },
+  "545062": {
+   "name": "VERITAS FINANCE LIMITED",
+   "symbol": "VERITASFIN",
+   "listing_date": "2026-12-16",
+   "issue_price": 351.0
+  },
+  "545063": {
+   "name": "InCred Holdings Limited",
+   "symbol": "INCRDFIN",
+   "listing_date": "2026-12-16",
+   "issue_price": 130.0
   }
  },
  "listings": {
@@ -1792,20 +1792,6 @@
    "basis": "bse_ipo_list",
    "issue_price": 808.0
   },
-  "CORONA": {
-   "listing_date": "2025-12-15",
-   "name": "CORONA Remedies Limited",
-   "isin": "INE02ZQ01018",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544644",
-   "sector": "Healthcare",
-   "sub_sector": "Pharmaceuticals",
-   "shares_crore": 6.116008,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 1062.0
-  },
   "CPL": {
    "listing_date": "2026-07-23",
    "name": "Captain Polyplast Limited",
@@ -2666,6 +2652,20 @@
    "bse_code": "543620",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "INCRDFIN": {
+   "listing_date": "2026-12-16",
+   "name": "InCred Holdings Limited",
+   "isin": "INE732W01014",
+   "series": "EQ",
+   "exchange": "NSE",
+   "bse_code": "545063",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 130.0,
+   "sector": "Financial Services",
+   "sub_sector": "Holding Company",
+   "shares_crore": 72.880888
   },
   "INDOKEM": {
    "listing_date": "2026-08-17",
@@ -5511,6 +5511,20 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
+  "VERITASFIN": {
+   "listing_date": "2026-12-16",
+   "name": "Veritas Finance Limited",
+   "isin": "INE448U01011",
+   "series": "EQ",
+   "exchange": "NSE",
+   "bse_code": "545062",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 351.0,
+   "sector": "Financial Services",
+   "sub_sector": "Non Banking Financial Company (NBFC)",
+   "shares_crore": 15.692514
+  },
   "VGCL": {
    "listing_date": "2026-08-17",
    "name": "Vibrant Global Capital Limited",
@@ -5656,20 +5670,6 @@
    "bse_code": "532893",
    "ipo": false,
    "basis": "bse_ipo_list"
-  },
-  "WAKEFIT": {
-   "listing_date": "2025-12-15",
-   "name": "Wakefit Innovations Limited",
-   "isin": "INE0E7301029",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544642",
-   "sector": "Consumer Durables",
-   "sub_sector": "Furniture, Home Furnishing",
-   "shares_crore": 33.164496,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 195.0
   },
   "WATERBASE": {
    "listing_date": "2026-08-17",
