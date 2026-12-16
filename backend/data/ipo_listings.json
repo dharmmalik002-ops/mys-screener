@@ -2660,12 +2660,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545063",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 130.0,
    "sector": "Financial Services",
    "sub_sector": "Holding Company",
-   "shares_crore": 72.880888
+   "shares_crore": 72.880888,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 130.0
   },
   "INDOKEM": {
    "listing_date": "2026-08-17",
@@ -5518,12 +5518,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545062",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 351.0,
    "sector": "Financial Services",
    "sub_sector": "Non Banking Financial Company (NBFC)",
-   "shares_crore": 15.692514
+   "shares_crore": 15.692514,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 351.0
   },
   "VGCL": {
    "listing_date": "2026-08-17",
