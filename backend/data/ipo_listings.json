@@ -2192,12 +2192,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545067",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 179.0,
    "sector": "Financial Services",
    "sub_sector": "Other Financial Services",
-   "shares_crore": 37.993472
+   "shares_crore": 37.993472,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 179.0
   },
   "FOODLINK": {
    "listing_date": "2026-12-03",
@@ -3217,12 +3217,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545066",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 422.0,
    "sector": "Capital Goods",
    "sub_sector": "Other Industrial Products",
-   "shares_crore": 11.849829
+   "shares_crore": 11.849829,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 422.0
   },
   "LALITHAA": {
    "listing_date": "2026-08-24",
