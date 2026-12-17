@@ -2191,12 +2191,13 @@
    "isin": "INE563X01029",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-16",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545067",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 179.0,
+   "sector": "Financial Services",
+   "sub_sector": "Other Financial Services",
+   "shares_crore": 37.993472
   },
   "FOODLINK": {
    "listing_date": "2026-12-03",
@@ -3215,12 +3216,13 @@
    "isin": "INE1EEP01028",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-16",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545066",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 422.0,
+   "sector": "Capital Goods",
+   "sub_sector": "Other Industrial Products",
+   "shares_crore": 11.849829
   },
   "LALITHAA": {
    "listing_date": "2026-08-24",
