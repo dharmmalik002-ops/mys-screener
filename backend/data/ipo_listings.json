@@ -1283,12 +1283,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545070",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 127.0,
    "sector": "Consumer Durables",
    "sub_sector": "Household Appliances",
-   "shares_crore": 54.87238
+   "shares_crore": 54.87238,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 127.0
   },
   "AUGMONT": {
    "listing_date": "2026-08-31",
@@ -4249,12 +4249,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545069",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 13.0,
    "sector": "Consumer Services",
    "sub_sector": "Tour, Travel Related Services",
-   "shares_crore": 1765.925951
+   "shares_crore": 1765.925951,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 13.0
   },
   "PRISMX": {
    "listing_date": "2026-08-17",
