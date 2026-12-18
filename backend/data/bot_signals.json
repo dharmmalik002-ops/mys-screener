@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "regime": {
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "regime": "choppy",
     "volatility_band": "normal",
-    "regime_age": 29,
-    "index_close": 25660.25,
-    "pct_from_200dma": 6.87,
-    "pct_from_52w_high": -2.7,
-    "ma200_slope": -0.0097,
-    "breadth_above_200dma": 42.57,
-    "breadth_net_new_highs": -2.31,
-    "vix_percentile": 58.9,
-    "constituents": 1473,
+    "regime_age": 30,
+    "index_close": 25728.55,
+    "pct_from_200dma": 7.15,
+    "pct_from_52w_high": -2.44,
+    "ma200_slope": -0.0077,
+    "breadth_above_200dma": 42.27,
+    "breadth_net_new_highs": 0.2,
+    "vix_percentile": 47.0,
+    "constituents": 1474,
     "regime_label": "Choppy / Rangebound"
   },
   "playbook": {
@@ -58,14 +58,43 @@
   },
   "stance": "selective",
   "equity": 1000000.0,
-  "candidates": [],
-  "candidates_found": 0,
+  "candidates": [
+    {
+      "symbol": "BSE",
+      "strategy": "gap_continuation",
+      "strategy_label": "Gap Continuation",
+      "signal_day": "2026-12-18",
+      "close": 4317.1,
+      "entry_hint": 4317.1,
+      "stop": 3980.26,
+      "risk_pct": 7.8,
+      "atr_pct": 3.12,
+      "turnover_crore": 1313.0,
+      "expected_r": 0.056,
+      "verdict": "confirmed",
+      "live_size_multiplier": 1.0,
+      "sizing": {
+        "shares": 0,
+        "position_value": 0.0,
+        "risk_budget": 250.0,
+        "risk_per_share": 336.84,
+        "actual_risk": 0.0,
+        "pct_of_equity": 0.0,
+        "capped_by_capital": false
+      },
+      "cell_expectancy_r": 0.056,
+      "volatility_adjustment_r": 0.001,
+      "volatility_bucket": "3-4.5%",
+      "edge_score_r": 0.057
+    }
+  ],
+  "candidates_found": 1,
   "ranking": {
     "active": true,
     "note": "Ranking adds a volatility adjustment to each candidate's cell expectancy. The adjustment is that ATR bucket's average R minus the book average, measured over the full trade population and confirmed out-of-sample."
   },
   "calibration": null,
-  "message": "1 setup(s) are cleared to trade in Choppy / Rangebound, but none fired today.",
-  "generated_at": "2026-12-17T19:11:44.669373+00:00",
+  "message": "1 candidate(s) from 1 cleared setup(s) in Choppy / Rangebound. Sizing at 25% of book risk (defensive external tape).",
+  "generated_at": "2026-12-18T19:04:14.567253+00:00",
   "source": "offline"
 }
