@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,20 +10,8 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-17",
+ "bse_ipos_as_of": "2026-12-18",
  "bse_ipos": {
-  "544645": {
-   "name": "PARK MEDI WORLD LIMITED",
-   "symbol": "PARKHOSPS",
-   "listing_date": "2025-12-17",
-   "issue_price": 162.0
-  },
-  "544647": {
-   "name": "Nephrocare Health Services Limited",
-   "symbol": "NEPHROPLUS",
-   "listing_date": "2025-12-17",
-   "issue_price": 460.0
-  },
   "544658": {
    "name": "ICICI Prudential Asset Management Company Limited",
    "symbol": "ICICIAMC",
@@ -797,6 +785,18 @@
    "symbol": "FIBE",
    "listing_date": "2026-12-17",
    "issue_price": 179.0
+  },
+  "545069": {
+   "name": "Oravel Stays Limited",
+   "symbol": "PRISMOYO",
+   "listing_date": "2026-12-18",
+   "issue_price": 13.0
+  },
+  "545070": {
+   "name": "Atomberg Technologies Limited",
+   "symbol": "ATOMBERG",
+   "listing_date": "2026-12-18",
+   "issue_price": 127.0
   }
  },
  "listings": {
@@ -1275,6 +1275,20 @@
    "bse_code": "531847",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "ATOMBERG": {
+   "listing_date": "2026-12-18",
+   "name": "Atomberg Technologies Limited",
+   "isin": "INE0PF101013",
+   "series": "EQ",
+   "exchange": "NSE",
+   "bse_code": "545070",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 127.0,
+   "sector": "Consumer Durables",
+   "sub_sector": "Household Appliances",
+   "shares_crore": 54.87238
   },
   "AUGMONT": {
    "listing_date": "2026-08-31",
@@ -3784,20 +3798,6 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
-  "NEPHROPLUS": {
-   "listing_date": "2025-12-17",
-   "name": "Nephrocare Health Services Limited",
-   "isin": "INE428V01029",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544647",
-   "sector": "Healthcare",
-   "sub_sector": "Healthcare Service Provider",
-   "shares_crore": 10.055907,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 460.0
-  },
   "NICCOPAR": {
    "listing_date": "2026-08-17",
    "name": "Nicco Parks & Resorts Limited",
@@ -4048,20 +4048,6 @@
    "basis": "isin_history",
    "ipo": false
   },
-  "PARKHOSPS": {
-   "listing_date": "2025-12-17",
-   "name": "Park Medi World Limited",
-   "isin": "INE119201023",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544645",
-   "sector": "Healthcare",
-   "sub_sector": "Hospital",
-   "shares_crore": 43.193101,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 162.0
-  },
   "PARNAXLAB": {
    "listing_date": "2026-08-17",
    "name": "Parnax Lab Limited",
@@ -4255,6 +4241,20 @@
    "ipo": true,
    "basis": "bse_ipo_list",
    "issue_price": 200.0
+  },
+  "PRISMOYO": {
+   "listing_date": "2026-12-18",
+   "name": "Oravel Stays Limited",
+   "isin": "INE561T01021",
+   "series": "EQ",
+   "exchange": "NSE",
+   "bse_code": "545069",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 13.0,
+   "sector": "Consumer Services",
+   "sub_sector": "Tour, Travel Related Services",
+   "shares_crore": 1765.925951
   },
   "PRISMX": {
    "listing_date": "2026-08-17",
