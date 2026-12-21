@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,14 +10,8 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-18",
+ "bse_ipos_as_of": "2026-12-21",
  "bse_ipos": {
-  "544658": {
-   "name": "ICICI Prudential Asset Management Company Limited",
-   "symbol": "ICICIAMC",
-   "listing_date": "2025-12-19",
-   "issue_price": 2165.0
-  },
   "544664": {
    "name": "KSH INTERNATIONAL LIMITED",
    "symbol": "KSHINTL",
@@ -1692,7 +1686,7 @@
    "listing_date": "2026-08-17",
    "name": "Confidence Futuristic Energetech Limited",
    "isin": "INE700F01024",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "539991",
    "ipo": false,
@@ -1903,7 +1897,7 @@
    "listing_date": "2026-08-17",
    "name": "Deep Polymers Limited",
    "isin": "INE00IY01012",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "541778",
    "ipo": false,
@@ -2392,7 +2386,7 @@
    "listing_date": "2026-05-08",
    "name": "Gradiente Infotainment Limited",
    "isin": "INE361K01017",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "checked_session": "2026-05-07",
    "prior_trading": false,
@@ -2425,7 +2419,7 @@
    "listing_date": "2026-04-20",
    "name": "Graviss Hospitality Limited",
    "isin": "INE214F01026",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "509546",
    "ipo": false,
@@ -2648,20 +2642,6 @@
    "ipo": true,
    "basis": "bse_ipo_list",
    "issue_price": 53.0
-  },
-  "ICICIAMC": {
-   "listing_date": "2025-12-19",
-   "name": "ICICI Prudential Asset Management Company Limited",
-   "isin": "INE346A01027",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544658",
-   "sector": "Financial Services",
-   "sub_sector": "Asset Management Company",
-   "shares_crore": 49.425852,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 2165.0
   },
   "IGLSPIRITS": {
    "listing_date": "2026-11-04",
@@ -3198,7 +3178,7 @@
    "listing_date": "2026-08-17",
    "name": "Ladderup Finance Limited",
    "isin": "INE519D01015",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "530577",
    "ipo": false,
@@ -4398,16 +4378,6 @@
    "series": "BE",
    "exchange": "NSE",
    "bse_code": "531215",
-   "ipo": false,
-   "basis": "bse_ipo_list"
-  },
-  "RUDRA": {
-   "listing_date": "2025-12-19",
-   "name": "Rudra Global Infra Products Limited",
-   "isin": "INE027T01023",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "539226",
    "ipo": false,
    "basis": "bse_ipo_list"
   },
