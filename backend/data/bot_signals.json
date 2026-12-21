@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "regime": {
-    "day": "2026-12-18",
+    "day": "2026-12-21",
     "regime": "choppy",
     "volatility_band": "normal",
-    "regime_age": 30,
-    "index_close": 25728.55,
-    "pct_from_200dma": 7.15,
-    "pct_from_52w_high": -2.44,
-    "ma200_slope": -0.0077,
-    "breadth_above_200dma": 42.27,
-    "breadth_net_new_highs": 0.2,
-    "vix_percentile": 47.0,
-    "constituents": 1474,
+    "regime_age": 31,
+    "index_close": 25562.55,
+    "pct_from_200dma": 6.45,
+    "pct_from_52w_high": -3.07,
+    "ma200_slope": -0.0058,
+    "breadth_above_200dma": 41.24,
+    "breadth_net_new_highs": -2.24,
+    "vix_percentile": 50.4,
+    "constituents": 1472,
     "regime_label": "Choppy / Rangebound"
   },
   "playbook": {
@@ -42,7 +42,6 @@
     "headwinds": [
       "S&P 500",
       "Nasdaq Composite",
-      "CBOE VIX",
       "US Dollar Index",
       "Copper",
       "MSCI Emerging Markets ETF"
@@ -54,47 +53,75 @@
     ],
     "size_multiplier": 0.25,
     "stance": "defensive",
-    "note": "6 external series are pressuring Indian equities. The measured effect of a hostile external tape inside an otherwise healthy regime is roughly half a unit of R per trade, so size is cut hard rather than the book being closed."
+    "note": "5 external series are pressuring Indian equities. The measured effect of a hostile external tape inside an otherwise healthy regime is roughly half a unit of R per trade, so size is cut hard rather than the book being closed."
   },
   "stance": "selective",
   "equity": 1000000.0,
   "candidates": [
     {
-      "symbol": "BSE",
+      "symbol": "BELRISE",
       "strategy": "gap_continuation",
       "strategy_label": "Gap Continuation",
-      "signal_day": "2026-12-18",
-      "close": 4317.1,
-      "entry_hint": 4317.1,
-      "stop": 3980.26,
-      "risk_pct": 7.8,
-      "atr_pct": 3.12,
-      "turnover_crore": 1313.0,
+      "signal_day": "2026-12-21",
+      "close": 279.67,
+      "entry_hint": 279.67,
+      "stop": 256.42,
+      "risk_pct": 8.31,
+      "atr_pct": 3.33,
+      "turnover_crore": 58.5,
       "expected_r": 0.056,
       "verdict": "confirmed",
       "live_size_multiplier": 1.0,
       "sizing": {
-        "shares": 0,
-        "position_value": 0.0,
+        "shares": 10,
+        "position_value": 2796.7,
         "risk_budget": 250.0,
-        "risk_per_share": 336.84,
-        "actual_risk": 0.0,
-        "pct_of_equity": 0.0,
+        "risk_per_share": 23.25,
+        "actual_risk": 232.49,
+        "pct_of_equity": 0.3,
         "capped_by_capital": false
       },
       "cell_expectancy_r": 0.056,
-      "volatility_adjustment_r": 0.001,
+      "volatility_adjustment_r": 0.002,
       "volatility_bucket": "3-4.5%",
-      "edge_score_r": 0.057
+      "edge_score_r": 0.058
+    },
+    {
+      "symbol": "APLLTD",
+      "strategy": "gap_continuation",
+      "strategy_label": "Gap Continuation",
+      "signal_day": "2026-12-21",
+      "close": 1178.8,
+      "entry_hint": 1178.8,
+      "stop": 1081.17,
+      "risk_pct": 8.28,
+      "atr_pct": 3.31,
+      "turnover_crore": 33.7,
+      "expected_r": 0.056,
+      "verdict": "confirmed",
+      "live_size_multiplier": 1.0,
+      "sizing": {
+        "shares": 2,
+        "position_value": 2357.6,
+        "risk_budget": 250.0,
+        "risk_per_share": 97.63,
+        "actual_risk": 195.27,
+        "pct_of_equity": 0.2,
+        "capped_by_capital": false
+      },
+      "cell_expectancy_r": 0.056,
+      "volatility_adjustment_r": 0.002,
+      "volatility_bucket": "3-4.5%",
+      "edge_score_r": 0.058
     }
   ],
-  "candidates_found": 1,
+  "candidates_found": 2,
   "ranking": {
     "active": true,
     "note": "Ranking adds a volatility adjustment to each candidate's cell expectancy. The adjustment is that ATR bucket's average R minus the book average, measured over the full trade population and confirmed out-of-sample."
   },
   "calibration": null,
-  "message": "1 candidate(s) from 1 cleared setup(s) in Choppy / Rangebound. Sizing at 25% of book risk (defensive external tape).",
-  "generated_at": "2026-12-18T19:04:14.567253+00:00",
+  "message": "2 candidate(s) from 1 cleared setup(s) in Choppy / Rangebound. Sizing at 25% of book risk (defensive external tape).",
+  "generated_at": "2026-12-21T22:11:41.745603+00:00",
   "source": "offline"
 }
