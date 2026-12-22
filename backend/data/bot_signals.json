@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "regime": {
-    "day": "2026-12-21",
+    "day": "2026-12-22",
     "regime": "choppy",
     "volatility_band": "normal",
-    "regime_age": 31,
-    "index_close": 25562.55,
-    "pct_from_200dma": 6.45,
-    "pct_from_52w_high": -3.07,
-    "ma200_slope": -0.0058,
-    "breadth_above_200dma": 41.24,
-    "breadth_net_new_highs": -2.24,
-    "vix_percentile": 50.4,
-    "constituents": 1472,
+    "regime_age": 32,
+    "index_close": 25465.2,
+    "pct_from_200dma": 6.05,
+    "pct_from_52w_high": -3.44,
+    "ma200_slope": -0.0041,
+    "breadth_above_200dma": 38.0,
+    "breadth_net_new_highs": -8.18,
+    "vix_percentile": 46.8,
+    "constituents": 1479,
     "regime_label": "Choppy / Rangebound"
   },
   "playbook": {
@@ -27,11 +27,11 @@
         "family": "momentum",
         "verdict": "confirmed",
         "in_sample_r": 0.346,
-        "out_sample_r": 0.056,
-        "out_sample_trades": 132,
-        "win_rate": 37.1,
+        "out_sample_r": 0.04,
+        "out_sample_trades": 135,
+        "win_rate": 37.0,
         "risk_per_trade_pct": 0.1,
-        "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.35R in-sample on 186 trades, +0.06R out-of-sample on 132)."
+        "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.35R in-sample on 186 trades, +0.04R out-of-sample on 135)."
       }
     ],
     "max_concurrent": 3,
@@ -48,6 +48,7 @@
     ],
     "tailwinds": [
       "USD/INR",
+      "US 10-Year Yield",
       "Brent Crude",
       "Gold"
     ],
@@ -57,71 +58,14 @@
   },
   "stance": "selective",
   "equity": 1000000.0,
-  "candidates": [
-    {
-      "symbol": "BELRISE",
-      "strategy": "gap_continuation",
-      "strategy_label": "Gap Continuation",
-      "signal_day": "2026-12-21",
-      "close": 279.67,
-      "entry_hint": 279.67,
-      "stop": 256.42,
-      "risk_pct": 8.31,
-      "atr_pct": 3.33,
-      "turnover_crore": 58.5,
-      "expected_r": 0.056,
-      "verdict": "confirmed",
-      "live_size_multiplier": 1.0,
-      "sizing": {
-        "shares": 10,
-        "position_value": 2796.7,
-        "risk_budget": 250.0,
-        "risk_per_share": 23.25,
-        "actual_risk": 232.49,
-        "pct_of_equity": 0.3,
-        "capped_by_capital": false
-      },
-      "cell_expectancy_r": 0.056,
-      "volatility_adjustment_r": 0.002,
-      "volatility_bucket": "3-4.5%",
-      "edge_score_r": 0.058
-    },
-    {
-      "symbol": "APLLTD",
-      "strategy": "gap_continuation",
-      "strategy_label": "Gap Continuation",
-      "signal_day": "2026-12-21",
-      "close": 1178.8,
-      "entry_hint": 1178.8,
-      "stop": 1081.17,
-      "risk_pct": 8.28,
-      "atr_pct": 3.31,
-      "turnover_crore": 33.7,
-      "expected_r": 0.056,
-      "verdict": "confirmed",
-      "live_size_multiplier": 1.0,
-      "sizing": {
-        "shares": 2,
-        "position_value": 2357.6,
-        "risk_budget": 250.0,
-        "risk_per_share": 97.63,
-        "actual_risk": 195.27,
-        "pct_of_equity": 0.2,
-        "capped_by_capital": false
-      },
-      "cell_expectancy_r": 0.056,
-      "volatility_adjustment_r": 0.002,
-      "volatility_bucket": "3-4.5%",
-      "edge_score_r": 0.058
-    }
-  ],
-  "candidates_found": 2,
+  "candidates": [],
+  "candidates_found": 0,
   "ranking": {
     "active": true,
     "note": "Ranking adds a volatility adjustment to each candidate's cell expectancy. The adjustment is that ATR bucket's average R minus the book average, measured over the full trade population and confirmed out-of-sample."
   },
   "calibration": null,
-  "message": "2 candidate(s) from 1 cleared setup(s) in Choppy / Rangebound. Sizing at 25% of book risk (defensive external tape).",
-  "generated_at": "2026-12-21T22:11:41.745603+00:00",
+  "message": "1 setup(s) are cleared to trade in Choppy / Rangebound, but none fired today.",
+  "generated_at": "2026-12-22T20:30:40.897716+00:00",
   "source": "offline"
 }
