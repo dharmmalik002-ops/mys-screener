@@ -4789,12 +4789,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545078",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 72.0,
    "sector": "Forest Materials",
    "sub_sector": "Paper & Paper Products",
-   "shares_crore": 28.098186
+   "shares_crore": 28.098186,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 72.0
   },
   "SIMPLXREA": {
    "listing_date": "2026-08-17",
@@ -5068,12 +5068,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545077",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 110.0,
    "sector": "Financial Services",
    "sub_sector": "Microfinance Institutions",
-   "shares_crore": 92.726844
+   "shares_crore": 92.726844,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 110.0
   },
   "SVGLOBAL": {
    "listing_date": "2026-08-17",
