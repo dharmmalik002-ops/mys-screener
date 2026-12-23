@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-22",
+ "bse_ipos_as_of": "2026-12-23",
  "bse_ipos": {
   "544664": {
    "name": "KSH INTERNATIONAL LIMITED",
@@ -791,6 +791,18 @@
    "symbol": "ATOMBERG",
    "listing_date": "2026-12-18",
    "issue_price": 127.0
+  },
+  "545077": {
+   "name": "Svatantra Microfin Limited",
+   "symbol": "SVATANTRA",
+   "listing_date": "2026-12-23",
+   "issue_price": 110.0
+  },
+  "545078": {
+   "name": "SILLVERTON INDUSTRIES LIMITED",
+   "symbol": "SILLVERTON",
+   "listing_date": "2026-12-23",
+   "issue_price": 72.0
   }
  },
  "listings": {
@@ -3680,7 +3692,7 @@
    "listing_date": "2026-12-09",
    "name": "Monomark Engineering (India) Limited",
    "isin": "INE1WHW01011",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545045",
    "sector": "Services",
@@ -4770,6 +4782,19 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
+  "SILLVERTON": {
+   "listing_date": "2026-12-23",
+   "name": "Sillverton Industries Limited",
+   "isin": "INE1C2101020",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-22",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
+  },
   "SIMPLXREA": {
    "listing_date": "2026-08-17",
    "name": "Simplex Realty Limited",
@@ -5034,6 +5059,19 @@
    "bse_code": "514138",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "SVATANTRA": {
+   "listing_date": "2026-12-23",
+   "name": "Svatantra Microfin Limited",
+   "isin": "INE00MX01016",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-22",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "SVGLOBAL": {
    "listing_date": "2026-08-17",
