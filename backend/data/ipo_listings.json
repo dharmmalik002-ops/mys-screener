@@ -4788,12 +4788,13 @@
    "isin": "INE1C2101020",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-22",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545078",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 72.0,
+   "sector": "Forest Materials",
+   "sub_sector": "Paper & Paper Products",
+   "shares_crore": 28.098186
   },
   "SIMPLXREA": {
    "listing_date": "2026-08-17",
@@ -5066,12 +5067,13 @@
    "isin": "INE00MX01016",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-22",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545077",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 110.0,
+   "sector": "Financial Services",
+   "sub_sector": "Microfinance Institutions",
+   "shares_crore": 92.726844
   },
   "SVGLOBAL": {
    "listing_date": "2026-08-17",
