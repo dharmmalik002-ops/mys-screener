@@ -1,8 +1,8 @@
 {
   "summary": {
     "started": "2026-09-18",
-    "last_session": "2026-12-22",
-    "sessions": 63,
+    "last_session": "2026-12-23",
+    "sessions": 64,
     "starting_equity": 1000000.0,
     "equity": 988693.27,
     "return_pct": -1.13,
@@ -16,7 +16,7 @@
     "declined_recent": 0
   },
   "holdings": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "regime": "choppy",
     "cash": 0.0,
     "stocks": 0.0,
@@ -469,6 +469,13 @@
     },
     {
       "day": "2026-12-22",
+      "equity": 988693.27,
+      "open": 0,
+      "cash": 0.0,
+      "sleeve": 988693.27
+    },
+    {
+      "day": "2026-12-23",
       "equity": 988693.27,
       "open": 0,
       "cash": 0.0,

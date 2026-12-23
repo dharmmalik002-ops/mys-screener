@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "regime": {
-    "day": "2026-12-22",
+    "day": "2026-12-23",
     "regime": "choppy",
     "volatility_band": "normal",
-    "regime_age": 32,
-    "index_close": 25465.2,
-    "pct_from_200dma": 6.05,
-    "pct_from_52w_high": -3.44,
-    "ma200_slope": -0.0041,
-    "breadth_above_200dma": 38.0,
-    "breadth_net_new_highs": -8.18,
-    "vix_percentile": 46.8,
-    "constituents": 1479,
+    "regime_age": 33,
+    "index_close": 25526.0,
+    "pct_from_200dma": 6.29,
+    "pct_from_52w_high": -3.21,
+    "ma200_slope": -0.0026,
+    "breadth_above_200dma": 39.07,
+    "breadth_net_new_highs": -2.3,
+    "vix_percentile": 42.3,
+    "constituents": 1477,
     "regime_label": "Choppy / Rangebound"
   },
   "playbook": {
@@ -27,11 +27,11 @@
         "family": "momentum",
         "verdict": "confirmed",
         "in_sample_r": 0.346,
-        "out_sample_r": 0.04,
-        "out_sample_trades": 135,
-        "win_rate": 37.0,
+        "out_sample_r": 0.032,
+        "out_sample_trades": 136,
+        "win_rate": 36.8,
         "risk_per_trade_pct": 0.1,
-        "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.35R in-sample on 186 trades, +0.04R out-of-sample on 135)."
+        "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.35R in-sample on 186 trades, +0.03R out-of-sample on 136)."
       }
     ],
     "max_concurrent": 3,
@@ -58,14 +58,43 @@
   },
   "stance": "selective",
   "equity": 1000000.0,
-  "candidates": [],
-  "candidates_found": 0,
+  "candidates": [
+    {
+      "symbol": "RPEL",
+      "strategy": "gap_continuation",
+      "strategy_label": "Gap Continuation",
+      "signal_day": "2026-12-23",
+      "close": 1999.6,
+      "entry_hint": 1999.6,
+      "stop": 1715.7,
+      "risk_pct": 14.2,
+      "atr_pct": 5.68,
+      "turnover_crore": 14.9,
+      "expected_r": 0.032,
+      "verdict": "confirmed",
+      "live_size_multiplier": 1.0,
+      "sizing": {
+        "shares": 0,
+        "position_value": 0.0,
+        "risk_budget": 250.0,
+        "risk_per_share": 283.9,
+        "actual_risk": 0.0,
+        "pct_of_equity": 0.0,
+        "capped_by_capital": false
+      },
+      "cell_expectancy_r": 0.032,
+      "volatility_adjustment_r": -0.049,
+      "volatility_bucket": "4.5-6%",
+      "edge_score_r": -0.017
+    }
+  ],
+  "candidates_found": 1,
   "ranking": {
     "active": true,
     "note": "Ranking adds a volatility adjustment to each candidate's cell expectancy. The adjustment is that ATR bucket's average R minus the book average, measured over the full trade population and confirmed out-of-sample."
   },
   "calibration": null,
-  "message": "1 setup(s) are cleared to trade in Choppy / Rangebound, but none fired today.",
-  "generated_at": "2026-12-22T20:30:40.897716+00:00",
+  "message": "1 candidate(s) from 1 cleared setup(s) in Choppy / Rangebound. Sizing at 25% of book risk (defensive external tape).",
+  "generated_at": "2026-12-23T20:03:21.602426+00:00",
   "source": "offline"
 }
