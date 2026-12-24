@@ -1182,12 +1182,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545080",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 819.0,
    "sector": "Capital Goods",
    "sub_sector": "Industrial Products",
-   "shares_crore": 1.495859
+   "shares_crore": 1.495859,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 819.0
   },
   "ARCIL": {
    "listing_date": "2026-09-17",
@@ -1723,12 +1723,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545083",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 425.0,
    "sector": "Fast Moving Consumer Goods",
    "sub_sector": "Breweries & Distilleries",
-   "shares_crore": 57.612584
+   "shares_crore": 57.612584,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 425.0
   },
   "CEINSYS": {
    "listing_date": "2026-02-19",
@@ -2684,12 +2684,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545079",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 268.0,
    "sector": "Consumer Services",
    "sub_sector": "Hotels & Resorts",
-   "shares_crore": 6.720132
+   "shares_crore": 6.720132,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 268.0
   },
   "HRYNSHP": {
    "listing_date": "2026-08-17",
@@ -5490,12 +5490,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545081",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 153.0,
    "sector": "Chemicals",
    "sub_sector": "Trading - Chemicals",
-   "shares_crore": 7.657495
+   "shares_crore": 7.657495,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 153.0
   },
   "ULTRAMAR": {
    "listing_date": "2026-04-20",
