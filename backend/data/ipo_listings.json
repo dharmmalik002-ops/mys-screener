@@ -1181,12 +1181,13 @@
    "isin": "INE1HT701013",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-23",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545080",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 819.0,
+   "sector": "Capital Goods",
+   "sub_sector": "Industrial Products",
+   "shares_crore": 1.495859
   },
   "ARCIL": {
    "listing_date": "2026-09-17",
@@ -1721,12 +1722,13 @@
    "isin": "INE2PJK01022",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-23",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545083",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 425.0,
+   "sector": "Fast Moving Consumer Goods",
+   "sub_sector": "Breweries & Distilleries",
+   "shares_crore": 57.612584
   },
   "CEINSYS": {
    "listing_date": "2026-02-19",
@@ -2681,12 +2683,13 @@
    "isin": "INE2HMM01011",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-23",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545079",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 268.0,
+   "sector": "Consumer Services",
+   "sub_sector": "Hotels & Resorts",
+   "shares_crore": 6.720132
   },
   "HRYNSHP": {
    "listing_date": "2026-08-17",
@@ -5486,12 +5489,13 @@
    "isin": "INE2J9C01014",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-23",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545081",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 153.0,
+   "sector": "Chemicals",
+   "sub_sector": "Trading - Chemicals",
+   "shares_crore": 7.657495
   },
   "ULTRAMAR": {
    "listing_date": "2026-04-20",
