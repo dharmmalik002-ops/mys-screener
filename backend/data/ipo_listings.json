@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,14 +10,8 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-23",
+ "bse_ipos_as_of": "2026-12-24",
  "bse_ipos": {
-  "544664": {
-   "name": "KSH INTERNATIONAL LIMITED",
-   "symbol": "KSHINTL",
-   "listing_date": "2025-12-23",
-   "issue_price": 384.0
-  },
   "544666": {
    "name": "GUJARAT KIDNEY AND SUPER SPECIALITY LIMITED",
    "symbol": "GKSL",
@@ -803,6 +797,30 @@
    "symbol": "SILLVERTON",
    "listing_date": "2026-12-23",
    "issue_price": 72.0
+  },
+  "545079": {
+   "name": "HOTEL POLO TOWERS LIMITED",
+   "symbol": "HOTELPOLO",
+   "listing_date": "2026-12-24",
+   "issue_price": 268.0
+  },
+  "545080": {
+   "name": "APPL Containers Limited",
+   "symbol": "APPLCONTNR",
+   "listing_date": "2026-12-24",
+   "issue_price": 819.0
+  },
+  "545081": {
+   "name": "UJIN PHARMA LIMITED",
+   "symbol": "UJINPHARMA",
+   "listing_date": "2026-12-24",
+   "issue_price": 153.0
+  },
+  "545083": {
+   "name": "Carlsberg India Limited",
+   "symbol": "CARLINDIA",
+   "listing_date": "2026-12-24",
+   "issue_price": 425.0
   }
  },
  "listings": {
@@ -1156,6 +1174,19 @@
    "shares_crore": 1.997541,
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "APPLCONTNR": {
+   "listing_date": "2026-12-24",
+   "name": "APPL Containers Limited",
+   "isin": "INE1HT701013",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-23",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "ARCIL": {
    "listing_date": "2026-09-17",
@@ -1684,6 +1715,19 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
+  "CARLINDIA": {
+   "listing_date": "2026-12-24",
+   "name": "Carlsberg India Limited",
+   "isin": "INE2PJK01022",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-23",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
+  },
   "CEINSYS": {
    "listing_date": "2026-02-19",
    "name": "Ceinsys Tech Limited",
@@ -2010,7 +2054,7 @@
    "listing_date": "2026-08-17",
    "name": "EBIX Limited",
    "isin": "INE432F01032",
-   "series": "EQ",
+   "series": "BE",
    "exchange": "NSE",
    "bse_code": "531035",
    "ipo": false,
@@ -2631,6 +2675,19 @@
    "basis": "bse_ipo_list",
    "issue_price": 60.0
   },
+  "HOTELPOLO": {
+   "listing_date": "2026-12-24",
+   "name": "Hotel Polo Towers Limited",
+   "isin": "INE2HMM01011",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-23",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
+  },
   "HRYNSHP": {
    "listing_date": "2026-08-17",
    "name": "Hariyana Ship Breakers Limited",
@@ -3144,20 +3201,6 @@
    "bse_code": "519421",
    "ipo": false,
    "basis": "bse_ipo_list"
-  },
-  "KSHINTL": {
-   "listing_date": "2025-12-23",
-   "name": "KSH International Limited",
-   "isin": "INE987S01020",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544664",
-   "sector": "Capital Goods",
-   "sub_sector": "Aluminium, Copper & Zinc Products",
-   "shares_crore": 6.775572,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 384.0
   },
   "KUSUMGAR": {
    "listing_date": "2026-07-15",
@@ -5436,6 +5479,19 @@
    "bse_code": "539518",
    "ipo": false,
    "basis": "bse_ipo_list"
+  },
+  "UJINPHARMA": {
+   "listing_date": "2026-12-24",
+   "name": "Ujin Pharma Limited",
+   "isin": "INE2J9C01014",
+   "series": "EQ",
+   "exchange": "NSE",
+   "checked_session": "2026-12-23",
+   "prior_trading": false,
+   "nse_checked": true,
+   "prior_rule": "issuer_prefix",
+   "basis": "isin_history",
+   "ipo": true
   },
   "ULTRAMAR": {
    "listing_date": "2026-04-20",
