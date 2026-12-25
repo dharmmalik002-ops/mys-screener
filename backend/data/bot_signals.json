@@ -9,10 +9,10 @@
     "pct_from_200dma": 5.26,
     "pct_from_52w_high": -4.14,
     "ma200_slope": -0.0012,
-    "breadth_above_200dma": 37.53,
-    "breadth_net_new_highs": -2.16,
-    "vix_percentile": 38.9,
-    "constituents": 1476,
+    "breadth_above_200dma": 37.31,
+    "breadth_net_new_highs": -2.25,
+    "vix_percentile": 39.1,
+    "constituents": 1509,
     "regime_label": "Choppy / Rangebound"
   },
   "playbook": {
@@ -95,6 +95,6 @@
   },
   "calibration": null,
   "message": "1 candidate(s) from 1 cleared setup(s) in Choppy / Rangebound. Sizing at 25% of book risk (defensive external tape).",
-  "generated_at": "2026-12-24T20:06:01.728118+00:00",
+  "generated_at": "2026-12-25T20:02:54.637470+00:00",
   "source": "offline"
 }
