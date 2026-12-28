@@ -1123,12 +1123,13 @@
    "isin": "INE1L8901028",
    "series": "EQ",
    "exchange": "NSE",
-   "checked_session": "2026-12-24",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "545086",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 539.0,
+   "sector": "Consumer Durables",
+   "sub_sector": "Gems, Jewellery And Watches",
+   "shares_crore": 16.716141
   },
   "ANNAPURNA": {
    "listing_date": "2026-08-12",
@@ -1741,12 +1742,9 @@
    "isin": "INE052I20024",
    "series": "BE",
    "exchange": "NSE",
-   "checked_session": "2026-12-24",
-   "prior_trading": false,
-   "nse_checked": true,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": true
+   "bse_code": "751171",
+   "ipo": false,
+   "basis": "bse_ipo_list"
   },
   "CARLINDIA": {
    "listing_date": "2026-12-24",
