@@ -1,6 +1,6 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-29T18:28:25.102788+00:00",
+  "generated_at": "2026-12-29T18:47:50.945104+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
@@ -49,13 +49,13 @@
     "BFUTILITIE": {
       "symbol": "BFUTILITIE",
       "earnings_date": "2026-12-28",
-      "close_in_range_pct": 0.1632,
-      "next_day_gap_pct": 0.0,
+      "close_in_range_pct": 0.1261,
+      "next_day_gap_pct": null,
       "day_rvol_50d": 0.284,
-      "return_5d_pct": -0.908,
+      "return_5d_pct": null,
       "source": "bse-calendar",
-      "best_pop_pct": -0.908,
-      "best_pop_rvol": 0.137
+      "best_pop_pct": -1.43,
+      "best_pop_rvol": 0.284
     },
     "ELITECON": {
       "symbol": "ELITECON",
