@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "regime": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "regime": "choppy",
     "volatility_band": "normal",
-    "regime_age": 36,
-    "index_close": 25274.85,
-    "pct_from_200dma": 5.21,
-    "pct_from_52w_high": -4.16,
-    "ma200_slope": 0.0011,
-    "breadth_above_200dma": 36.29,
-    "breadth_net_new_highs": -4.47,
-    "vix_percentile": 42.9,
+    "regime_age": 37,
+    "index_close": 25078.65,
+    "pct_from_200dma": 4.38,
+    "pct_from_52w_high": -4.91,
+    "ma200_slope": 0.002,
+    "breadth_above_200dma": 33.65,
+    "breadth_net_new_highs": -11.37,
+    "vix_percentile": 47.2,
     "constituents": 1477,
     "regime_label": "Choppy / Rangebound"
   },
@@ -27,11 +27,11 @@
         "family": "momentum",
         "verdict": "confirmed",
         "in_sample_r": 0.346,
-        "out_sample_r": 0.024,
-        "out_sample_trades": 137,
-        "win_rate": 36.5,
+        "out_sample_r": 0.001,
+        "out_sample_trades": 140,
+        "win_rate": 35.7,
         "risk_per_trade_pct": 0.1,
-        "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.35R in-sample on 186 trades, +0.02R out-of-sample on 137)."
+        "note": "Not predicted for this regime \u2014 held up anyway, treat with care. Positive in both periods (+0.35R in-sample on 186 trades, +0.00R out-of-sample on 140)."
       }
     ],
     "max_concurrent": 3,
@@ -49,8 +49,7 @@
     "tailwinds": [
       "USD/INR",
       "US 10-Year Yield",
-      "Brent Crude",
-      "Gold"
+      "Brent Crude"
     ],
     "size_multiplier": 0.25,
     "stance": "defensive",
@@ -66,6 +65,6 @@
   },
   "calibration": null,
   "message": "1 setup(s) are cleared to trade in Choppy / Rangebound, but none fired today.",
-  "generated_at": "2026-12-29T21:23:37.866094+00:00",
+  "generated_at": "2026-12-30T20:51:52.201660+00:00",
   "source": "offline"
 }
