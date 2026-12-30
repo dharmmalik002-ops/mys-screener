@@ -3089,12 +3089,12 @@
    "series": "BE",
    "exchange": "NSE",
    "bse_code": "545093",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 136.0,
    "sector": "Construction",
    "sub_sector": "Civil Construction",
-   "shares_crore": 3.945075
+   "shares_crore": 3.945075,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 136.0
   },
   "KDGREEN": {
    "listing_date": "2026-08-17",
@@ -4633,12 +4633,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545094",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 98.0,
    "sector": "Capital Goods",
    "sub_sector": "Aerospace & Defense",
-   "shares_crore": 220.720317
+   "shares_crore": 220.720317,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 98.0
   },
   "SEDEMAC": {
    "listing_date": "2026-03-11",
@@ -5170,12 +5170,12 @@
    "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545092",
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 142.0,
    "sector": "Chemicals",
    "sub_sector": "Specialty Chemicals",
-   "shares_crore": 9.865969
+   "shares_crore": 9.865969,
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 142.0
   },
   "SUPTANERY": {
    "listing_date": "2026-08-17",
