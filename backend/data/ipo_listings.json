@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,7 +10,7 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-29",
+ "bse_ipos_as_of": "2026-12-30",
  "bse_ipos": {
   "544666": {
    "name": "GUJARAT KIDNEY AND SUPER SPECIALITY LIMITED",
@@ -827,6 +827,24 @@
    "symbol": "ANJALILAB",
    "listing_date": "2026-12-28",
    "issue_price": 539.0
+  },
+  "545092": {
+   "name": "Supreet Chemicals Limited",
+   "symbol": "SUPREET",
+   "listing_date": "2026-12-30",
+   "issue_price": 142.0
+  },
+  "545093": {
+   "name": "KRISHNA BUILDSPACE LIMITED",
+   "symbol": "KBUILD",
+   "listing_date": "2026-12-30",
+   "issue_price": 136.0
+  },
+  "545094": {
+   "name": "Sagar Defence Engineering Limited",
+   "symbol": "SDE",
+   "listing_date": "2026-12-30",
+   "issue_price": 98.0
   }
  },
  "listings": {
@@ -3064,6 +3082,20 @@
    "basis": "bse_ipo_list",
    "issue_price": 254.0
   },
+  "KBUILD": {
+   "listing_date": "2026-12-30",
+   "name": "Krishna Buildspace Limited",
+   "isin": "INE1L6W01015",
+   "series": "BE",
+   "exchange": "NSE",
+   "bse_code": "545093",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 136.0,
+   "sector": "Construction",
+   "sub_sector": "Civil Construction",
+   "shares_crore": 3.945075
+  },
   "KDGREEN": {
    "listing_date": "2026-08-17",
    "name": "KD Green Industries Limited",
@@ -3560,7 +3592,7 @@
    "listing_date": "2026-12-15",
    "name": "Mehta Hitech Industries Limited",
    "isin": "INE1FZX01016",
-   "series": "BE",
+   "series": "EQ",
    "exchange": "NSE",
    "bse_code": "545055",
    "sector": "Capital Goods",
@@ -4594,6 +4626,20 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
+  "SDE": {
+   "listing_date": "2026-12-30",
+   "name": "Sagar Defence Engineering Limited",
+   "isin": "INE0H1W01021",
+   "series": "EQ",
+   "exchange": "NSE",
+   "bse_code": "545094",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 98.0,
+   "sector": "Capital Goods",
+   "sub_sector": "Aerospace & Defense",
+   "shares_crore": 220.720317
+  },
   "SEDEMAC": {
    "listing_date": "2026-03-11",
    "name": "SEDEMAC Mechatronics Limited",
@@ -5116,6 +5162,20 @@
    "ipo": true,
    "basis": "bse_ipo_list",
    "issue_price": 360.0
+  },
+  "SUPREET": {
+   "listing_date": "2026-12-30",
+   "name": "Supreet Chemicals Limited",
+   "isin": "INE0LDS01021",
+   "series": "EQ",
+   "exchange": "NSE",
+   "bse_code": "545092",
+   "ipo": true,
+   "basis": "bse_ipo_list",
+   "issue_price": 142.0,
+   "sector": "Chemicals",
+   "sub_sector": "Specialty Chemicals",
+   "shares_crore": 9.865969
   },
   "SUPTANERY": {
    "listing_date": "2026-08-17",
