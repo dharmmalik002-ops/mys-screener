@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "aliases": {
   "AMIRCHAND": "AEROPLANE",
   "ASHIKA": "ASHIKAG",
@@ -10,14 +10,8 @@
  },
  "rule": "ipo = on BSE's mainboard IPO list when the company trades on BSE; otherwise ISIN absent from the last BSE and NSE EOD files before its listing date",
  "bse_ipo_list_read": true,
- "bse_ipos_as_of": "2026-12-30",
+ "bse_ipos_as_of": "2026-12-31",
  "bse_ipos": {
-  "544666": {
-   "name": "GUJARAT KIDNEY AND SUPER SPECIALITY LIMITED",
-   "symbol": "GKSL",
-   "listing_date": "2025-12-30",
-   "issue_price": 114.0
-  },
   "544678": {
    "name": "BHARAT COKING COAL LIMITED",
    "symbol": "BHARATCOAL",
@@ -2440,20 +2434,6 @@
    "ipo": false,
    "basis": "bse_ipo_list"
   },
-  "GKSL": {
-   "listing_date": "2025-12-30",
-   "name": "Gujarat Kidney And Super Speciality Limited",
-   "isin": "INE0V0W01025",
-   "series": "EQ",
-   "exchange": "NSE",
-   "bse_code": "544666",
-   "sector": "Healthcare",
-   "sub_sector": "Hospital",
-   "shares_crore": 7.884348,
-   "ipo": true,
-   "basis": "bse_ipo_list",
-   "issue_price": 114.0
-  },
   "GLASSWALL": {
    "listing_date": "2026-09-16",
    "name": "Glass Wall Systems (India) Limited",
@@ -3243,19 +3223,6 @@
    "bse_code": "539997",
    "ipo": false,
    "basis": "bse_ipo_list"
-  },
-  "KRISHNADEF": {
-   "listing_date": "2025-12-30",
-   "name": "Krishna Defence And Allied Industries Limited",
-   "isin": "INE0J5601015",
-   "series": "EQ",
-   "exchange": "NSE",
-   "checked_session": "2025-12-29",
-   "prior_trading": true,
-   "nse_checked": false,
-   "prior_rule": "issuer_prefix",
-   "basis": "isin_history",
-   "ipo": false
   },
   "KSE": {
    "listing_date": "2026-08-17",
@@ -4539,7 +4506,7 @@
    "listing_date": "2026-08-17",
    "name": "Sai Capital Limited",
    "isin": "INE531X01018",
-   "series": "EQ",
+   "series": "BE",
    "exchange": "NSE",
    "bse_code": "531931",
    "ipo": false,

@@ -1,11 +1,11 @@
 {
   "cache_version": 1,
-  "generated_at": "2026-12-30T19:48:02.976684+00:00",
+  "generated_at": "2026-12-31T10:58:41.116563+00:00",
   "entries": {
     "HITECHGEAR": {
       "symbol": "HITECHGEAR",
-      "earnings_date": "2026-12-30",
-      "close_in_range_pct": 0.0,
+      "earnings_date": "2026-12-31",
+      "close_in_range_pct": 0.967,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
@@ -26,8 +26,8 @@
     },
     "HMT": {
       "symbol": "HMT",
-      "earnings_date": "2026-12-30",
-      "close_in_range_pct": 0.3577,
+      "earnings_date": "2026-12-31",
+      "close_in_range_pct": 0.7071,
       "next_day_gap_pct": null,
       "day_rvol_50d": null,
       "return_5d_pct": null,
@@ -52,21 +52,21 @@
       "close_in_range_pct": 0.1632,
       "next_day_gap_pct": 0.0,
       "day_rvol_50d": 0.284,
-      "return_5d_pct": -0.908,
+      "return_5d_pct": -6.145,
       "source": "bse-calendar",
       "best_pop_pct": -0.908,
       "best_pop_rvol": 0.141
     },
     "ELITECON": {
       "symbol": "ELITECON",
-      "earnings_date": "2026-11-25",
+      "earnings_date": "2026-12-31",
       "close_in_range_pct": 0.0,
       "next_day_gap_pct": null,
-      "day_rvol_50d": 1.54,
+      "day_rvol_50d": 0.295,
       "return_5d_pct": null,
       "source": "bse-calendar",
-      "best_pop_pct": -4.915,
-      "best_pop_rvol": 1.54
+      "best_pop_pct": -4.847,
+      "best_pop_rvol": 0.295
     },
     "TATASTEEL": {
       "symbol": "TATASTEEL",
