@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "regime": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "regime": "choppy",
     "volatility_band": "normal",
-    "regime_age": 37,
-    "index_close": 25078.65,
-    "pct_from_200dma": 4.38,
-    "pct_from_52w_high": -4.91,
-    "ma200_slope": 0.002,
-    "breadth_above_200dma": 33.65,
-    "breadth_net_new_highs": -11.37,
+    "regime_age": 38,
+    "index_close": 25309.9,
+    "pct_from_200dma": 5.31,
+    "pct_from_52w_high": -4.03,
+    "ma200_slope": 0.0027,
+    "breadth_above_200dma": 35.0,
+    "breadth_net_new_highs": -7.9,
     "vix_percentile": 47.2,
-    "constituents": 1477,
+    "constituents": 1480,
     "regime_label": "Choppy / Rangebound"
   },
   "playbook": {
@@ -42,14 +42,12 @@
     "headwinds": [
       "S&P 500",
       "Nasdaq Composite",
+      "CBOE VIX",
       "US Dollar Index",
-      "Copper",
       "MSCI Emerging Markets ETF"
     ],
     "tailwinds": [
-      "USD/INR",
-      "US 10-Year Yield",
-      "Brent Crude"
+      "USD/INR"
     ],
     "size_multiplier": 0.25,
     "stance": "defensive",
@@ -65,6 +63,6 @@
   },
   "calibration": null,
   "message": "1 setup(s) are cleared to trade in Choppy / Rangebound, but none fired today.",
-  "generated_at": "2026-12-30T20:51:52.201660+00:00",
+  "generated_at": "2026-12-31T21:02:11.089984+00:00",
   "source": "offline"
 }
