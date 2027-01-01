@@ -1,18 +1,18 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "regime": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "regime": "choppy",
     "volatility_band": "normal",
-    "regime_age": 38,
-    "index_close": 25309.9,
-    "pct_from_200dma": 5.31,
-    "pct_from_52w_high": -4.03,
-    "ma200_slope": 0.0027,
-    "breadth_above_200dma": 35.0,
-    "breadth_net_new_highs": -7.9,
-    "vix_percentile": 47.2,
-    "constituents": 1480,
+    "regime_age": 39,
+    "index_close": 25275.5,
+    "pct_from_200dma": 5.15,
+    "pct_from_52w_high": -4.16,
+    "ma200_slope": 0.0034,
+    "breadth_above_200dma": 35.53,
+    "breadth_net_new_highs": -0.96,
+    "vix_percentile": 46.8,
+    "constituents": 1472,
     "regime_label": "Choppy / Rangebound"
   },
   "playbook": {
@@ -39,19 +39,13 @@
     "rationale": "1 setup(s) cleared validation here, on thin or unconfirmed evidence. Trade them at reduced size and expect long quiet stretches."
   },
   "macro": {
-    "headwinds": [
-      "S&P 500",
-      "Nasdaq Composite",
-      "CBOE VIX",
-      "US Dollar Index",
-      "MSCI Emerging Markets ETF"
-    ],
+    "headwinds": [],
     "tailwinds": [
       "USD/INR"
     ],
-    "size_multiplier": 0.25,
-    "stance": "defensive",
-    "note": "5 external series are pressuring Indian equities. The measured effect of a hostile external tape inside an otherwise healthy regime is roughly half a unit of R per trade, so size is cut hard rather than the book being closed."
+    "size_multiplier": 1.0,
+    "stance": "clear",
+    "note": "The external tape is not pressuring Indian equities. Full size available."
   },
   "stance": "selective",
   "equity": 1000000.0,
@@ -63,6 +57,6 @@
   },
   "calibration": null,
   "message": "1 setup(s) are cleared to trade in Choppy / Rangebound, but none fired today.",
-  "generated_at": "2026-12-31T21:02:11.089984+00:00",
+  "generated_at": "2027-01-01T21:26:46.564249+00:00",
   "source": "offline"
 }
